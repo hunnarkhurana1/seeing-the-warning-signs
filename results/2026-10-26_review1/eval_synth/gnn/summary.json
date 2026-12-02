@@ -1,0 +1,206 @@
+{
+ "videos": 180,
+ "hours": 1.2000000000000002,
+ "camera_days": 0.05000000000000001,
+ "incidents": 72,
+ "window_auc": 0.5215948282081992,
+ "window_ap": 0.25884628945554145,
+ "threshold_source": "oracle",
+ "budgets": [
+  {
+   "threshold": 5.953007006645205,
+   "recall": 0.1527777777777778,
+   "caught": 11,
+   "incidents": 72,
+   "false_alarms": 2,
+   "alerts": 13,
+   "hours": 1.2000000000000004,
+   "fa_per_day": 39.999999999999986,
+   "alerts_per_hour": 10.83333333333333,
+   "budget": 50.0,
+   "recall_ci": [
+    0.07461304588170259,
+    0.240060606060606
+   ],
+   "fa_per_day_ci": [
+    0.0,
+    99.99999999999997
+   ],
+   "fa_per_day_upper95": 125.91587243743979,
+   "lookalikes_flagged": {
+    "group_chat": [
+     0,
+     12
+    ],
+    "hand_in_hand": [
+     0,
+     12
+    ],
+    "handshake": [
+     0,
+     12
+    ],
+    "hug": [
+     1,
+     12
+    ],
+    "overtaking": [
+     0,
+     12
+    ],
+    "pass_by": [
+     0,
+     12
+    ],
+    "running_for_bus": [
+     1,
+     12
+    ],
+    "same_direction": [
+     0,
+     12
+    ],
+    "walk_together": [
+     0,
+     12
+    ]
+   }
+  },
+  {
+   "threshold": 5.461350326538086,
+   "recall": 0.3333333333333333,
+   "caught": 24,
+   "incidents": 72,
+   "false_alarms": 10,
+   "alerts": 34,
+   "hours": 1.2000000000000004,
+   "fa_per_day": 199.99999999999994,
+   "alerts_per_hour": 28.333333333333325,
+   "budget": 200.0,
+   "recall_ci": [
+    0.23076923076923078,
+    0.44929347826086957
+   ],
+   "fa_per_day_ci": [
+    79.99999999999997,
+    339.9999999999999
+   ],
+   "fa_per_day_upper95": 339.244384714438,
+   "lookalikes_flagged": {
+    "group_chat": [
+     0,
+     12
+    ],
+    "hand_in_hand": [
+     1,
+     12
+    ],
+    "handshake": [
+     0,
+     12
+    ],
+    "hug": [
+     1,
+     12
+    ],
+    "overtaking": [
+     1,
+     12
+    ],
+    "pass_by": [
+     0,
+     12
+    ],
+    "running_for_bus": [
+     5,
+     12
+    ],
+    "same_direction": [
+     0,
+     12
+    ],
+    "walk_together": [
+     0,
+     12
+    ]
+   }
+  },
+  {
+   "threshold": 4.9604453229904175,
+   "recall": 0.5833333333333334,
+   "caught": 42,
+   "incidents": 72,
+   "false_alarms": 45,
+   "alerts": 87,
+   "hours": 1.2000000000000004,
+   "fa_per_day": 899.9999999999997,
+   "alerts_per_hour": 72.49999999999997,
+   "budget": 1000.0,
+   "recall_ci": [
+    0.47690476190476194,
+    0.6986643835616438
+   ],
+   "fa_per_day_ci": [
+    679.9999999999998,
+    1139.9999999999995
+   ],
+   "fa_per_day_upper95": 1153.8978970826684,
+   "lookalikes_flagged": {
+    "group_chat": [
+     0,
+     12
+    ],
+    "hand_in_hand": [
+     1,
+     12
+    ],
+    "handshake": [
+     3,
+     12
+    ],
+    "hug": [
+     3,
+     12
+    ],
+    "overtaking": [
+     7,
+     12
+    ],
+    "pass_by": [
+     10,
+     12
+    ],
+    "running_for_bus": [
+     8,
+     12
+    ],
+    "same_direction": [
+     4,
+     12
+    ],
+    "walk_together": [
+     2,
+     12
+    ]
+   }
+  }
+ ],
+ "name": "gnn_synthetic",
+ "settings": {
+  "alarm": {
+   "merge_gap_s": 30.0,
+   "min_duration_s": 1.0,
+   "warmup_s": 0.0
+  },
+  "match": {
+   "pre_s": 2.0,
+   "post_s": 10.0
+  },
+  "scores": [
+   "/scratch/$USER/warning-signs-data/runs/gnn_chad/synth_test.pkl"
+  ],
+  "labels": [
+   "/scratch/$USER/warning-signs-data/labels/synth_incidents.csv"
+  ]
+ }
+}

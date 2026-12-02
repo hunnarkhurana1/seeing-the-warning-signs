@@ -1,0 +1,126 @@
+job 6377 on cn03 (CPU only, 4 cores), started Wednesday 28 October 2026 04:10:45 PM IST
+== 1. stitch CHAD's tracks, rebuild windows
+before: 6887 tracks, 29% shorter than 1 s, median 3.4 s
+after: 5490 tracks, 22% shorter than 1 s, median 5.2 s
+412 files -> /scratch/$USER/warning-signs-data/poses/chad_stitched; 1397 tracks joined to others (20% fewer)
+[411/412] chad_4_111_1: 31 windows (24 positive), 392 edges
+[412/412] chad_4_109_1: 57 windows (42 positive), 350 edges
+== 2. Review 1 model on stitched validation and test
+50 videos (1.3 h) -> /scratch/$USER/warning-signs-data/runs/stitch_chad/review1_model_val.pkl
+162 videos (4.0 h) -> /scratch/$USER/warning-signs-data/runs/stitch_chad/review1_model_test.pkl
+(labels for 82 videos without scores are ignored)
+(labels for 118 videos without scores are ignored)
+# review1-model-original: 162 videos, 0.17 camera-days, 74 incidents, window AUC 0.789, AP 0.479; thresholds from validation
+budget/day | threshold | recall [95% CI] | false alarms/day [95% CI] | upper 95% | alerts/hour
+0.1 | 4.039 | 0.23 [0.14, 0.34] | 11.90 [0.00, 30.62] | 37.47 | 4.71
+1.0 | 4.039 | 0.23 [0.14, 0.34] | 11.90 [0.00, 30.62] | 37.47 | 4.71
+5.0 | 4.039 | 0.23 [0.14, 0.34] | 11.90 [0.00, 30.62] | 37.47 | 4.71
+14.4 | 4.039 | 0.23 [0.14, 0.34] | 11.90 [0.00, 30.62] | 37.47 | 4.71
+-> /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/review1-model-original/summary.json, /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/review1-model-original/curve.csv
+(labels for 82 videos without scores are ignored)
+(labels for 118 videos without scores are ignored)
+# review1-model-stitched: 162 videos, 0.17 camera-days, 74 incidents, window AUC 0.799, AP 0.491; thresholds from validation
+budget/day | threshold | recall [95% CI] | false alarms/day [95% CI] | upper 95% | alerts/hour
+0.1 | 4.039 | 0.23 [0.14, 0.34] | 11.90 [0.00, 30.62] | 37.47 | 4.71
+1.0 | 4.039 | 0.23 [0.14, 0.34] | 11.90 [0.00, 30.62] | 37.47 | 4.71
+5.0 | 4.039 | 0.23 [0.14, 0.34] | 11.90 [0.00, 30.62] | 37.47 | 4.71
+14.4 | 4.039 | 0.23 [0.14, 0.34] | 11.90 [0.00, 30.62] | 37.47 | 4.71
+-> /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/review1-model-stitched/summary.json, /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/review1-model-stitched/curve.csv
+== 3. retrain on original and stitched windows, seeds 0-2
+-- original, seed 0
+epoch 15: val AUC 0.698 AP 0.326
+scores -> /scratch/$USER/warning-signs-data/runs/stitch_chad/gnn_original_s0/val_scores.pkl, /scratch/$USER/warning-signs-data/runs/stitch_chad/gnn_original_s0/test_scores.pkl
+TEST window AUC 0.779  AP 0.450
+TEST at val threshold 5.148: recall 0.30, false alarms/camera-day 11.90
+(labels for 82 videos without scores are ignored)
+(labels for 118 videos without scores are ignored)
+# retrained-original-seed0: 162 videos, 0.17 camera-days, 74 incidents, window AUC 0.779, AP 0.450; thresholds from validation
+budget/day | threshold | recall [95% CI] | false alarms/day [95% CI] | upper 95% | alerts/hour
+0.1 | 5.148 | 0.28 [0.20, 0.39] | 11.90 [0.00, 31.64] | 37.47 | 5.70
+1.0 | 5.148 | 0.28 [0.20, 0.39] | 11.90 [0.00, 31.64] | 37.47 | 5.70
+5.0 | 5.148 | 0.28 [0.20, 0.39] | 11.90 [0.00, 31.64] | 37.47 | 5.70
+14.4 | 5.148 | 0.28 [0.20, 0.39] | 11.90 [0.00, 31.64] | 37.47 | 5.70
+-> /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/retrained-original-seed0/summary.json, /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/retrained-original-seed0/curve.csv
+-- stitched, seed 0
+epoch 15: val AUC 0.731 AP 0.381
+scores -> /scratch/$USER/warning-signs-data/runs/stitch_chad/gnn_stitched_s0/val_scores.pkl, /scratch/$USER/warning-signs-data/runs/stitch_chad/gnn_stitched_s0/test_scores.pkl
+TEST window AUC 0.791  AP 0.461
+TEST at val threshold 2.996: recall 0.34, false alarms/camera-day 53.56
+(labels for 82 videos without scores are ignored)
+(labels for 118 videos without scores are ignored)
+# retrained-stitched-seed0: 162 videos, 0.17 camera-days, 74 incidents, window AUC 0.791, AP 0.461; thresholds from validation
+budget/day | threshold | recall [95% CI] | false alarms/day [95% CI] | upper 95% | alerts/hour
+0.1 | 2.996 | 0.32 [0.23, 0.44] | 53.56 [22.56, 88.78] | 93.47 | 8.18
+1.0 | 2.996 | 0.32 [0.23, 0.44] | 53.56 [22.56, 88.78] | 93.47 | 8.18
+5.0 | 2.996 | 0.32 [0.23, 0.44] | 53.56 [22.56, 88.78] | 93.47 | 8.18
+14.4 | 2.996 | 0.32 [0.23, 0.44] | 53.56 [22.56, 88.78] | 93.47 | 8.18
+-> /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/retrained-stitched-seed0/summary.json, /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/retrained-stitched-seed0/curve.csv
+-- original, seed 1
+epoch 15: val AUC 0.713 AP 0.373
+scores -> /scratch/$USER/warning-signs-data/runs/stitch_chad/gnn_original_s1/val_scores.pkl, /scratch/$USER/warning-signs-data/runs/stitch_chad/gnn_original_s1/test_scores.pkl
+TEST window AUC 0.786  AP 0.476
+TEST at val threshold 5.975: recall 0.34, false alarms/camera-day 41.66
+(labels for 82 videos without scores are ignored)
+(labels for 118 videos without scores are ignored)
+# retrained-original-seed1: 162 videos, 0.17 camera-days, 74 incidents, window AUC 0.786, AP 0.476; thresholds from validation
+budget/day | threshold | recall [95% CI] | false alarms/day [95% CI] | upper 95% | alerts/hour
+0.1 | 5.975 | 0.32 [0.23, 0.44] | 41.66 [13.64, 71.87] | 78.25 | 7.69
+1.0 | 5.975 | 0.32 [0.23, 0.44] | 41.66 [13.64, 71.87] | 78.25 | 7.69
+5.0 | 5.975 | 0.32 [0.23, 0.44] | 41.66 [13.64, 71.87] | 78.25 | 7.69
+14.4 | 5.975 | 0.32 [0.23, 0.44] | 41.66 [13.64, 71.87] | 78.25 | 7.69
+-> /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/retrained-original-seed1/summary.json, /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/retrained-original-seed1/curve.csv
+-- stitched, seed 1
+epoch 15: val AUC 0.722 AP 0.396
+scores -> /scratch/$USER/warning-signs-data/runs/stitch_chad/gnn_stitched_s1/val_scores.pkl, /scratch/$USER/warning-signs-data/runs/stitch_chad/gnn_stitched_s1/test_scores.pkl
+TEST window AUC 0.800  AP 0.511
+TEST at val threshold 3.860: recall 0.31, false alarms/camera-day 5.95
+(labels for 82 videos without scores are ignored)
+(labels for 118 videos without scores are ignored)
+# retrained-stitched-seed1: 162 videos, 0.17 camera-days, 74 incidents, window AUC 0.800, AP 0.511; thresholds from validation
+budget/day | threshold | recall [95% CI] | false alarms/day [95% CI] | upper 95% | alerts/hour
+0.1 | 3.860 | 0.30 [0.20, 0.41] | 5.95 [0.00, 18.62] | 28.23 | 5.70
+1.0 | 3.860 | 0.30 [0.20, 0.41] | 5.95 [0.00, 18.62] | 28.23 | 5.70
+5.0 | 3.860 | 0.30 [0.20, 0.41] | 5.95 [0.00, 18.62] | 28.23 | 5.70
+14.4 | 3.860 | 0.30 [0.20, 0.41] | 5.95 [0.00, 18.62] | 28.23 | 5.70
+-> /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/retrained-stitched-seed1/summary.json, /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/retrained-stitched-seed1/curve.csv
+-- original, seed 2
+epoch 15: val AUC 0.738 AP 0.389
+scores -> /scratch/$USER/warning-signs-data/runs/stitch_chad/gnn_original_s2/val_scores.pkl, /scratch/$USER/warning-signs-data/runs/stitch_chad/gnn_original_s2/test_scores.pkl
+TEST window AUC 0.782  AP 0.474
+TEST at val threshold 6.374: recall 0.27, false alarms/camera-day 0.00
+(labels for 82 videos without scores are ignored)
+(labels for 118 videos without scores are ignored)
+# retrained-original-seed2: 162 videos, 0.17 camera-days, 74 incidents, window AUC 0.782, AP 0.474; thresholds from validation
+budget/day | threshold | recall [95% CI] | false alarms/day [95% CI] | upper 95% | alerts/hour
+0.1 | 6.374 | 0.26 [0.16, 0.36] | 0.00 [0.00, 0.00] | 17.83 | 4.71
+1.0 | 6.374 | 0.26 [0.16, 0.36] | 0.00 [0.00, 0.00] | 17.83 | 4.71
+5.0 | 6.374 | 0.26 [0.16, 0.36] | 0.00 [0.00, 0.00] | 17.83 | 4.71
+14.4 | 6.374 | 0.26 [0.16, 0.36] | 0.00 [0.00, 0.00] | 17.83 | 4.71
+-> /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/retrained-original-seed2/summary.json, /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/retrained-original-seed2/curve.csv
+-- stitched, seed 2
+epoch 15: val AUC 0.722 AP 0.372
+scores -> /scratch/$USER/warning-signs-data/runs/stitch_chad/gnn_stitched_s2/val_scores.pkl, /scratch/$USER/warning-signs-data/runs/stitch_chad/gnn_stitched_s2/test_scores.pkl
+TEST window AUC 0.792  AP 0.480
+TEST at val threshold 4.137: recall 0.30, false alarms/camera-day 17.85
+(labels for 82 videos without scores are ignored)
+(labels for 118 videos without scores are ignored)
+# retrained-stitched-seed2: 162 videos, 0.17 camera-days, 74 incidents, window AUC 0.792, AP 0.480; thresholds from validation
+budget/day | threshold | recall [95% CI] | false alarms/day [95% CI] | upper 95% | alerts/hour
+0.1 | 4.137 | 0.28 [0.19, 0.39] | 17.85 [0.00, 39.16] | 46.14 | 5.95
+1.0 | 4.137 | 0.28 [0.19, 0.39] | 17.85 [0.00, 39.16] | 46.14 | 5.95
+5.0 | 4.137 | 0.28 [0.19, 0.39] | 17.85 [0.00, 39.16] | 46.14 | 5.95
+14.4 | 4.137 | 0.28 [0.19, 0.39] | 17.85 [0.00, 39.16] | 46.14 | 5.95
+-> /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/retrained-stitched-seed2/summary.json, /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/retrained-stitched-seed2/curve.csv
+| method | thresholds | camera-days | incidents | window AUC | recall @ 0.1/day | recall @ 1/day | recall @ 5/day | recall @ 14.4/day |
+|---|---|---|---|---|---|---|---|---|
+| retrained-original-seed0 | validation | 0.17 | 74 | 0.779 | 0.28 [0.20-0.39] (FA 11.90) | 0.28 [0.20-0.39] (FA 11.90) | 0.28 [0.20-0.39] (FA 11.90) | 0.28 [0.20-0.39] (FA 11.90) |
+| retrained-original-seed1 | validation | 0.17 | 74 | 0.786 | 0.32 [0.23-0.44] (FA 41.66) | 0.32 [0.23-0.44] (FA 41.66) | 0.32 [0.23-0.44] (FA 41.66) | 0.32 [0.23-0.44] (FA 41.66) |
+| retrained-original-seed2 | validation | 0.17 | 74 | 0.782 | 0.26 [0.16-0.36] (FA 0.00) | 0.26 [0.16-0.36] (FA 0.00) | 0.26 [0.16-0.36] (FA 0.00) | 0.26 [0.16-0.36] (FA 0.00) |
+| retrained-stitched-seed0 | validation | 0.17 | 74 | 0.791 | 0.32 [0.23-0.44] (FA 53.56) | 0.32 [0.23-0.44] (FA 53.56) | 0.32 [0.23-0.44] (FA 53.56) | 0.32 [0.23-0.44] (FA 53.56) |
+| retrained-stitched-seed1 | validation | 0.17 | 74 | 0.800 | 0.30 [0.20-0.41] (FA 5.95) | 0.30 [0.20-0.41] (FA 5.95) | 0.30 [0.20-0.41] (FA 5.95) | 0.30 [0.20-0.41] (FA 5.95) |
+| retrained-stitched-seed2 | validation | 0.17 | 74 | 0.792 | 0.28 [0.19-0.39] (FA 17.85) | 0.28 [0.19-0.39] (FA 17.85) | 0.28 [0.19-0.39] (FA 17.85) | 0.28 [0.19-0.39] (FA 17.85) |
+| review1-model-original | validation | 0.17 | 74 | 0.789 | 0.23 [0.14-0.34] (FA 11.90) | 0.23 [0.14-0.34] (FA 11.90) | 0.23 [0.14-0.34] (FA 11.90) | 0.23 [0.14-0.34] (FA 11.90) |
+| review1-model-stitched | validation | 0.17 | 74 | 0.799 | 0.23 [0.14-0.34] (FA 11.90) | 0.23 [0.14-0.34] (FA 11.90) | 0.23 [0.14-0.34] (FA 11.90) | 0.23 [0.14-0.34] (FA 11.90) |
+-> /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/compare.md, /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/compare.png
+done: /scratch/$USER/warning-signs-data/runs/stitch_chad/eval/compare.md
+finished Wednesday 28 October 2026 04:19:42 PM IST

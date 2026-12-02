@@ -1,0 +1,23 @@
+# Never commit data, footage, features or checkpoints -- they live on the HPC.
+data/
+runs/
+logs/
+*.npz
+*.npy
+*.pkl
+*.pt
+*.pth
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.zip
+*.tar*
+.hf_cache/
+.venv/
+__pycache__/
+*.egg-info/
+.DS_Store
+
+# blurred stills from real footage (ExtrAnom): never on GitHub
+**/examples_private/

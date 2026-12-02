@@ -1,0 +1,21 @@
+# Installed on the HPC by hpc/setup_env.sh, into a venv on top of `module load python`. Not on a laptop.
+# torch and numpy come from the module and torchvision is matched to it by the script:
+# do NOT add torch or torchvision here.
+ultralytics==8.4.174    # YOLO11/YOLO26-pose + ByteTrack (AGPL-3.0: fine for academic use).
+                        # Pinned: the default tracker changed in 8.4.76; we pass bytetrack.yaml
+                        # explicitly, but other defaults can change too. Bump on purpose only.
+lap                     # linear assignment for the tracker
+opencv-python-headless
+pandas
+tqdm
+pyyaml
+matplotlib
+huggingface_hub         # dataset / model downloads
+gdown                   # Google Drive downloads (CHAD_Meta, IITB-Corridor)
+pytest
+
+# Stage 4: VLM baseline (c) and verifier (scripts/vlm_score.py). Versions checked on PyPI 2026-10-18;
+# transformers 5.20.1 loads Qwen2.5-VL / Qwen3-VL through AutoModelForImageTextToText.
+transformers==5.20.1
+accelerate==1.15.0
+pillow

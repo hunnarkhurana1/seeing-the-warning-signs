@@ -1,0 +1,117 @@
+{
+ "videos": 162,
+ "hours": 4.032777777777778,
+ "camera_days": 0.1680324074074074,
+ "incidents": 74,
+ "window_auc": 0.6255130140607094,
+ "window_ap": 0.09328462770913858,
+ "threshold_source": "validation",
+ "budgets": [
+  {
+   "threshold": 1.000001,
+   "recall": 0.0,
+   "caught": 0,
+   "incidents": 74,
+   "false_alarms": 0,
+   "alerts": 0,
+   "hours": 4.032777777777782,
+   "fa_per_day": 0.0,
+   "alerts_per_hour": 0.0,
+   "budget": 0.1,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "fa_per_day_ci": [
+    0.0,
+    0.0
+   ],
+   "fa_per_day_upper95": 17.828300622335366,
+   "lookalikes_flagged": {}
+  },
+  {
+   "threshold": 1.000001,
+   "recall": 0.0,
+   "caught": 0,
+   "incidents": 74,
+   "false_alarms": 0,
+   "alerts": 0,
+   "hours": 4.032777777777782,
+   "fa_per_day": 0.0,
+   "alerts_per_hour": 0.0,
+   "budget": 1.0,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "fa_per_day_ci": [
+    0.0,
+    0.0
+   ],
+   "fa_per_day_upper95": 17.828300622335366,
+   "lookalikes_flagged": {}
+  },
+  {
+   "threshold": 1.000001,
+   "recall": 0.0,
+   "caught": 0,
+   "incidents": 74,
+   "false_alarms": 0,
+   "alerts": 0,
+   "hours": 4.032777777777782,
+   "fa_per_day": 0.0,
+   "alerts_per_hour": 0.0,
+   "budget": 5.0,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "fa_per_day_ci": [
+    0.0,
+    0.0
+   ],
+   "fa_per_day_upper95": 17.828300622335366,
+   "lookalikes_flagged": {}
+  },
+  {
+   "threshold": 1.000001,
+   "recall": 0.0,
+   "caught": 0,
+   "incidents": 74,
+   "false_alarms": 0,
+   "alerts": 0,
+   "hours": 4.032777777777782,
+   "fa_per_day": 0.0,
+   "alerts_per_hour": 0.0,
+   "budget": 14.4,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "fa_per_day_ci": [
+    0.0,
+    0.0
+   ],
+   "fa_per_day_upper95": 17.828300622335366,
+   "lookalikes_flagged": {}
+  }
+ ],
+ "name": "rules",
+ "settings": {
+  "alarm": {
+   "merge_gap_s": 30.0,
+   "min_duration_s": 1.0,
+   "warmup_s": 0.0
+  },
+  "match": {
+   "pre_s": 2.0,
+   "post_s": 10.0
+  },
+  "scores": [
+   "/scratch/$USER/warning-signs-data/runs/rules/chad_test.pkl"
+  ],
+  "labels": [
+   "/scratch/$USER/warning-signs-data/labels/chad_incidents.csv"
+  ]
+ }
+}

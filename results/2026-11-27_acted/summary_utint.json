@@ -1,0 +1,3489 @@
+[
+ {
+  "label": "chosen on validation (read2_g8)",
+  "pipeline": "read2_g8",
+  "fold": "A",
+  "line": 0.47661466200659763,
+  "videos": 20,
+  "hours_all": 0.37777777777777777,
+  "events": [
+   {
+    "video": "ut_ut_seq1",
+    "start": 25.4,
+    "end": 28.0,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq1",
+    "start": 30.6,
+    "end": 33.6,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq1",
+    "start": 53.1,
+    "end": 55.8,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 17.0,
+    "end": 22.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 24.1,
+    "end": 26.0,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 28.7,
+    "end": 37.6,
+    "behaviour": "pushing + kicking",
+    "best": 0.079,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 5.3,
+    "end": 7.5,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 10.9,
+    "end": 13.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 14.5,
+    "end": 16.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 51.3,
+    "end": 53.8,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 68.8,
+    "end": 69.6,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 75.9,
+    "end": 77.3,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 30.7,
+    "end": 32.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 35.2,
+    "end": 37.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 54.5,
+    "end": 56.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 49.3,
+    "end": 51.8,
+    "behaviour": "pushing",
+    "best": 0.9,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 58.6,
+    "end": 60.8,
+    "behaviour": "punching",
+    "best": 0.851,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 62.7,
+    "end": 64.2,
+    "behaviour": "kicking",
+    "best": 0.884,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 42.0,
+    "end": 44.0,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 46.0,
+    "end": 47.7,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 60.5,
+    "end": 62.8,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 27.0,
+    "end": 28.5,
+    "behaviour": "punching",
+    "best": 0.36,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 33.3,
+    "end": 35.8,
+    "behaviour": "kicking",
+    "best": 0.897,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 45.3,
+    "end": 48.2,
+    "behaviour": "pushing",
+    "best": 0.897,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 35.3,
+    "end": 37.5,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 45.3,
+    "end": 47.2,
+    "behaviour": "punching",
+    "best": 0.539,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 50.5,
+    "end": 53.7,
+    "behaviour": "kicking",
+    "best": 0.539,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 55.7,
+    "end": 57.3,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 7.3,
+    "end": 9.5,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 10.5,
+    "end": 12.8,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 24.0,
+    "end": 28.7,
+    "behaviour": "pushing",
+    "best": 0.884,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 31.2,
+    "end": 33.2,
+    "behaviour": "pushing",
+    "best": 0.631,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 18.8,
+    "end": 20.7,
+    "behaviour": "punching",
+    "best": 0.71,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 21.8,
+    "end": 24.3,
+    "behaviour": "pushing",
+    "best": 0.71,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 25.8,
+    "end": 28.0,
+    "behaviour": "pushing",
+    "best": 0.71,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 31.0,
+    "end": 33.6,
+    "behaviour": "kicking",
+    "best": 0.553,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 14.0,
+    "end": 16.4,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 21.0,
+    "end": 23.3,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 30.8,
+    "end": 32.9,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 27.4,
+    "end": 29.7,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 31.3,
+    "end": 33.7,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 42.3,
+    "end": 44.2,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 46.3,
+    "end": 47.8,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 50.2,
+    "end": 52.2,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 37.3,
+    "end": 39.5,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 41.7,
+    "end": 44.0,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 53.9,
+    "end": 57.7,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 4.9,
+    "end": 7.4,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 14.5,
+    "end": 17.5,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 28.7,
+    "end": 31.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 26.2,
+    "end": 27.2,
+    "behaviour": "punching",
+    "best": 0.587,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 31.1,
+    "end": 32.7,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 48.4,
+    "end": 50.9,
+    "behaviour": "pushing",
+    "best": 0.907,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 6.3,
+    "end": 8.3,
+    "behaviour": "kicking",
+    "best": 0.508,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 10.8,
+    "end": 13.9,
+    "behaviour": "pushing",
+    "best": 0.508,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 29.7,
+    "end": 36.4,
+    "behaviour": "pushing",
+    "best": 0.201,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 31.2,
+    "end": 33.8,
+    "behaviour": "pushing",
+    "best": 0.753,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 36.3,
+    "end": 39.0,
+    "behaviour": "punching",
+    "best": 0.753,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 39.8,
+    "end": 41.9,
+    "behaviour": "kicking",
+    "best": 0.753,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 41.9,
+    "end": 44.1,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 45.8,
+    "end": 47.7,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 51.9,
+    "end": 52.9,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 54.5,
+    "end": 56.9,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 87.2,
+    "end": 91.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 95.8,
+    "end": 100.0,
+    "behaviour": "kicking + pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 100.0,
+    "end": 102.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 103.6,
+    "end": 106.4,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 106.7,
+    "end": 112.2,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   }
+  ],
+  "false": [],
+  "unjudged": [
+   {
+    "video": "ut_ut_seq12",
+    "start": 28.0,
+    "end": 34.0,
+    "top": 0.617,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 8.0,
+    "end": 12.0,
+    "top": 0.662,
+    "why": "outside the labelled footage"
+   }
+  ],
+  "hours": 0.17217777777777774,
+  "lookalikes": {
+   "handshake": [
+    0,
+    28
+   ],
+   "hug": [
+    0,
+    23
+   ],
+   "pointing": [
+    0,
+    35
+   ]
+  }
+ },
+ {
+  "label": "also (look_notord_g8)",
+  "pipeline": "look_notord_g8",
+  "fold": "A",
+  "line": 0.7310585677623749,
+  "videos": 20,
+  "hours_all": 0.37777777777777777,
+  "events": [
+   {
+    "video": "ut_ut_seq1",
+    "start": 25.4,
+    "end": 28.0,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq1",
+    "start": 30.6,
+    "end": 33.6,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq1",
+    "start": 53.1,
+    "end": 55.8,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 17.0,
+    "end": 22.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 24.1,
+    "end": 26.0,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 28.7,
+    "end": 37.6,
+    "behaviour": "pushing + kicking",
+    "best": 0.223,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 5.3,
+    "end": 7.5,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 10.9,
+    "end": 13.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 14.5,
+    "end": 16.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 51.3,
+    "end": 53.8,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 68.8,
+    "end": 69.6,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 75.9,
+    "end": 77.3,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 30.7,
+    "end": 32.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 35.2,
+    "end": 37.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 54.5,
+    "end": 56.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 49.3,
+    "end": 51.8,
+    "behaviour": "pushing",
+    "best": 0.947,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 58.6,
+    "end": 60.8,
+    "behaviour": "punching",
+    "best": 0.852,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 62.7,
+    "end": 64.2,
+    "behaviour": "kicking",
+    "best": 0.852,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 42.0,
+    "end": 44.0,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 46.0,
+    "end": 47.7,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 60.5,
+    "end": 62.8,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 27.0,
+    "end": 28.5,
+    "behaviour": "punching",
+    "best": 0.469,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 33.3,
+    "end": 35.8,
+    "behaviour": "kicking",
+    "best": 0.947,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 45.3,
+    "end": 48.2,
+    "behaviour": "pushing",
+    "best": 0.947,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 35.3,
+    "end": 37.5,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 45.3,
+    "end": 47.2,
+    "behaviour": "punching",
+    "best": 0.706,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 50.5,
+    "end": 53.7,
+    "behaviour": "kicking",
+    "best": 0.706,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 55.7,
+    "end": 57.3,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 7.3,
+    "end": 9.5,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 10.5,
+    "end": 12.8,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 24.0,
+    "end": 28.7,
+    "behaviour": "pushing",
+    "best": 0.995,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 31.2,
+    "end": 33.2,
+    "behaviour": "pushing",
+    "best": 0.881,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 18.8,
+    "end": 20.7,
+    "behaviour": "punching",
+    "best": 0.932,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 21.8,
+    "end": 24.3,
+    "behaviour": "pushing",
+    "best": 0.932,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 25.8,
+    "end": 28.0,
+    "behaviour": "pushing",
+    "best": 0.932,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 31.0,
+    "end": 33.6,
+    "behaviour": "kicking",
+    "best": 0.651,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 14.0,
+    "end": 16.4,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 21.0,
+    "end": 23.3,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 30.8,
+    "end": 32.9,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 27.4,
+    "end": 29.7,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 31.3,
+    "end": 33.7,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 42.3,
+    "end": 44.2,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 46.3,
+    "end": 47.8,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 50.2,
+    "end": 52.2,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 37.3,
+    "end": 39.5,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 41.7,
+    "end": 44.0,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 53.9,
+    "end": 57.7,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 4.9,
+    "end": 7.4,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 14.5,
+    "end": 17.5,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 28.7,
+    "end": 31.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 26.2,
+    "end": 27.2,
+    "behaviour": "punching",
+    "best": 0.881,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 31.1,
+    "end": 32.7,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 48.4,
+    "end": 50.9,
+    "behaviour": "pushing",
+    "best": 0.98,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 6.3,
+    "end": 8.3,
+    "behaviour": "kicking",
+    "best": 0.679,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 10.8,
+    "end": 13.9,
+    "behaviour": "pushing",
+    "best": 0.679,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 29.7,
+    "end": 36.4,
+    "behaviour": "pushing",
+    "best": 0.469,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 31.2,
+    "end": 33.8,
+    "behaviour": "pushing",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 36.3,
+    "end": 39.0,
+    "behaviour": "punching",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 39.8,
+    "end": 41.9,
+    "behaviour": "kicking",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 41.9,
+    "end": 44.1,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 45.8,
+    "end": 47.7,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 51.9,
+    "end": 52.9,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 54.5,
+    "end": 56.9,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 87.2,
+    "end": 91.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 95.8,
+    "end": 100.0,
+    "behaviour": "kicking + pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 100.0,
+    "end": 102.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 103.6,
+    "end": 106.4,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 106.7,
+    "end": 112.2,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   }
+  ],
+  "false": [],
+  "unjudged": [],
+  "hours": 0.17217777777777774,
+  "lookalikes": {
+   "handshake": [
+    0,
+    28
+   ],
+   "hug": [
+    0,
+    23
+   ],
+   "pointing": [
+    0,
+    35
+   ]
+  }
+ },
+ {
+  "label": "also (look_mean2_g8)",
+  "pipeline": "look_mean2_g8",
+  "fold": "A",
+  "line": 0.607663163808859,
+  "videos": 20,
+  "hours_all": 0.37777777777777777,
+  "events": [
+   {
+    "video": "ut_ut_seq1",
+    "start": 25.4,
+    "end": 28.0,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq1",
+    "start": 30.6,
+    "end": 33.6,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq1",
+    "start": 53.1,
+    "end": 55.8,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 17.0,
+    "end": 22.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 24.1,
+    "end": 26.0,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 28.7,
+    "end": 37.6,
+    "behaviour": "pushing + kicking",
+    "best": 0.09,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 5.3,
+    "end": 7.5,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 10.9,
+    "end": 13.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 14.5,
+    "end": 16.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 51.3,
+    "end": 53.8,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 68.8,
+    "end": 69.6,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 75.9,
+    "end": 77.3,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 30.7,
+    "end": 32.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 35.2,
+    "end": 37.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 54.5,
+    "end": 56.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 49.3,
+    "end": 51.8,
+    "behaviour": "pushing",
+    "best": 0.827,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 58.6,
+    "end": 60.8,
+    "behaviour": "punching",
+    "best": 0.562,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 62.7,
+    "end": 64.2,
+    "behaviour": "kicking",
+    "best": 0.622,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 42.0,
+    "end": 44.0,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 46.0,
+    "end": 47.7,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 60.5,
+    "end": 62.8,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 27.0,
+    "end": 28.5,
+    "behaviour": "punching",
+    "best": 0.223,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 33.3,
+    "end": 35.8,
+    "behaviour": "kicking",
+    "best": 0.731,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 45.3,
+    "end": 48.2,
+    "behaviour": "pushing",
+    "best": 0.731,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 35.3,
+    "end": 37.5,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 45.3,
+    "end": 47.2,
+    "behaviour": "punching",
+    "best": 0.363,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 50.5,
+    "end": 53.7,
+    "behaviour": "kicking",
+    "best": 0.363,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 55.7,
+    "end": 57.3,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 7.3,
+    "end": 9.5,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 10.5,
+    "end": 12.8,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 24.0,
+    "end": 28.7,
+    "behaviour": "pushing",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 31.2,
+    "end": 33.2,
+    "behaviour": "pushing",
+    "best": 0.547,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 18.8,
+    "end": 20.7,
+    "behaviour": "punching",
+    "best": 0.665,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 21.8,
+    "end": 24.3,
+    "behaviour": "pushing",
+    "best": 0.665,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 25.8,
+    "end": 28.0,
+    "behaviour": "pushing",
+    "best": 0.665,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 31.0,
+    "end": 33.6,
+    "behaviour": "kicking",
+    "best": 0.423,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 14.0,
+    "end": 16.4,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 21.0,
+    "end": 23.3,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 30.8,
+    "end": 32.9,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 27.4,
+    "end": 29.7,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 31.3,
+    "end": 33.7,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 42.3,
+    "end": 44.2,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 46.3,
+    "end": 47.8,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 50.2,
+    "end": 52.2,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 37.3,
+    "end": 39.5,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 41.7,
+    "end": 44.0,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 53.9,
+    "end": 57.7,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 4.9,
+    "end": 7.4,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 14.5,
+    "end": 17.5,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 28.7,
+    "end": 31.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 26.2,
+    "end": 27.2,
+    "behaviour": "punching",
+    "best": 0.378,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 31.1,
+    "end": 32.7,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 48.4,
+    "end": 50.9,
+    "behaviour": "pushing",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 6.3,
+    "end": 8.3,
+    "behaviour": "kicking",
+    "best": 0.234,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 10.8,
+    "end": 13.9,
+    "behaviour": "pushing",
+    "best": 0.234,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 29.7,
+    "end": 36.4,
+    "behaviour": "pushing",
+    "best": 0.257,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 31.2,
+    "end": 33.8,
+    "behaviour": "pushing",
+    "best": 0.407,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 36.3,
+    "end": 39.0,
+    "behaviour": "punching",
+    "best": 0.407,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 39.8,
+    "end": 41.9,
+    "behaviour": "kicking",
+    "best": 0.407,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 41.9,
+    "end": 44.1,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 45.8,
+    "end": 47.7,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 51.9,
+    "end": 52.9,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 54.5,
+    "end": 56.9,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 87.2,
+    "end": 91.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 95.8,
+    "end": 100.0,
+    "behaviour": "kicking + pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 100.0,
+    "end": 102.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 103.6,
+    "end": 106.4,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 106.7,
+    "end": 112.2,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   }
+  ],
+  "false": [],
+  "unjudged": [
+   {
+    "video": "ut_ut_seq7",
+    "start": 14.0,
+    "end": 18.0,
+    "top": 0.608,
+    "why": "outside the labelled footage"
+   }
+  ],
+  "hours": 0.17217777777777774,
+  "lookalikes": {
+   "handshake": [
+    0,
+    28
+   ],
+   "hug": [
+    0,
+    23
+   ],
+   "pointing": [
+    0,
+    35
+   ]
+  }
+ },
+ {
+  "label": "chosen on validation (look_mean2_g8)",
+  "pipeline": "look_mean2_g8",
+  "fold": "B",
+  "line": 0.3345894316495461,
+  "videos": 20,
+  "hours_all": 0.37777777777777777,
+  "events": [
+   {
+    "video": "ut_ut_seq1",
+    "start": 25.4,
+    "end": 28.0,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq1",
+    "start": 30.6,
+    "end": 33.6,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq1",
+    "start": 53.1,
+    "end": 55.8,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 17.0,
+    "end": 22.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 24.1,
+    "end": 26.0,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 28.7,
+    "end": 37.6,
+    "behaviour": "pushing + kicking",
+    "best": 0.09,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 5.3,
+    "end": 7.5,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 10.9,
+    "end": 13.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 14.5,
+    "end": 16.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 51.3,
+    "end": 53.8,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 68.8,
+    "end": 69.6,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 75.9,
+    "end": 77.3,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 30.7,
+    "end": 32.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 35.2,
+    "end": 37.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 54.5,
+    "end": 56.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 49.3,
+    "end": 51.8,
+    "behaviour": "pushing",
+    "best": 0.827,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 58.6,
+    "end": 60.8,
+    "behaviour": "punching",
+    "best": 0.562,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 62.7,
+    "end": 64.2,
+    "behaviour": "kicking",
+    "best": 0.622,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 42.0,
+    "end": 44.0,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 46.0,
+    "end": 47.7,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 60.5,
+    "end": 62.8,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 27.0,
+    "end": 28.5,
+    "behaviour": "punching",
+    "best": 0.223,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 33.3,
+    "end": 35.8,
+    "behaviour": "kicking",
+    "best": 0.731,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 45.3,
+    "end": 48.2,
+    "behaviour": "pushing",
+    "best": 0.731,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 35.3,
+    "end": 37.5,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 45.3,
+    "end": 47.2,
+    "behaviour": "punching",
+    "best": 0.363,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 50.5,
+    "end": 53.7,
+    "behaviour": "kicking",
+    "best": 0.363,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 55.7,
+    "end": 57.3,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 7.3,
+    "end": 9.5,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 10.5,
+    "end": 12.8,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 24.0,
+    "end": 28.7,
+    "behaviour": "pushing",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 31.2,
+    "end": 33.2,
+    "behaviour": "pushing",
+    "best": 0.547,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 18.8,
+    "end": 20.7,
+    "behaviour": "punching",
+    "best": 0.665,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 21.8,
+    "end": 24.3,
+    "behaviour": "pushing",
+    "best": 0.665,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 25.8,
+    "end": 28.0,
+    "behaviour": "pushing",
+    "best": 0.665,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 31.0,
+    "end": 33.6,
+    "behaviour": "kicking",
+    "best": 0.423,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 14.0,
+    "end": 16.4,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 21.0,
+    "end": 23.3,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 30.8,
+    "end": 32.9,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 27.4,
+    "end": 29.7,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 31.3,
+    "end": 33.7,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 42.3,
+    "end": 44.2,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 46.3,
+    "end": 47.8,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 50.2,
+    "end": 52.2,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 37.3,
+    "end": 39.5,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 41.7,
+    "end": 44.0,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 53.9,
+    "end": 57.7,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 4.9,
+    "end": 7.4,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 14.5,
+    "end": 17.5,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 28.7,
+    "end": 31.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 26.2,
+    "end": 27.2,
+    "behaviour": "punching",
+    "best": 0.378,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 31.1,
+    "end": 32.7,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 48.4,
+    "end": 50.9,
+    "behaviour": "pushing",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 6.3,
+    "end": 8.3,
+    "behaviour": "kicking",
+    "best": 0.234,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 10.8,
+    "end": 13.9,
+    "behaviour": "pushing",
+    "best": 0.234,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 29.7,
+    "end": 36.4,
+    "behaviour": "pushing",
+    "best": 0.257,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 31.2,
+    "end": 33.8,
+    "behaviour": "pushing",
+    "best": 0.407,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 36.3,
+    "end": 39.0,
+    "behaviour": "punching",
+    "best": 0.407,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 39.8,
+    "end": 41.9,
+    "behaviour": "kicking",
+    "best": 0.407,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 41.9,
+    "end": 44.1,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 45.8,
+    "end": 47.7,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 51.9,
+    "end": 52.9,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 54.5,
+    "end": 56.9,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 87.2,
+    "end": 91.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 95.8,
+    "end": 100.0,
+    "behaviour": "kicking + pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 100.0,
+    "end": 102.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 103.6,
+    "end": 106.4,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 106.7,
+    "end": 112.2,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   }
+  ],
+  "false": [],
+  "unjudged": [
+   {
+    "video": "ut_ut_seq12",
+    "start": 28.0,
+    "end": 34.0,
+    "top": 0.469,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 8.0,
+    "end": 12.0,
+    "top": 0.438,
+    "why": "outside the labelled footage"
+   }
+  ],
+  "hours": 0.17217777777777774,
+  "lookalikes": {
+   "handshake": [
+    0,
+    28
+   ],
+   "hug": [
+    0,
+    23
+   ],
+   "pointing": [
+    0,
+    35
+   ]
+  }
+ },
+ {
+  "label": "also (read2_g8)",
+  "pipeline": "read2_g8",
+  "fold": "B",
+  "line": 0.5130776640027128,
+  "videos": 20,
+  "hours_all": 0.37777777777777777,
+  "events": [
+   {
+    "video": "ut_ut_seq1",
+    "start": 25.4,
+    "end": 28.0,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq1",
+    "start": 30.6,
+    "end": 33.6,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq1",
+    "start": 53.1,
+    "end": 55.8,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 17.0,
+    "end": 22.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 24.1,
+    "end": 26.0,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 28.7,
+    "end": 37.6,
+    "behaviour": "pushing + kicking",
+    "best": 0.062,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 5.3,
+    "end": 7.5,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 10.9,
+    "end": 13.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 14.5,
+    "end": 16.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 51.3,
+    "end": 53.8,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 68.8,
+    "end": 69.6,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 75.9,
+    "end": 77.3,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 30.7,
+    "end": 32.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 35.2,
+    "end": 37.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 54.5,
+    "end": 56.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 49.3,
+    "end": 51.8,
+    "behaviour": "pushing",
+    "best": 0.925,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 58.6,
+    "end": 60.8,
+    "behaviour": "punching",
+    "best": 0.905,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 62.7,
+    "end": 64.2,
+    "behaviour": "kicking",
+    "best": 0.89,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 42.0,
+    "end": 44.0,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 46.0,
+    "end": 47.7,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 60.5,
+    "end": 62.8,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 27.0,
+    "end": 28.5,
+    "behaviour": "punching",
+    "best": 0.366,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 33.3,
+    "end": 35.8,
+    "behaviour": "kicking",
+    "best": 0.923,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 45.3,
+    "end": 48.2,
+    "behaviour": "pushing",
+    "best": 0.923,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 35.3,
+    "end": 37.5,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 45.3,
+    "end": 47.2,
+    "behaviour": "punching",
+    "best": 0.566,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 50.5,
+    "end": 53.7,
+    "behaviour": "kicking",
+    "best": 0.566,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 55.7,
+    "end": 57.3,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 7.3,
+    "end": 9.5,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 10.5,
+    "end": 12.8,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 24.0,
+    "end": 28.7,
+    "behaviour": "pushing",
+    "best": 0.893,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 31.2,
+    "end": 33.2,
+    "behaviour": "pushing",
+    "best": 0.692,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 18.8,
+    "end": 20.7,
+    "behaviour": "punching",
+    "best": 0.705,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 21.8,
+    "end": 24.3,
+    "behaviour": "pushing",
+    "best": 0.705,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 25.8,
+    "end": 28.0,
+    "behaviour": "pushing",
+    "best": 0.705,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 31.0,
+    "end": 33.6,
+    "behaviour": "kicking",
+    "best": 0.559,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 14.0,
+    "end": 16.4,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 21.0,
+    "end": 23.3,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 30.8,
+    "end": 32.9,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 27.4,
+    "end": 29.7,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 31.3,
+    "end": 33.7,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 42.3,
+    "end": 44.2,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 46.3,
+    "end": 47.8,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 50.2,
+    "end": 52.2,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 37.3,
+    "end": 39.5,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 41.7,
+    "end": 44.0,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 53.9,
+    "end": 57.7,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 4.9,
+    "end": 7.4,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 14.5,
+    "end": 17.5,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 28.7,
+    "end": 31.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 26.2,
+    "end": 27.2,
+    "behaviour": "punching",
+    "best": 0.573,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 31.1,
+    "end": 32.7,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 48.4,
+    "end": 50.9,
+    "behaviour": "pushing",
+    "best": 0.92,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 6.3,
+    "end": 8.3,
+    "behaviour": "kicking",
+    "best": 0.476,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 10.8,
+    "end": 13.9,
+    "behaviour": "pushing",
+    "best": 0.476,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 29.7,
+    "end": 36.4,
+    "behaviour": "pushing",
+    "best": 0.144,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 31.2,
+    "end": 33.8,
+    "behaviour": "pushing",
+    "best": 0.784,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 36.3,
+    "end": 39.0,
+    "behaviour": "punching",
+    "best": 0.784,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 39.8,
+    "end": 41.9,
+    "behaviour": "kicking",
+    "best": 0.784,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 41.9,
+    "end": 44.1,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 45.8,
+    "end": 47.7,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 51.9,
+    "end": 52.9,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 54.5,
+    "end": 56.9,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 87.2,
+    "end": 91.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 95.8,
+    "end": 100.0,
+    "behaviour": "kicking + pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 100.0,
+    "end": 102.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 103.6,
+    "end": 106.4,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 106.7,
+    "end": 112.2,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   }
+  ],
+  "false": [],
+  "unjudged": [
+   {
+    "video": "ut_ut_seq12",
+    "start": 28.0,
+    "end": 34.0,
+    "top": 0.657,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 8.0,
+    "end": 12.0,
+    "top": 0.721,
+    "why": "outside the labelled footage"
+   }
+  ],
+  "hours": 0.17217777777777774,
+  "lookalikes": {
+   "handshake": [
+    0,
+    28
+   ],
+   "hug": [
+    0,
+    23
+   ],
+   "pointing": [
+    0,
+    35
+   ]
+  }
+ },
+ {
+  "label": "also (look_notord_g8)",
+  "pipeline": "look_notord_g8",
+  "fold": "B",
+  "line": 0.5,
+  "videos": 20,
+  "hours_all": 0.37777777777777777,
+  "events": [
+   {
+    "video": "ut_ut_seq1",
+    "start": 25.4,
+    "end": 28.0,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq1",
+    "start": 30.6,
+    "end": 33.6,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq1",
+    "start": 53.1,
+    "end": 55.8,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 17.0,
+    "end": 22.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 24.1,
+    "end": 26.0,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq10",
+    "start": 28.7,
+    "end": 37.6,
+    "behaviour": "pushing + kicking",
+    "best": 0.223,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 5.3,
+    "end": 7.5,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 10.9,
+    "end": 13.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq11",
+    "start": 14.5,
+    "end": 16.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 51.3,
+    "end": 53.8,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 68.8,
+    "end": 69.6,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq12",
+    "start": 75.9,
+    "end": 77.3,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 30.7,
+    "end": 32.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 35.2,
+    "end": 37.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq13",
+    "start": 54.5,
+    "end": 56.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 49.3,
+    "end": 51.8,
+    "behaviour": "pushing",
+    "best": 0.947,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 58.6,
+    "end": 60.8,
+    "behaviour": "punching",
+    "best": 0.852,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq14",
+    "start": 62.7,
+    "end": 64.2,
+    "behaviour": "kicking",
+    "best": 0.852,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 42.0,
+    "end": 44.0,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 46.0,
+    "end": 47.7,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq15",
+    "start": 60.5,
+    "end": 62.8,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 27.0,
+    "end": 28.5,
+    "behaviour": "punching",
+    "best": 0.469,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 33.3,
+    "end": 35.8,
+    "behaviour": "kicking",
+    "best": 0.947,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq16",
+    "start": 45.3,
+    "end": 48.2,
+    "behaviour": "pushing",
+    "best": 0.947,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 35.3,
+    "end": 37.5,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 45.3,
+    "end": 47.2,
+    "behaviour": "punching",
+    "best": 0.706,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 50.5,
+    "end": 53.7,
+    "behaviour": "kicking",
+    "best": 0.706,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq17",
+    "start": 55.7,
+    "end": 57.3,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 7.3,
+    "end": 9.5,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 10.5,
+    "end": 12.8,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 24.0,
+    "end": 28.7,
+    "behaviour": "pushing",
+    "best": 0.995,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq18",
+    "start": 31.2,
+    "end": 33.2,
+    "behaviour": "pushing",
+    "best": 0.881,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 18.8,
+    "end": 20.7,
+    "behaviour": "punching",
+    "best": 0.932,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 21.8,
+    "end": 24.3,
+    "behaviour": "pushing",
+    "best": 0.932,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 25.8,
+    "end": 28.0,
+    "behaviour": "pushing",
+    "best": 0.932,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq19",
+    "start": 31.0,
+    "end": 33.6,
+    "behaviour": "kicking",
+    "best": 0.651,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 14.0,
+    "end": 16.4,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 21.0,
+    "end": 23.3,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq2",
+    "start": 30.8,
+    "end": 32.9,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 27.4,
+    "end": 29.7,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 31.3,
+    "end": 33.7,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 42.3,
+    "end": 44.2,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 46.3,
+    "end": 47.8,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq20",
+    "start": 50.2,
+    "end": 52.2,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 37.3,
+    "end": 39.5,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 41.7,
+    "end": 44.0,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq3",
+    "start": 53.9,
+    "end": 57.7,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 4.9,
+    "end": 7.4,
+    "behaviour": "punching",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 14.5,
+    "end": 17.5,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq4",
+    "start": 28.7,
+    "end": 31.3,
+    "behaviour": "pushing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 26.2,
+    "end": 27.2,
+    "behaviour": "punching",
+    "best": 0.881,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 31.1,
+    "end": 32.7,
+    "behaviour": "kicking",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq5",
+    "start": 48.4,
+    "end": 50.9,
+    "behaviour": "pushing",
+    "best": 0.98,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 6.3,
+    "end": 8.3,
+    "behaviour": "kicking",
+    "best": 0.679,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 10.8,
+    "end": 13.9,
+    "behaviour": "pushing",
+    "best": 0.679,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq6",
+    "start": 29.7,
+    "end": 36.4,
+    "behaviour": "pushing",
+    "best": 0.469,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 31.2,
+    "end": 33.8,
+    "behaviour": "pushing",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 36.3,
+    "end": 39.0,
+    "behaviour": "punching",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq7",
+    "start": 39.8,
+    "end": 41.9,
+    "behaviour": "kicking",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 41.9,
+    "end": 44.1,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 45.8,
+    "end": 47.7,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 51.9,
+    "end": 52.9,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq8",
+    "start": 54.5,
+    "end": 56.9,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 87.2,
+    "end": 91.3,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 95.8,
+    "end": 100.0,
+    "behaviour": "kicking + pushing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 100.0,
+    "end": 102.0,
+    "behaviour": "kicking",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 103.6,
+    "end": 106.4,
+    "behaviour": "punching",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "ut_ut_seq9",
+    "start": 106.7,
+    "end": 112.2,
+    "behaviour": "pushing",
+    "best": -1.0,
+    "caught": false
+   }
+  ],
+  "false": [],
+  "unjudged": [
+   {
+    "video": "ut_ut_seq12",
+    "start": 28.0,
+    "end": 32.0,
+    "top": 0.651,
+    "why": "outside the labelled footage"
+   }
+  ],
+  "hours": 0.17217777777777774,
+  "lookalikes": {
+   "handshake": [
+    0,
+    28
+   ],
+   "hug": [
+    0,
+    23
+   ],
+   "pointing": [
+    0,
+    35
+   ]
+  }
+ }
+]

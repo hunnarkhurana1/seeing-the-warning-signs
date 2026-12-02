@@ -1,0 +1,4 @@
+/scratch/$USER/warning-signs-data/runs/review4/logs/ablate_x17_stgcnpp_seed2.log
+/scratch/$USER/warning-signs-data/runs/review4/logs/ablate_x7_action_prior_seed0.log
+/scratch/$USER/warning-signs-data/runs/review4/logs/final_c_w2_seed0.failed.log
+/scratch/$USER/warning-signs-data/runs/review4/logs/scales_w2_seed0.log

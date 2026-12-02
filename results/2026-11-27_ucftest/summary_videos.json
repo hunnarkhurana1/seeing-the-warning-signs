@@ -1,0 +1,482 @@
+[
+ {
+  "label": "chosen on validation (read2_g8)",
+  "pipeline": "read2_g8",
+  "fold": "A",
+  "line": 0.47661466200659763,
+  "caught": {
+   "Abuse": [
+    0,
+    2
+   ],
+   "Arrest": [
+    5,
+    5
+   ],
+   "Arson": [
+    3,
+    9
+   ],
+   "Assault": [
+    3,
+    3
+   ],
+   "Burglary": [
+    4,
+    13
+   ],
+   "Explosion": [
+    10,
+    21
+   ],
+   "Fighting": [
+    5,
+    5
+   ],
+   "RoadAccidents": [
+    10,
+    23
+   ],
+   "Robbery": [
+    5,
+    5
+   ],
+   "Shooting": [
+    18,
+    23
+   ],
+   "Shoplifting": [
+    12,
+    21
+   ],
+   "Stealing": [
+    4,
+    5
+   ],
+   "Vandalism": [
+    2,
+    5
+   ]
+  },
+  "caught_all": [
+   81,
+   140
+  ],
+  "reach": [
+   131,
+   140
+  ],
+  "normal_flagged": [
+   13,
+   150
+  ],
+  "normal_reach": [
+   109,
+   150
+  ],
+  "fa": 23,
+  "hours": 5.969999999999997,
+  "fa_day": 92.462311557789,
+  "no_windows": 0
+ },
+ {
+  "label": "also (look_notord_g8)",
+  "pipeline": "look_notord_g8",
+  "fold": "A",
+  "line": 0.7310585677623749,
+  "caught": {
+   "Abuse": [
+    0,
+    2
+   ],
+   "Arrest": [
+    5,
+    5
+   ],
+   "Arson": [
+    4,
+    9
+   ],
+   "Assault": [
+    3,
+    3
+   ],
+   "Burglary": [
+    7,
+    13
+   ],
+   "Explosion": [
+    11,
+    21
+   ],
+   "Fighting": [
+    5,
+    5
+   ],
+   "RoadAccidents": [
+    13,
+    23
+   ],
+   "Robbery": [
+    5,
+    5
+   ],
+   "Shooting": [
+    20,
+    23
+   ],
+   "Shoplifting": [
+    15,
+    21
+   ],
+   "Stealing": [
+    4,
+    5
+   ],
+   "Vandalism": [
+    4,
+    5
+   ]
+  },
+  "caught_all": [
+   96,
+   140
+  ],
+  "reach": [
+   131,
+   140
+  ],
+  "normal_flagged": [
+   11,
+   150
+  ],
+  "normal_reach": [
+   109,
+   150
+  ],
+  "fa": 25,
+  "hours": 5.969999999999997,
+  "fa_day": 100.50251256281413,
+  "no_windows": 0
+ },
+ {
+  "label": "also (look_mean2_g8)",
+  "pipeline": "look_mean2_g8",
+  "fold": "A",
+  "line": 0.607663163808859,
+  "caught": {
+   "Abuse": [
+    0,
+    2
+   ],
+   "Arrest": [
+    5,
+    5
+   ],
+   "Arson": [
+    4,
+    9
+   ],
+   "Assault": [
+    3,
+    3
+   ],
+   "Burglary": [
+    5,
+    13
+   ],
+   "Explosion": [
+    11,
+    21
+   ],
+   "Fighting": [
+    5,
+    5
+   ],
+   "RoadAccidents": [
+    9,
+    23
+   ],
+   "Robbery": [
+    5,
+    5
+   ],
+   "Shooting": [
+    19,
+    23
+   ],
+   "Shoplifting": [
+    14,
+    21
+   ],
+   "Stealing": [
+    4,
+    5
+   ],
+   "Vandalism": [
+    2,
+    5
+   ]
+  },
+  "caught_all": [
+   86,
+   140
+  ],
+  "reach": [
+   131,
+   140
+  ],
+  "normal_flagged": [
+   7,
+   150
+  ],
+  "normal_reach": [
+   109,
+   150
+  ],
+  "fa": 14,
+  "hours": 5.969999999999997,
+  "fa_day": 56.2814070351759,
+  "no_windows": 0
+ },
+ {
+  "label": "chosen on validation (look_mean2_g8)",
+  "pipeline": "look_mean2_g8",
+  "fold": "B",
+  "line": 0.3345894316495461,
+  "caught": {
+   "Abuse": [
+    0,
+    2
+   ],
+   "Arrest": [
+    5,
+    5
+   ],
+   "Arson": [
+    5,
+    9
+   ],
+   "Assault": [
+    3,
+    3
+   ],
+   "Burglary": [
+    7,
+    13
+   ],
+   "Explosion": [
+    11,
+    21
+   ],
+   "Fighting": [
+    5,
+    5
+   ],
+   "RoadAccidents": [
+    16,
+    23
+   ],
+   "Robbery": [
+    5,
+    5
+   ],
+   "Shooting": [
+    20,
+    23
+   ],
+   "Shoplifting": [
+    16,
+    21
+   ],
+   "Stealing": [
+    4,
+    5
+   ],
+   "Vandalism": [
+    3,
+    5
+   ]
+  },
+  "caught_all": [
+   100,
+   140
+  ],
+  "reach": [
+   131,
+   140
+  ],
+  "normal_flagged": [
+   19,
+   150
+  ],
+  "normal_reach": [
+   109,
+   150
+  ],
+  "fa": 40,
+  "hours": 5.969999999999997,
+  "fa_day": 160.80402010050258,
+  "no_windows": 0
+ },
+ {
+  "label": "also (read2_g8)",
+  "pipeline": "read2_g8",
+  "fold": "B",
+  "line": 0.5130776640027128,
+  "caught": {
+   "Abuse": [
+    0,
+    2
+   ],
+   "Arrest": [
+    5,
+    5
+   ],
+   "Arson": [
+    3,
+    9
+   ],
+   "Assault": [
+    3,
+    3
+   ],
+   "Burglary": [
+    4,
+    13
+   ],
+   "Explosion": [
+    10,
+    21
+   ],
+   "Fighting": [
+    5,
+    5
+   ],
+   "RoadAccidents": [
+    10,
+    23
+   ],
+   "Robbery": [
+    5,
+    5
+   ],
+   "Shooting": [
+    18,
+    23
+   ],
+   "Shoplifting": [
+    12,
+    21
+   ],
+   "Stealing": [
+    3,
+    5
+   ],
+   "Vandalism": [
+    2,
+    5
+   ]
+  },
+  "caught_all": [
+   80,
+   140
+  ],
+  "reach": [
+   131,
+   140
+  ],
+  "normal_flagged": [
+   11,
+   150
+  ],
+  "normal_reach": [
+   109,
+   150
+  ],
+  "fa": 20,
+  "hours": 5.969999999999997,
+  "fa_day": 80.40201005025129,
+  "no_windows": 0
+ },
+ {
+  "label": "also (look_notord_g8)",
+  "pipeline": "look_notord_g8",
+  "fold": "B",
+  "line": 0.5,
+  "caught": {
+   "Abuse": [
+    0,
+    2
+   ],
+   "Arrest": [
+    5,
+    5
+   ],
+   "Arson": [
+    5,
+    9
+   ],
+   "Assault": [
+    3,
+    3
+   ],
+   "Burglary": [
+    7,
+    13
+   ],
+   "Explosion": [
+    11,
+    21
+   ],
+   "Fighting": [
+    5,
+    5
+   ],
+   "RoadAccidents": [
+    16,
+    23
+   ],
+   "Robbery": [
+    5,
+    5
+   ],
+   "Shooting": [
+    20,
+    23
+   ],
+   "Shoplifting": [
+    16,
+    21
+   ],
+   "Stealing": [
+    4,
+    5
+   ],
+   "Vandalism": [
+    4,
+    5
+   ]
+  },
+  "caught_all": [
+   101,
+   140
+  ],
+  "reach": [
+   131,
+   140
+  ],
+  "normal_flagged": [
+   18,
+   150
+  ],
+  "normal_reach": [
+   109,
+   150
+  ],
+  "fa": 44,
+  "hours": 5.969999999999997,
+  "fa_day": 176.88442211055286,
+  "no_windows": 0
+ }
+]

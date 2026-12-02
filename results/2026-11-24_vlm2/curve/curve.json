@@ -1,0 +1,3731 @@
+{
+ "rows": [
+  {
+   "pipeline": "skeleton",
+   "point": "budget 1",
+   "budget": 1.0,
+   "line": 1.1529732940104798,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 0,
+    "hours": 21.00055555555553,
+    "fa_day": 0.0,
+    "fa_up": 3.423603455398868
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 21.00055555555553,
+     "fa_day": 0.0,
+     "fa_up": 3.423603455398868
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 6,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 9,
+    "incidents": 100,
+    "flagged": 0,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 1,
+    "hours": 21.743888888888854,
+    "fa_day": 1.1037583995503224,
+    "fa_up": 5.236080308502347
+   },
+   "test_snatch": {
+    "caught": 1,
+    "incidents": 36,
+    "fa": 69,
+    "hours": 6.761933333333338,
+    "fa_day": 244.9003736603928,
+    "fa_up": 299.227358700683
+   },
+   "test_fa_day": 58.93532861123114,
+   "test_fa_up": 71.9049728270056
+  },
+  {
+   "pipeline": "skeleton",
+   "point": "budget 5",
+   "budget": 5.0,
+   "line": 1.0326857618203746,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 4,
+    "hours": 21.00055555555553,
+    "fa_day": 4.571307637364097,
+    "fa_up": 10.460887858806476
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 4,
+     "hours": 21.00055555555553,
+     "fa_day": 4.571307637364097,
+     "fa_up": 10.460887858806476
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 13,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 26,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 5,
+    "hours": 21.743888888888854,
+    "fa_day": 5.518791997751611,
+    "fa_up": 11.603850585289223
+   },
+   "test_snatch": {
+    "caught": 7,
+    "incidents": 36,
+    "fa": 135,
+    "hours": 6.761933333333338,
+    "fa_day": 479.15290498772504,
+    "fa_up": 552.7422584802094
+   },
+   "test_fa_day": 117.87065722246228,
+   "test_fa_up": 135.62141785151866
+  },
+  {
+   "pipeline": "skeleton",
+   "point": "budget 10",
+   "budget": 10.0,
+   "line": 1.0250595377535323,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 4,
+    "hours": 21.00055555555553,
+    "fa_day": 4.571307637364097,
+    "fa_up": 10.460887858806476
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 4,
+     "hours": 21.00055555555553,
+     "fa_day": 4.571307637364097,
+     "fa_up": 10.460887858806476
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 1,
+     "hours": 3.9991555555555554,
+     "fa_day": 6.001266934130539,
+     "fa_up": 28.469197274212476
+    }
+   ],
+   "val_ex": {
+    "caught": 13,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 29,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 6,
+    "hours": 21.743888888888854,
+    "fa_day": 6.622550397301934,
+    "fa_up": 13.071143672157117
+   },
+   "test_snatch": {
+    "caught": 7,
+    "incidents": 36,
+    "fa": 135,
+    "hours": 6.761933333333338,
+    "fa_day": 479.15290498772504,
+    "fa_up": 552.7422584802094
+   },
+   "test_fa_day": 118.71259048833701,
+   "test_fa_up": 136.52161138928992
+  },
+  {
+   "pipeline": "skeleton",
+   "point": "budget 14.4",
+   "budget": 14.4,
+   "line": 0.9617252456676212,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 10,
+    "hours": 21.00055555555553,
+    "fa_day": 11.428269093410242,
+    "fa_up": 19.384880584724932
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 10,
+     "hours": 21.00055555555553,
+     "fa_day": 11.428269093410242,
+     "fa_up": 19.384880584724932
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 2,
+     "hours": 3.9991555555555554,
+     "fa_day": 12.002533868261079,
+     "fa_up": 37.78273808705032
+    }
+   ],
+   "val_ex": {
+    "caught": 20,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 35,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 15,
+    "hours": 21.743888888888854,
+    "fa_day": 16.556375993254836,
+    "fa_up": 25.493650978257406
+   },
+   "test_snatch": {
+    "caught": 10,
+    "incidents": 36,
+    "fa": 127,
+    "hours": 6.761933333333338,
+    "fa_day": 450.75865876623027,
+    "fa_up": 522.3133462735029
+   },
+   "test_fa_day": 119.55452375421174,
+   "test_fa_up": 137.42159978808357
+  },
+  {
+   "pipeline": "skeleton",
+   "point": "budget 20",
+   "budget": 20.0,
+   "line": 0.940319873281161,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 13,
+    "hours": 21.00055555555553,
+    "fa_day": 14.856749821433315,
+    "fa_up": 23.620596917299352
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 13,
+     "hours": 21.00055555555553,
+     "fa_day": 14.856749821433315,
+     "fa_up": 23.620596917299352
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 3,
+     "hours": 3.9991555555555554,
+     "fa_day": 18.003800802391616,
+     "fa_up": 46.531762539688074
+    }
+   ],
+   "val_ex": {
+    "caught": 21,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 35,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 18,
+    "hours": 21.743888888888854,
+    "fa_day": 19.867651191905804,
+    "fa_up": 29.46126568016911
+   },
+   "test_snatch": {
+    "caught": 10,
+    "incidents": 36,
+    "fa": 132,
+    "hours": 6.761933333333338,
+    "fa_day": 468.5050626546645,
+    "fa_up": 541.3386292247378
+   },
+   "test_fa_day": 126.28998988120958,
+   "test_fa_up": 144.61437257044636
+  },
+  {
+   "pipeline": "combined",
+   "point": "budget 1",
+   "budget": 1.0,
+   "line": 1.1711771490681158,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 0,
+    "hours": 21.00055555555553,
+    "fa_day": 0.0,
+    "fa_up": 3.423603455398868
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 21.00055555555553,
+     "fa_day": 0.0,
+     "fa_up": 3.423603455398868
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 5,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 8,
+    "incidents": 100,
+    "flagged": 0,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 0,
+    "hours": 21.743888888888854,
+    "fa_day": 0.0,
+    "fa_up": 3.3065646597392018
+   },
+   "test_snatch": {
+    "caught": 1,
+    "incidents": 36,
+    "fa": 70,
+    "hours": 6.761933333333338,
+    "fa_day": 248.44965443807968,
+    "fa_up": 303.12490100962316
+   },
+   "test_fa_day": 58.93532861123114,
+   "test_fa_up": 71.9049728270056
+  },
+  {
+   "pipeline": "combined",
+   "point": "budget 5",
+   "budget": 5.0,
+   "line": 1.0326857618203746,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 4,
+    "hours": 21.00055555555553,
+    "fa_day": 4.571307637364097,
+    "fa_up": 10.460887858806476
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 4,
+     "hours": 21.00055555555553,
+     "fa_day": 4.571307637364097,
+     "fa_up": 10.460887858806476
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 17,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 30,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 6,
+    "hours": 21.743888888888854,
+    "fa_day": 6.622550397301934,
+    "fa_up": 13.071143672157117
+   },
+   "test_snatch": {
+    "caught": 9,
+    "incidents": 36,
+    "fa": 142,
+    "hours": 6.761933333333338,
+    "fa_day": 503.99787043153304,
+    "fa_up": 579.3188870617587
+   },
+   "test_fa_day": 124.60612334946012,
+   "test_fa_up": 142.8173401991449
+  },
+  {
+   "pipeline": "combined",
+   "point": "budget 10",
+   "budget": 10.0,
+   "line": 1.0250595377535323,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 4,
+    "hours": 21.00055555555553,
+    "fa_day": 4.571307637364097,
+    "fa_up": 10.460887858806476
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 4,
+     "hours": 21.00055555555553,
+     "fa_day": 4.571307637364097,
+     "fa_up": 10.460887858806476
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 1,
+     "hours": 3.9991555555555554,
+     "fa_day": 6.001266934130539,
+     "fa_up": 28.469197274212476
+    }
+   ],
+   "val_ex": {
+    "caught": 17,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 30,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 7,
+    "hours": 21.743888888888854,
+    "fa_day": 7.726308796852257,
+    "fa_up": 14.512341047677982
+   },
+   "test_snatch": {
+    "caught": 9,
+    "incidents": 36,
+    "fa": 143,
+    "hours": 6.761933333333338,
+    "fa_day": 507.5471512092199,
+    "fa_up": 583.1120511936745
+   },
+   "test_fa_day": 126.28998988120958,
+   "test_fa_up": 144.61437257044636
+  },
+  {
+   "pipeline": "combined",
+   "point": "budget 14.4",
+   "budget": 14.4,
+   "line": 0.9617252456676212,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 12,
+    "hours": 21.00055555555553,
+    "fa_day": 13.71392291209229,
+    "fa_up": 22.21949141695537
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 12,
+     "hours": 21.00055555555553,
+     "fa_day": 13.71392291209229,
+     "fa_up": 22.21949141695537
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 2,
+     "hours": 3.9991555555555554,
+     "fa_day": 12.002533868261079,
+     "fa_up": 37.78273808705032
+    }
+   ],
+   "val_ex": {
+    "caught": 23,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 38,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 17,
+    "hours": 21.743888888888854,
+    "fa_day": 18.76389279235548,
+    "fa_up": 28.144989386017826
+   },
+   "test_snatch": {
+    "caught": 14,
+    "incidents": 36,
+    "fa": 128,
+    "hours": 6.761933333333338,
+    "fa_day": 454.3079395439171,
+    "fa_up": 526.1203780748147
+   },
+   "test_fa_day": 122.08032355183593,
+   "test_fa_up": 140.12035548296114
+  },
+  {
+   "pipeline": "combined",
+   "point": "budget 20",
+   "budget": 20.0,
+   "line": 0.939544777469222,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 16,
+    "hours": 21.00055555555553,
+    "fa_day": 18.285230549456386,
+    "fa_up": 27.772046642510936
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 16,
+     "hours": 21.00055555555553,
+     "fa_day": 18.285230549456386,
+     "fa_up": 27.772046642510936
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 3,
+     "hours": 3.9991555555555554,
+     "fa_day": 18.003800802391616,
+     "fa_up": 46.531762539688074
+    }
+   ],
+   "val_ex": {
+    "caught": 23,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 42,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 22,
+    "hours": 21.743888888888854,
+    "fa_day": 24.28268479010709,
+    "fa_up": 34.674360634825085
+   },
+   "test_snatch": {
+    "caught": 14,
+    "incidents": 36,
+    "fa": 128,
+    "hours": 6.761933333333338,
+    "fa_day": 454.3079395439171,
+    "fa_up": 526.1203780748147
+   },
+   "test_fa_day": 126.28998988120958,
+   "test_fa_up": 144.61437257044636
+  },
+  {
+   "pipeline": "r4_gate",
+   "point": "budget 1",
+   "budget": 1.0,
+   "line": 0.7549159990081787,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 0,
+    "hours": 21.00055555555553,
+    "fa_day": 0.0,
+    "fa_up": 3.423603455398868
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 21.00055555555553,
+     "fa_day": 0.0,
+     "fa_up": 3.423603455398868
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 8,
+    "incidents": 70,
+    "flagged": 1,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 9,
+    "incidents": 100,
+    "flagged": 0,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 1,
+    "hours": 21.743888888888854,
+    "fa_day": 1.1037583995503224,
+    "fa_up": 5.236080308502347
+   },
+   "test_snatch": {
+    "caught": 4,
+    "incidents": 36,
+    "fa": 0,
+    "hours": 6.761933333333338,
+    "fa_day": 0.0,
+    "fa_up": 10.632694973621312
+   },
+   "test_fa_day": 0.8419332658747305,
+   "test_fa_up": 3.9940173468358355
+  },
+  {
+   "pipeline": "r4_gate",
+   "point": "budget 5",
+   "budget": 5.0,
+   "line": 0.5926666259765625,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 2,
+    "hours": 21.00055555555553,
+    "fa_day": 2.2856538186820483,
+    "fa_up": 7.195002366732899
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 2,
+     "hours": 21.00055555555553,
+     "fa_day": 2.2856538186820483,
+     "fa_up": 7.195002366732899
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 26,
+    "incidents": 70,
+    "flagged": 1,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 37,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 3,
+    "hours": 21.743888888888854,
+    "fa_day": 3.311275198650967,
+    "fa_up": 8.558163519933936
+   },
+   "test_snatch": {
+    "caught": 14,
+    "incidents": 36,
+    "fa": 3,
+    "hours": 6.761933333333338,
+    "fa_day": 10.647842333060558,
+    "fa_up": 27.51990407137781
+   },
+   "test_fa_day": 5.051599595248383,
+   "test_fa_up": 9.970506847422925
+  },
+  {
+   "pipeline": "r4_gate",
+   "point": "budget 10",
+   "budget": 10.0,
+   "line": 0.5,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 7,
+    "hours": 21.00055555555553,
+    "fa_day": 7.999788365387169,
+    "fa_up": 15.026018260497562
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 7,
+     "hours": 21.00055555555553,
+     "fa_day": 7.999788365387169,
+     "fa_up": 15.026018260497562
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 31,
+    "incidents": 70,
+    "flagged": 2,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 52,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 9,
+    "hours": 21.743888888888854,
+    "fa_day": 9.933825595952902,
+    "fa_up": 17.334764542665603
+   },
+   "test_snatch": {
+    "caught": 17,
+    "incidents": 36,
+    "fa": 5,
+    "hours": 6.761933333333338,
+    "fa_day": 17.746403888434262,
+    "fa_up": 37.313712716747176
+   },
+   "test_fa_day": 11.787065722246227,
+   "test_fa_up": 18.426960563144846
+  },
+  {
+   "pipeline": "r4_gate",
+   "point": "budget 14.4",
+   "budget": 14.4,
+   "line": 0.4687906503677368,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 12,
+    "hours": 21.00055555555553,
+    "fa_day": 13.71392291209229,
+    "fa_up": 22.21949141695537
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 12,
+     "hours": 21.00055555555553,
+     "fa_day": 13.71392291209229,
+     "fa_up": 22.21949141695537
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 33,
+    "incidents": 70,
+    "flagged": 2,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 54,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 16,
+    "hours": 21.743888888888854,
+    "fa_day": 17.66013439280516,
+    "fa_up": 26.82263560984073
+   },
+   "test_snatch": {
+    "caught": 20,
+    "incidents": 36,
+    "fa": 8,
+    "hours": 6.761933333333338,
+    "fa_day": 28.394246221494818,
+    "fa_up": 51.2326247667893
+   },
+   "test_fa_day": 20.206398380993534,
+   "test_fa_up": 28.41727112024856
+  },
+  {
+   "pipeline": "r4_gate",
+   "point": "budget 20",
+   "budget": 20.0,
+   "line": 0.43782350420951843,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 16,
+    "hours": 21.00055555555553,
+    "fa_day": 18.285230549456386,
+    "fa_up": 27.772046642510936
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 16,
+     "hours": 21.00055555555553,
+     "fa_day": 18.285230549456386,
+     "fa_up": 27.772046642510936
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 1,
+     "hours": 3.9991555555555554,
+     "fa_day": 6.001266934130539,
+     "fa_up": 28.469197274212476
+    }
+   ],
+   "val_ex": {
+    "caught": 34,
+    "incidents": 70,
+    "flagged": 2,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 60,
+    "incidents": 100,
+    "flagged": 2,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 22,
+    "hours": 21.743888888888854,
+    "fa_day": 24.28268479010709,
+    "fa_up": 34.674360634825085
+   },
+   "test_snatch": {
+    "caught": 20,
+    "incidents": 36,
+    "fa": 17,
+    "hours": 6.761933333333338,
+    "fa_day": 60.337773220676496,
+    "fa_up": 90.50392717889272
+   },
+   "test_fa_day": 32.835397369114496,
+   "test_fa_up": 42.88785912065951
+  },
+  {
+   "pipeline": "new_gate_g9",
+   "point": "budget 1",
+   "budget": 1.0,
+   "line": 0.7981877790222168,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 0,
+    "hours": 21.00055555555553,
+    "fa_day": 0.0,
+    "fa_up": 3.423603455398868
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 21.00055555555553,
+     "fa_day": 0.0,
+     "fa_up": 3.423603455398868
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 11,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 20,
+    "incidents": 100,
+    "flagged": 0,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 2,
+    "hours": 21.743888888888854,
+    "fa_day": 2.207516799100645,
+    "fa_up": 6.9490350919765564
+   },
+   "test_snatch": {
+    "caught": 13,
+    "incidents": 36,
+    "fa": 17,
+    "hours": 6.761933333333338,
+    "fa_day": 60.337773220676496,
+    "fa_up": 90.50392717889272
+   },
+   "test_fa_day": 15.99673205161988,
+   "test_fa_up": 23.472459279740924
+  },
+  {
+   "pipeline": "new_gate_g9",
+   "point": "budget 5",
+   "budget": 5.0,
+   "line": 0.562176525592804,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 4,
+    "hours": 21.00055555555553,
+    "fa_day": 4.571307637364097,
+    "fa_up": 10.460887858806476
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 4,
+     "hours": 21.00055555555553,
+     "fa_day": 4.571307637364097,
+     "fa_up": 10.460887858806476
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 31,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 58,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 13,
+    "hours": 21.743888888888854,
+    "fa_day": 14.34885919415419,
+    "fa_up": 22.81310672400504
+   },
+   "test_snatch": {
+    "caught": 23,
+    "incidents": 36,
+    "fa": 112,
+    "hours": 6.761933333333338,
+    "fa_day": 397.5194471009275,
+    "fa_up": 465.0793980789681
+   },
+   "test_fa_day": 105.24165823434132,
+   "test_fa_up": 122.09230884623005
+  },
+  {
+   "pipeline": "new_gate_g9",
+   "point": "budget 10",
+   "budget": 10.0,
+   "line": 0.4687906503677368,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 8,
+    "hours": 21.00055555555553,
+    "fa_day": 9.142615274728193,
+    "fa_up": 16.496306121438103
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 8,
+     "hours": 21.00055555555553,
+     "fa_day": 9.142615274728193,
+     "fa_up": 16.496306121438103
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 34,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 64,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 21,
+    "hours": 21.743888888888854,
+    "fa_day": 23.178926390556768,
+    "fa_up": 33.37814328875212
+   },
+   "test_snatch": {
+    "caught": 26,
+    "incidents": 36,
+    "fa": 139,
+    "hours": 6.761933333333338,
+    "fa_day": 493.35002809847254,
+    "fa_up": 567.9342239046333
+   },
+   "test_fa_day": 134.7093225399569,
+   "test_fa_up": 153.58859725717517
+  },
+  {
+   "pipeline": "new_gate_g9",
+   "point": "budget 14.4",
+   "budget": 14.4,
+   "line": 0.43782350420951843,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 9,
+    "hours": 21.00055555555553,
+    "fa_day": 10.285442184069218,
+    "fa_up": 17.948343944218113
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 9,
+     "hours": 21.00055555555553,
+     "fa_day": 10.285442184069218,
+     "fa_up": 17.948343944218113
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 35,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 67,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 21,
+    "hours": 21.743888888888854,
+    "fa_day": 23.178926390556768,
+    "fa_up": 33.37814328875212
+   },
+   "test_snatch": {
+    "caught": 26,
+    "incidents": 36,
+    "fa": 146,
+    "hours": 6.761933333333338,
+    "fa_day": 518.1949935422805,
+    "fa_up": 594.4864976480355
+   },
+   "test_fa_day": 140.60285540108,
+   "test_fa_up": 159.8603434353093
+  },
+  {
+   "pipeline": "new_gate_g9",
+   "point": "budget 20",
+   "budget": 20.0,
+   "line": 0.3208213150501251,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 16,
+    "hours": 21.00055555555553,
+    "fa_day": 18.285230549456386,
+    "fa_up": 27.772046642510936
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 16,
+     "hours": 21.00055555555553,
+     "fa_day": 18.285230549456386,
+     "fa_up": 27.772046642510936
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 2,
+     "hours": 3.9991555555555554,
+     "fa_day": 12.002533868261079,
+     "fa_up": 37.78273808705032
+    }
+   ],
+   "val_ex": {
+    "caught": 37,
+    "incidents": 70,
+    "flagged": 1,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 72,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 36,
+    "hours": 21.743888888888854,
+    "fa_day": 39.73530238381161,
+    "fa_up": 52.473483738870634
+   },
+   "test_snatch": {
+    "caught": 27,
+    "incidents": 36,
+    "fa": 148,
+    "hours": 6.761933333333338,
+    "fa_day": 525.2935550976542,
+    "fa_up": 602.065342747259
+   },
+   "test_fa_day": 154.91572092095043,
+   "test_fa_up": 175.06011555949078
+  },
+  {
+   "pipeline": "new_gate_g9_s",
+   "point": "budget 1",
+   "budget": 1.0,
+   "line": 0.7981877790222168,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 0,
+    "hours": 21.00055555555553,
+    "fa_day": 0.0,
+    "fa_up": 3.423603455398868
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 21.00055555555553,
+     "fa_day": 0.0,
+     "fa_up": 3.423603455398868
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 13,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 20,
+    "incidents": 100,
+    "flagged": 0,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 2,
+    "hours": 21.743888888888854,
+    "fa_day": 2.207516799100645,
+    "fa_up": 6.9490350919765564
+   },
+   "test_snatch": {
+    "caught": 13,
+    "incidents": 36,
+    "fa": 17,
+    "hours": 6.761933333333338,
+    "fa_day": 60.337773220676496,
+    "fa_up": 90.50392717889272
+   },
+   "test_fa_day": 15.99673205161988,
+   "test_fa_up": 23.472459279740924
+  },
+  {
+   "pipeline": "new_gate_g9_s",
+   "point": "budget 5",
+   "budget": 5.0,
+   "line": 0.562176525592804,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 4,
+    "hours": 21.00055555555553,
+    "fa_day": 4.571307637364097,
+    "fa_up": 10.460887858806476
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 4,
+     "hours": 21.00055555555553,
+     "fa_day": 4.571307637364097,
+     "fa_up": 10.460887858806476
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 40,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 61,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 13,
+    "hours": 21.743888888888854,
+    "fa_day": 14.34885919415419,
+    "fa_up": 22.81310672400504
+   },
+   "test_snatch": {
+    "caught": 23,
+    "incidents": 36,
+    "fa": 112,
+    "hours": 6.761933333333338,
+    "fa_day": 397.5194471009275,
+    "fa_up": 465.0793980789681
+   },
+   "test_fa_day": 105.24165823434132,
+   "test_fa_up": 122.09230884623005
+  },
+  {
+   "pipeline": "new_gate_g9_s",
+   "point": "budget 10",
+   "budget": 10.0,
+   "line": 0.4687906503677368,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 8,
+    "hours": 21.00055555555553,
+    "fa_day": 9.142615274728193,
+    "fa_up": 16.496306121438103
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 8,
+     "hours": 21.00055555555553,
+     "fa_day": 9.142615274728193,
+     "fa_up": 16.496306121438103
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 44,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 67,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 21,
+    "hours": 21.743888888888854,
+    "fa_day": 23.178926390556768,
+    "fa_up": 33.37814328875212
+   },
+   "test_snatch": {
+    "caught": 26,
+    "incidents": 36,
+    "fa": 139,
+    "hours": 6.761933333333338,
+    "fa_day": 493.35002809847254,
+    "fa_up": 567.9342239046333
+   },
+   "test_fa_day": 134.7093225399569,
+   "test_fa_up": 153.58859725717517
+  },
+  {
+   "pipeline": "new_gate_g9_s",
+   "point": "budget 14.4",
+   "budget": 14.4,
+   "line": 0.43782350420951843,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 9,
+    "hours": 21.00055555555553,
+    "fa_day": 10.285442184069218,
+    "fa_up": 17.948343944218113
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 9,
+     "hours": 21.00055555555553,
+     "fa_day": 10.285442184069218,
+     "fa_up": 17.948343944218113
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 46,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 70,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 21,
+    "hours": 21.743888888888854,
+    "fa_day": 23.178926390556768,
+    "fa_up": 33.37814328875212
+   },
+   "test_snatch": {
+    "caught": 26,
+    "incidents": 36,
+    "fa": 146,
+    "hours": 6.761933333333338,
+    "fa_day": 518.1949935422805,
+    "fa_up": 594.4864976480355
+   },
+   "test_fa_day": 140.60285540108,
+   "test_fa_up": 159.8603434353093
+  },
+  {
+   "pipeline": "new_gate_g9_s",
+   "point": "budget 20",
+   "budget": 20.0,
+   "line": 0.3208213150501251,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 16,
+    "hours": 21.00055555555553,
+    "fa_day": 18.285230549456386,
+    "fa_up": 27.772046642510936
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 16,
+     "hours": 21.00055555555553,
+     "fa_day": 18.285230549456386,
+     "fa_up": 27.772046642510936
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 2,
+     "hours": 3.9991555555555554,
+     "fa_day": 12.002533868261079,
+     "fa_up": 37.78273808705032
+    }
+   ],
+   "val_ex": {
+    "caught": 50,
+    "incidents": 70,
+    "flagged": 1,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 75,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 36,
+    "hours": 21.743888888888854,
+    "fa_day": 39.73530238381161,
+    "fa_up": 52.473483738870634
+   },
+   "test_snatch": {
+    "caught": 27,
+    "incidents": 36,
+    "fa": 148,
+    "hours": 6.761933333333338,
+    "fa_day": 525.2935550976542,
+    "fa_up": 602.065342747259
+   },
+   "test_fa_day": 154.91572092095043,
+   "test_fa_up": 175.06011555949078
+  },
+  {
+   "pipeline": "new_gate_g8",
+   "point": "budget 1",
+   "budget": 1.0,
+   "line": 0.7981877790222168,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 0,
+    "hours": 21.00055555555553,
+    "fa_day": 0.0,
+    "fa_up": 3.423603455398868
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 21.00055555555553,
+     "fa_day": 0.0,
+     "fa_up": 3.423603455398868
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 11,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 20,
+    "incidents": 100,
+    "flagged": 0,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 3,
+    "hours": 21.743888888888854,
+    "fa_day": 3.311275198650967,
+    "fa_up": 8.558163519933936
+   },
+   "test_snatch": {
+    "caught": 13,
+    "incidents": 36,
+    "fa": 17,
+    "hours": 6.761933333333338,
+    "fa_day": 60.337773220676496,
+    "fa_up": 90.50392717889272
+   },
+   "test_fa_day": 16.838665317494613,
+   "test_fa_up": 24.46828043523956
+  },
+  {
+   "pipeline": "new_gate_g8",
+   "point": "budget 5",
+   "budget": 5.0,
+   "line": 0.622459352016449,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 4,
+    "hours": 21.00055555555553,
+    "fa_day": 4.571307637364097,
+    "fa_up": 10.460887858806476
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 4,
+     "hours": 21.00055555555553,
+     "fa_day": 4.571307637364097,
+     "fa_up": 10.460887858806476
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 26,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 55,
+    "incidents": 100,
+    "flagged": 0,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 10,
+    "hours": 21.743888888888854,
+    "fa_day": 11.037583995503223,
+    "fa_up": 18.722191956442103
+   },
+   "test_snatch": {
+    "caught": 24,
+    "incidents": 36,
+    "fa": 99,
+    "hours": 6.761933333333338,
+    "fa_day": 351.3787969909984,
+    "fa_up": 415.2556803342088
+   },
+   "test_fa_day": 91.77072598034563,
+   "test_fa_up": 107.59983585196615
+  },
+  {
+   "pipeline": "new_gate_g8",
+   "point": "budget 10",
+   "budget": 10.0,
+   "line": 0.562176525592804,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 6,
+    "hours": 21.00055555555553,
+    "fa_day": 6.856961456046145,
+    "fa_up": 13.533808422649061
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 6,
+     "hours": 21.00055555555553,
+     "fa_day": 6.856961456046145,
+     "fa_up": 13.533808422649061
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 33,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 64,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 16,
+    "hours": 21.743888888888854,
+    "fa_day": 17.66013439280516,
+    "fa_up": 26.82263560984073
+   },
+   "test_snatch": {
+    "caught": 24,
+    "incidents": 36,
+    "fa": 111,
+    "hours": 6.761933333333338,
+    "fa_day": 393.9701663232406,
+    "fa_up": 461.254608475689
+   },
+   "test_fa_day": 106.92552476609077,
+   "test_fa_up": 123.89918098409964
+  },
+  {
+   "pipeline": "new_gate_g8",
+   "point": "budget 14.4",
+   "budget": 14.4,
+   "line": 0.5,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 12,
+    "hours": 21.00055555555553,
+    "fa_day": 13.71392291209229,
+    "fa_up": 22.21949141695537
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 12,
+     "hours": 21.00055555555553,
+     "fa_day": 13.71392291209229,
+     "fa_up": 22.21949141695537
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 35,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 67,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 24,
+    "hours": 21.743888888888854,
+    "fa_day": 26.490201589207736,
+    "fa_up": 37.254498619537856
+   },
+   "test_snatch": {
+    "caught": 26,
+    "incidents": 36,
+    "fa": 133,
+    "hours": 6.761933333333338,
+    "fa_day": 472.05434343235135,
+    "fa_up": 545.1407790112575
+   },
+   "test_fa_day": 132.1835227423327,
+   "test_fa_up": 150.89818867505107
+  },
+  {
+   "pipeline": "new_gate_g8",
+   "point": "budget 20",
+   "budget": 20.0,
+   "line": 0.4073334336280823,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 17,
+    "hours": 21.00055555555553,
+    "fa_day": 19.42805745879741,
+    "fa_up": 29.141206306165216
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 17,
+     "hours": 21.00055555555553,
+     "fa_day": 19.42805745879741,
+     "fa_up": 29.141206306165216
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 1,
+     "hours": 3.9991555555555554,
+     "fa_day": 6.001266934130539,
+     "fa_up": 28.469197274212476
+    }
+   ],
+   "val_ex": {
+    "caught": 38,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 74,
+    "incidents": 100,
+    "flagged": 2,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 32,
+    "hours": 21.743888888888854,
+    "fa_day": 35.32026878561032,
+    "fa_up": 47.44224432741235
+   },
+   "test_snatch": {
+    "caught": 28,
+    "incidents": 36,
+    "fa": 147,
+    "hours": 6.761933333333338,
+    "fa_day": 521.7442743199673,
+    "fa_up": 598.276326522987
+   },
+   "test_fa_day": 150.7060545915768,
+   "test_fa_up": 170.59399269071938
+  },
+  {
+   "pipeline": "new_gate_g8_s",
+   "point": "budget 1",
+   "budget": 1.0,
+   "line": 0.7981877790222168,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 0,
+    "hours": 21.00055555555553,
+    "fa_day": 0.0,
+    "fa_up": 3.423603455398868
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 21.00055555555553,
+     "fa_day": 0.0,
+     "fa_up": 3.423603455398868
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 13,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 20,
+    "incidents": 100,
+    "flagged": 0,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 3,
+    "hours": 21.743888888888854,
+    "fa_day": 3.311275198650967,
+    "fa_up": 8.558163519933936
+   },
+   "test_snatch": {
+    "caught": 13,
+    "incidents": 36,
+    "fa": 17,
+    "hours": 6.761933333333338,
+    "fa_day": 60.337773220676496,
+    "fa_up": 90.50392717889272
+   },
+   "test_fa_day": 16.838665317494613,
+   "test_fa_up": 24.46828043523956
+  },
+  {
+   "pipeline": "new_gate_g8_s",
+   "point": "budget 5",
+   "budget": 5.0,
+   "line": 0.622459352016449,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 4,
+    "hours": 21.00055555555553,
+    "fa_day": 4.571307637364097,
+    "fa_up": 10.460887858806476
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 4,
+     "hours": 21.00055555555553,
+     "fa_day": 4.571307637364097,
+     "fa_up": 10.460887858806476
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 33,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 57,
+    "incidents": 100,
+    "flagged": 0,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 10,
+    "hours": 21.743888888888854,
+    "fa_day": 11.037583995503223,
+    "fa_up": 18.722191956442103
+   },
+   "test_snatch": {
+    "caught": 24,
+    "incidents": 36,
+    "fa": 99,
+    "hours": 6.761933333333338,
+    "fa_day": 351.3787969909984,
+    "fa_up": 415.2556803342088
+   },
+   "test_fa_day": 91.77072598034563,
+   "test_fa_up": 107.59983585196615
+  },
+  {
+   "pipeline": "new_gate_g8_s",
+   "point": "budget 10",
+   "budget": 10.0,
+   "line": 0.562176525592804,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 6,
+    "hours": 21.00055555555553,
+    "fa_day": 6.856961456046145,
+    "fa_up": 13.533808422649061
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 6,
+     "hours": 21.00055555555553,
+     "fa_day": 6.856961456046145,
+     "fa_up": 13.533808422649061
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 42,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 66,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 16,
+    "hours": 21.743888888888854,
+    "fa_day": 17.66013439280516,
+    "fa_up": 26.82263560984073
+   },
+   "test_snatch": {
+    "caught": 24,
+    "incidents": 36,
+    "fa": 111,
+    "hours": 6.761933333333338,
+    "fa_day": 393.9701663232406,
+    "fa_up": 461.254608475689
+   },
+   "test_fa_day": 106.92552476609077,
+   "test_fa_up": 123.89918098409964
+  },
+  {
+   "pipeline": "new_gate_g8_s",
+   "point": "budget 14.4",
+   "budget": 14.4,
+   "line": 0.5,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 12,
+    "hours": 21.00055555555553,
+    "fa_day": 13.71392291209229,
+    "fa_up": 22.21949141695537
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 12,
+     "hours": 21.00055555555553,
+     "fa_day": 13.71392291209229,
+     "fa_up": 22.21949141695537
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 45,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 71,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 24,
+    "hours": 21.743888888888854,
+    "fa_day": 26.490201589207736,
+    "fa_up": 37.254498619537856
+   },
+   "test_snatch": {
+    "caught": 26,
+    "incidents": 36,
+    "fa": 133,
+    "hours": 6.761933333333338,
+    "fa_day": 472.05434343235135,
+    "fa_up": 545.1407790112575
+   },
+   "test_fa_day": 132.1835227423327,
+   "test_fa_up": 150.89818867505107
+  },
+  {
+   "pipeline": "new_gate_g8_s",
+   "point": "budget 20",
+   "budget": 20.0,
+   "line": 0.4073334336280823,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 17,
+    "hours": 21.00055555555553,
+    "fa_day": 19.42805745879741,
+    "fa_up": 29.141206306165216
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 17,
+     "hours": 21.00055555555553,
+     "fa_day": 19.42805745879741,
+     "fa_up": 29.141206306165216
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 1,
+     "hours": 3.9991555555555554,
+     "fa_day": 6.001266934130539,
+     "fa_up": 28.469197274212476
+    }
+   ],
+   "val_ex": {
+    "caught": 50,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 77,
+    "incidents": 100,
+    "flagged": 2,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 32,
+    "hours": 21.743888888888854,
+    "fa_day": 35.32026878561032,
+    "fa_up": 47.44224432741235
+   },
+   "test_snatch": {
+    "caught": 28,
+    "incidents": 36,
+    "fa": 147,
+    "hours": 6.761933333333338,
+    "fa_day": 521.7442743199673,
+    "fa_up": 598.276326522987
+   },
+   "test_fa_day": 150.7060545915768,
+   "test_fa_up": 170.59399269071938
+  },
+  {
+   "pipeline": "r4_sum",
+   "point": "budget 1",
+   "budget": 1.0,
+   "line": 1.4453703476615283,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 0,
+    "hours": 21.00055555555553,
+    "fa_day": 0.0,
+    "fa_up": 3.423603455398868
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 21.00055555555553,
+     "fa_day": 0.0,
+     "fa_up": 3.423603455398868
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 17,
+    "incidents": 70,
+    "flagged": 1,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 29,
+    "incidents": 100,
+    "flagged": 0,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 2,
+    "hours": 21.743888888888854,
+    "fa_day": 2.207516799100645,
+    "fa_up": 6.9490350919765564
+   },
+   "test_snatch": {
+    "caught": 8,
+    "incidents": 36,
+    "fa": 0,
+    "hours": 6.761933333333338,
+    "fa_day": 0.0,
+    "fa_up": 10.632694973621312
+   },
+   "test_fa_day": 1.683866531749461,
+   "test_fa_up": 5.300638085335983
+  },
+  {
+   "pipeline": "r4_sum",
+   "point": "budget 5",
+   "budget": 5.0,
+   "line": 0.7015489895793992,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 4,
+    "hours": 21.00055555555553,
+    "fa_day": 4.571307637364097,
+    "fa_up": 10.460887858806476
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 4,
+     "hours": 21.00055555555553,
+     "fa_day": 4.571307637364097,
+     "fa_up": 10.460887858806476
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 31,
+    "incidents": 70,
+    "flagged": 1,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 53,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 10,
+    "hours": 21.743888888888854,
+    "fa_day": 11.037583995503223,
+    "fa_up": 18.722191956442103
+   },
+   "test_snatch": {
+    "caught": 17,
+    "incidents": 36,
+    "fa": 7,
+    "hours": 6.761933333333338,
+    "fa_day": 24.84496544380797,
+    "fa_up": 46.66634758181152
+   },
+   "test_fa_day": 14.312865519870417,
+   "test_fa_up": 21.46865006094956
+  },
+  {
+   "pipeline": "r4_sum",
+   "point": "budget 10",
+   "budget": 10.0,
+   "line": 0.4320689228907437,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 8,
+    "hours": 21.00055555555553,
+    "fa_day": 9.142615274728193,
+    "fa_up": 16.496306121438103
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 8,
+     "hours": 21.00055555555553,
+     "fa_day": 9.142615274728193,
+     "fa_up": 16.496306121438103
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 34,
+    "incidents": 70,
+    "flagged": 1,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 60,
+    "incidents": 100,
+    "flagged": 2,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 16,
+    "hours": 21.743888888888854,
+    "fa_day": 17.66013439280516,
+    "fa_up": 26.82263560984073
+   },
+   "test_snatch": {
+    "caught": 20,
+    "incidents": 36,
+    "fa": 14,
+    "hours": 6.761933333333338,
+    "fa_day": 49.68993088761594,
+    "fa_up": 77.68128374166746
+   },
+   "test_fa_day": 25.257997976241917,
+   "test_fa_up": 34.25869194909544
+  },
+  {
+   "pipeline": "r4_sum",
+   "point": "budget 14.4",
+   "budget": 14.4,
+   "line": 0.3010349798669562,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 12,
+    "hours": 21.00055555555553,
+    "fa_day": 13.71392291209229,
+    "fa_up": 22.21949141695537
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 12,
+     "hours": 21.00055555555553,
+     "fa_day": 13.71392291209229,
+     "fa_up": 22.21949141695537
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 36,
+    "incidents": 70,
+    "flagged": 1,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 68,
+    "incidents": 100,
+    "flagged": 2,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 22,
+    "hours": 21.743888888888854,
+    "fa_day": 24.28268479010709,
+    "fa_up": 34.674360634825085
+   },
+   "test_snatch": {
+    "caught": 23,
+    "incidents": 36,
+    "fa": 22,
+    "hours": 6.761933333333338,
+    "fa_day": 78.08417710911075,
+    "fa_up": 111.4999819977863
+   },
+   "test_fa_day": 37.04506369848815,
+   "test_fa_up": 47.63038340470016
+  },
+  {
+   "pipeline": "r4_sum",
+   "point": "budget 20",
+   "budget": 20.0,
+   "line": 0.09957466519619096,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 17,
+    "hours": 21.00055555555553,
+    "fa_day": 19.42805745879741,
+    "fa_up": 29.141206306165216
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 17,
+     "hours": 21.00055555555553,
+     "fa_day": 19.42805745879741,
+     "fa_up": 29.141206306165216
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 37,
+    "incidents": 70,
+    "flagged": 2,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 71,
+    "incidents": 100,
+    "flagged": 2,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 32,
+    "hours": 21.743888888888854,
+    "fa_day": 35.32026878561032,
+    "fa_up": 47.44224432741235
+   },
+   "test_snatch": {
+    "caught": 24,
+    "incidents": 36,
+    "fa": 38,
+    "hours": 6.761933333333338,
+    "fa_day": 134.87266955210038,
+    "fa_up": 176.78422264215442
+   },
+   "test_fa_day": 58.93532861123114,
+   "test_fa_up": 71.9049728270056
+  },
+  {
+   "pipeline": "new_sum_g9",
+   "point": "budget 1",
+   "budget": 1.0,
+   "line": 1.7358470320116643,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 0,
+    "hours": 21.00055555555553,
+    "fa_day": 0.0,
+    "fa_up": 3.423603455398868
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 21.00055555555553,
+     "fa_day": 0.0,
+     "fa_up": 3.423603455398868
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 18,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 36,
+    "incidents": 100,
+    "flagged": 0,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 2,
+    "hours": 21.743888888888854,
+    "fa_day": 2.207516799100645,
+    "fa_up": 6.9490350919765564
+   },
+   "test_snatch": {
+    "caught": 21,
+    "incidents": 36,
+    "fa": 50,
+    "hours": 6.761933333333338,
+    "fa_day": 177.46403888434264,
+    "fa_up": 224.62359556407898
+   },
+   "test_fa_day": 43.780529825485985,
+   "test_fa_up": 55.15987178839597
+  },
+  {
+   "pipeline": "new_sum_g9",
+   "point": "budget 5",
+   "budget": 5.0,
+   "line": 0.7244936728611006,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 4,
+    "hours": 21.00055555555553,
+    "fa_day": 4.571307637364097,
+    "fa_up": 10.460887858806476
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 4,
+     "hours": 21.00055555555553,
+     "fa_day": 4.571307637364097,
+     "fa_up": 10.460887858806476
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 32,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 64,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 16,
+    "hours": 21.743888888888854,
+    "fa_day": 17.66013439280516,
+    "fa_up": 26.82263560984073
+   },
+   "test_snatch": {
+    "caught": 26,
+    "incidents": 36,
+    "fa": 134,
+    "hours": 6.761933333333338,
+    "fa_day": 475.6036242100382,
+    "fa_up": 548.9419852684877
+   },
+   "test_fa_day": 126.28998988120958,
+   "test_fa_up": 144.61437257044636
+  },
+  {
+   "pipeline": "new_sum_g9",
+   "point": "budget 10",
+   "budget": 10.0,
+   "line": 0.35821306148672,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 8,
+    "hours": 21.00055555555553,
+    "fa_day": 9.142615274728193,
+    "fa_up": 16.496306121438103
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 8,
+     "hours": 21.00055555555553,
+     "fa_day": 9.142615274728193,
+     "fa_up": 16.496306121438103
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 36,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 69,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 23,
+    "hours": 21.743888888888854,
+    "fa_day": 25.386443189657413,
+    "fa_up": 35.96639179123408
+   },
+   "test_snatch": {
+    "caught": 26,
+    "incidents": 36,
+    "fa": 151,
+    "hours": 6.761933333333338,
+    "fa_day": 535.9413974307147,
+    "fa_up": 613.4275966483741
+   },
+   "test_fa_day": 146.49638826220314,
+   "test_fa_up": 166.12427755054955
+  },
+  {
+   "pipeline": "new_sum_g9",
+   "point": "budget 14.4",
+   "budget": 14.4,
+   "line": -0.016434078732708163,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 12,
+    "hours": 21.00055555555553,
+    "fa_day": 13.71392291209229,
+    "fa_up": 22.21949141695537
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 12,
+     "hours": 21.00055555555553,
+     "fa_day": 13.71392291209229,
+     "fa_up": 22.21949141695537
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 37,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 73,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 31,
+    "hours": 21.743888888888854,
+    "fa_day": 34.216510386059994,
+    "fa_up": 46.178635939670826
+   },
+   "test_snatch": {
+    "caught": 27,
+    "incidents": 36,
+    "fa": 147,
+    "hours": 6.761933333333338,
+    "fa_day": 521.7442743199673,
+    "fa_up": 598.276326522987
+   },
+   "test_fa_day": 149.86412132570206,
+   "test_fa_up": 169.70034185791124
+  },
+  {
+   "pipeline": "new_sum_g9",
+   "point": "budget 20",
+   "budget": 20.0,
+   "line": -0.4491845349919485,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 17,
+    "hours": 21.00055555555553,
+    "fa_day": 19.42805745879741,
+    "fa_up": 29.141206306165216
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 17,
+     "hours": 21.00055555555553,
+     "fa_day": 19.42805745879741,
+     "fa_up": 29.141206306165216
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 39,
+    "incidents": 70,
+    "flagged": 1,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 76,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 46,
+    "hours": 21.743888888888854,
+    "fa_day": 50.772886379314826,
+    "fa_up": 64.9184615006686
+   },
+   "test_snatch": {
+    "caught": 29,
+    "incidents": 36,
+    "fa": 85,
+    "hours": 6.761933333333338,
+    "fa_day": 301.68886610338245,
+    "fa_up": 361.31947829333257
+   },
+   "test_fa_day": 110.29325782958969,
+   "test_fa_up": 127.51006996219874
+  },
+  {
+   "pipeline": "new_sum_g9_s",
+   "point": "budget 1",
+   "budget": 1.0,
+   "line": 1.7358470320116643,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 0,
+    "hours": 21.00055555555553,
+    "fa_day": 0.0,
+    "fa_up": 3.423603455398868
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 21.00055555555553,
+     "fa_day": 0.0,
+     "fa_up": 3.423603455398868
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 18,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 36,
+    "incidents": 100,
+    "flagged": 0,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 2,
+    "hours": 21.743888888888854,
+    "fa_day": 2.207516799100645,
+    "fa_up": 6.9490350919765564
+   },
+   "test_snatch": {
+    "caught": 21,
+    "incidents": 36,
+    "fa": 50,
+    "hours": 6.761933333333338,
+    "fa_day": 177.46403888434264,
+    "fa_up": 224.62359556407898
+   },
+   "test_fa_day": 43.780529825485985,
+   "test_fa_up": 55.15987178839597
+  },
+  {
+   "pipeline": "new_sum_g9_s",
+   "point": "budget 5",
+   "budget": 5.0,
+   "line": 0.7244936728611006,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 4,
+    "hours": 21.00055555555553,
+    "fa_day": 4.571307637364097,
+    "fa_up": 10.460887858806476
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 4,
+     "hours": 21.00055555555553,
+     "fa_day": 4.571307637364097,
+     "fa_up": 10.460887858806476
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 38,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 66,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 16,
+    "hours": 21.743888888888854,
+    "fa_day": 17.66013439280516,
+    "fa_up": 26.82263560984073
+   },
+   "test_snatch": {
+    "caught": 26,
+    "incidents": 36,
+    "fa": 134,
+    "hours": 6.761933333333338,
+    "fa_day": 475.6036242100382,
+    "fa_up": 548.9419852684877
+   },
+   "test_fa_day": 126.28998988120958,
+   "test_fa_up": 144.61437257044636
+  },
+  {
+   "pipeline": "new_sum_g9_s",
+   "point": "budget 10",
+   "budget": 10.0,
+   "line": 0.35821306148672,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 8,
+    "hours": 21.00055555555553,
+    "fa_day": 9.142615274728193,
+    "fa_up": 16.496306121438103
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 8,
+     "hours": 21.00055555555553,
+     "fa_day": 9.142615274728193,
+     "fa_up": 16.496306121438103
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 45,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 71,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 23,
+    "hours": 21.743888888888854,
+    "fa_day": 25.386443189657413,
+    "fa_up": 35.96639179123408
+   },
+   "test_snatch": {
+    "caught": 26,
+    "incidents": 36,
+    "fa": 151,
+    "hours": 6.761933333333338,
+    "fa_day": 535.9413974307147,
+    "fa_up": 613.4275966483741
+   },
+   "test_fa_day": 146.49638826220314,
+   "test_fa_up": 166.12427755054955
+  },
+  {
+   "pipeline": "new_sum_g9_s",
+   "point": "budget 14.4",
+   "budget": 14.4,
+   "line": -0.016434078732708163,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 12,
+    "hours": 21.00055555555553,
+    "fa_day": 13.71392291209229,
+    "fa_up": 22.21949141695537
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 12,
+     "hours": 21.00055555555553,
+     "fa_day": 13.71392291209229,
+     "fa_up": 22.21949141695537
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 47,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 76,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 31,
+    "hours": 21.743888888888854,
+    "fa_day": 34.216510386059994,
+    "fa_up": 46.178635939670826
+   },
+   "test_snatch": {
+    "caught": 27,
+    "incidents": 36,
+    "fa": 147,
+    "hours": 6.761933333333338,
+    "fa_day": 521.7442743199673,
+    "fa_up": 598.276326522987
+   },
+   "test_fa_day": 149.86412132570206,
+   "test_fa_up": 169.70034185791124
+  },
+  {
+   "pipeline": "new_sum_g9_s",
+   "point": "budget 20",
+   "budget": 20.0,
+   "line": -0.4491845349919485,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 17,
+    "hours": 21.00055555555553,
+    "fa_day": 19.42805745879741,
+    "fa_up": 29.141206306165216
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 17,
+     "hours": 21.00055555555553,
+     "fa_day": 19.42805745879741,
+     "fa_up": 29.141206306165216
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 52,
+    "incidents": 70,
+    "flagged": 1,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 79,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 46,
+    "hours": 21.743888888888854,
+    "fa_day": 50.772886379314826,
+    "fa_up": 64.9184615006686
+   },
+   "test_snatch": {
+    "caught": 29,
+    "incidents": 36,
+    "fa": 85,
+    "hours": 6.761933333333338,
+    "fa_day": 301.68886610338245,
+    "fa_up": 361.31947829333257
+   },
+   "test_fa_day": 110.29325782958969,
+   "test_fa_up": 127.51006996219874
+  },
+  {
+   "pipeline": "new_sum_g8",
+   "point": "budget 1",
+   "budget": 1.0,
+   "line": 1.7358470320116643,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 0,
+    "hours": 21.00055555555553,
+    "fa_day": 0.0,
+    "fa_up": 3.423603455398868
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 21.00055555555553,
+     "fa_day": 0.0,
+     "fa_up": 3.423603455398868
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 18,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 36,
+    "incidents": 100,
+    "flagged": 0,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 3,
+    "hours": 21.743888888888854,
+    "fa_day": 3.311275198650967,
+    "fa_up": 8.558163519933936
+   },
+   "test_snatch": {
+    "caught": 21,
+    "incidents": 36,
+    "fa": 50,
+    "hours": 6.761933333333338,
+    "fa_day": 177.46403888434264,
+    "fa_up": 224.62359556407898
+   },
+   "test_fa_day": 44.62246309136072,
+   "test_fa_up": 56.09669238643559
+  },
+  {
+   "pipeline": "new_sum_g8",
+   "point": "budget 5",
+   "budget": 5.0,
+   "line": 0.7244936728611006,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 4,
+    "hours": 21.00055555555553,
+    "fa_day": 4.571307637364097,
+    "fa_up": 10.460887858806476
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 4,
+     "hours": 21.00055555555553,
+     "fa_day": 4.571307637364097,
+     "fa_up": 10.460887858806476
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 34,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 66,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 15,
+    "hours": 21.743888888888854,
+    "fa_day": 16.556375993254836,
+    "fa_up": 25.493650978257406
+   },
+   "test_snatch": {
+    "caught": 27,
+    "incidents": 36,
+    "fa": 134,
+    "hours": 6.761933333333338,
+    "fa_day": 475.6036242100382,
+    "fa_up": 548.9419852684877
+   },
+   "test_fa_day": 125.44805661533485,
+   "test_fa_up": 143.71595084570274
+  },
+  {
+   "pipeline": "new_sum_g8",
+   "point": "budget 10",
+   "budget": 10.0,
+   "line": 0.37985190248784495,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 8,
+    "hours": 21.00055555555553,
+    "fa_day": 9.142615274728193,
+    "fa_up": 16.496306121438103
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 8,
+     "hours": 21.00055555555553,
+     "fa_day": 9.142615274728193,
+     "fa_up": 16.496306121438103
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 38,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 72,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 25,
+    "hours": 21.743888888888854,
+    "fa_day": 27.59395998875806,
+    "fa_up": 38.53891676692614
+   },
+   "test_snatch": {
+    "caught": 27,
+    "incidents": 36,
+    "fa": 150,
+    "hours": 6.761933333333338,
+    "fa_day": 532.3921166530279,
+    "fa_up": 609.6409698318055
+   },
+   "test_fa_day": 147.33832152807787,
+   "test_fa_up": 167.01851525711268
+  },
+  {
+   "pipeline": "new_sum_g8",
+   "point": "budget 14.4",
+   "budget": 14.4,
+   "line": 0.1566204055372295,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 12,
+    "hours": 21.00055555555553,
+    "fa_day": 13.71392291209229,
+    "fa_up": 22.21949141695537
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 12,
+     "hours": 21.00055555555553,
+     "fa_day": 13.71392291209229,
+     "fa_up": 22.21949141695537
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 39,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 77,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 31,
+    "hours": 21.743888888888854,
+    "fa_day": 34.216510386059994,
+    "fa_up": 46.178635939670826
+   },
+   "test_snatch": {
+    "caught": 28,
+    "incidents": 36,
+    "fa": 160,
+    "hours": 6.761933333333338,
+    "fa_day": 567.8849244298964,
+    "fa_up": 647.4729981721474
+   },
+   "test_fa_day": 160.80925378207354,
+   "test_fa_up": 181.306926588356
+  },
+  {
+   "pipeline": "new_sum_g8",
+   "point": "budget 20",
+   "budget": 20.0,
+   "line": -0.18193131211892866,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 17,
+    "hours": 21.00055555555553,
+    "fa_day": 19.42805745879741,
+    "fa_up": 29.141206306165216
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 17,
+     "hours": 21.00055555555553,
+     "fa_day": 19.42805745879741,
+     "fa_up": 29.141206306165216
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 40,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 80,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 40,
+    "hours": 21.743888888888854,
+    "fa_day": 44.15033598201289,
+    "fa_up": 57.47200352011855
+   },
+   "test_snatch": {
+    "caught": 29,
+    "incidents": 36,
+    "fa": 118,
+    "hours": 6.761933333333338,
+    "fa_day": 418.81513176704857,
+    "fa_up": 488.0030849357205
+   },
+   "test_fa_day": 133.02545600820744,
+   "test_fa_up": 151.79516408065388
+  },
+  {
+   "pipeline": "new_sum_g8_s",
+   "point": "budget 1",
+   "budget": 1.0,
+   "line": 1.7358470320116643,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 0,
+    "hours": 21.00055555555553,
+    "fa_day": 0.0,
+    "fa_up": 3.423603455398868
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 21.00055555555553,
+     "fa_day": 0.0,
+     "fa_up": 3.423603455398868
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 18,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 36,
+    "incidents": 100,
+    "flagged": 0,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 3,
+    "hours": 21.743888888888854,
+    "fa_day": 3.311275198650967,
+    "fa_up": 8.558163519933936
+   },
+   "test_snatch": {
+    "caught": 21,
+    "incidents": 36,
+    "fa": 50,
+    "hours": 6.761933333333338,
+    "fa_day": 177.46403888434264,
+    "fa_up": 224.62359556407898
+   },
+   "test_fa_day": 44.62246309136072,
+   "test_fa_up": 56.09669238643559
+  },
+  {
+   "pipeline": "new_sum_g8_s",
+   "point": "budget 5",
+   "budget": 5.0,
+   "line": 0.7244936728611006,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 4,
+    "hours": 21.00055555555553,
+    "fa_day": 4.571307637364097,
+    "fa_up": 10.460887858806476
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 4,
+     "hours": 21.00055555555553,
+     "fa_day": 4.571307637364097,
+     "fa_up": 10.460887858806476
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 37,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 68,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 15,
+    "hours": 21.743888888888854,
+    "fa_day": 16.556375993254836,
+    "fa_up": 25.493650978257406
+   },
+   "test_snatch": {
+    "caught": 27,
+    "incidents": 36,
+    "fa": 134,
+    "hours": 6.761933333333338,
+    "fa_day": 475.6036242100382,
+    "fa_up": 548.9419852684877
+   },
+   "test_fa_day": 125.44805661533485,
+   "test_fa_up": 143.71595084570274
+  },
+  {
+   "pipeline": "new_sum_g8_s",
+   "point": "budget 10",
+   "budget": 10.0,
+   "line": 0.37985190248784495,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 8,
+    "hours": 21.00055555555553,
+    "fa_day": 9.142615274728193,
+    "fa_up": 16.496306121438103
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 8,
+     "hours": 21.00055555555553,
+     "fa_day": 9.142615274728193,
+     "fa_up": 16.496306121438103
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 45,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 74,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 25,
+    "hours": 21.743888888888854,
+    "fa_day": 27.59395998875806,
+    "fa_up": 38.53891676692614
+   },
+   "test_snatch": {
+    "caught": 27,
+    "incidents": 36,
+    "fa": 150,
+    "hours": 6.761933333333338,
+    "fa_day": 532.3921166530279,
+    "fa_up": 609.6409698318055
+   },
+   "test_fa_day": 147.33832152807787,
+   "test_fa_up": 167.01851525711268
+  },
+  {
+   "pipeline": "new_sum_g8_s",
+   "point": "budget 14.4",
+   "budget": 14.4,
+   "line": 0.1566204055372295,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 12,
+    "hours": 21.00055555555553,
+    "fa_day": 13.71392291209229,
+    "fa_up": 22.21949141695537
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 12,
+     "hours": 21.00055555555553,
+     "fa_day": 13.71392291209229,
+     "fa_up": 22.21949141695537
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 48,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 79,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 31,
+    "hours": 21.743888888888854,
+    "fa_day": 34.216510386059994,
+    "fa_up": 46.178635939670826
+   },
+   "test_snatch": {
+    "caught": 28,
+    "incidents": 36,
+    "fa": 160,
+    "hours": 6.761933333333338,
+    "fa_day": 567.8849244298964,
+    "fa_up": 647.4729981721474
+   },
+   "test_fa_day": 160.80925378207354,
+   "test_fa_up": 181.306926588356
+  },
+  {
+   "pipeline": "new_sum_g8_s",
+   "point": "budget 20",
+   "budget": 20.0,
+   "line": -0.18193131211892866,
+   "val12": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 17,
+    "hours": 21.00055555555553,
+    "fa_day": 19.42805745879741,
+    "fa_up": 29.141206306165216
+   },
+   "val_sets": [
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 17,
+     "hours": 21.00055555555553,
+     "fa_day": 19.42805745879741,
+     "fa_up": 29.141206306165216
+    },
+    {
+     "caught": 0,
+     "incidents": 0,
+     "fa": 0,
+     "hours": 3.9991555555555554,
+     "fa_day": 0.0,
+     "fa_up": 17.97818903678727
+    }
+   ],
+   "val_ex": {
+    "caught": 50,
+    "incidents": 70,
+    "flagged": 0,
+    "normals": 29
+   },
+   "test_ex": {
+    "caught": 83,
+    "incidents": 100,
+    "flagged": 1,
+    "normals": 59
+   },
+   "test_meva": {
+    "caught": 0,
+    "incidents": 0,
+    "fa": 40,
+    "hours": 21.743888888888854,
+    "fa_day": 44.15033598201289,
+    "fa_up": 57.47200352011855
+   },
+   "test_snatch": {
+    "caught": 29,
+    "incidents": 36,
+    "fa": 118,
+    "hours": 6.761933333333338,
+    "fa_day": 418.81513176704857,
+    "fa_up": 488.0030849357205
+   },
+   "test_fa_day": 133.02545600820744,
+   "test_fa_up": 151.79516408065388
+  }
+ ],
+ "chosen": {
+  "1.0": "new_sum_g9",
+  "5.0": "new_gate_g9_s",
+  "10.0": "new_sum_g9_s",
+  "14.4": "new_sum_g8_s",
+  "20.0": "new_sum_g9_s"
+ }
+}

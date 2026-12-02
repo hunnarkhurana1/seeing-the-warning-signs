@@ -1,0 +1,8743 @@
+[
+ {
+  "label": "chosen on validation (read2_g8)",
+  "pipeline": "read2_g8",
+  "fold": "A",
+  "line": 0.47661466200659763,
+  "videos": 140,
+  "hours_all": 4.246666666666667,
+  "events": [
+   {
+    "video": "uct_Abuse028_x264",
+    "start": 5.5,
+    "end": 8.0,
+    "behaviour": "Abuse",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Abuse030_x264",
+    "start": 42.5,
+    "end": 45.3,
+    "behaviour": "Abuse",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arrest001_x264",
+    "start": 39.5,
+    "end": 49.5,
+    "behaviour": "Arrest",
+    "best": 0.974,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest007_x264",
+    "start": 51.0,
+    "end": 72.0,
+    "behaviour": "Arrest",
+    "best": 0.066,
+    "caught": false
+   },
+   {
+    "video": "uct_Arrest024_x264",
+    "start": 33.5,
+    "end": 103.5,
+    "behaviour": "Arrest",
+    "best": 0.386,
+    "caught": false
+   },
+   {
+    "video": "uct_Arrest030_x264",
+    "start": 184.5,
+    "end": 240.0,
+    "behaviour": "Arrest",
+    "best": 0.912,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest039_x264",
+    "start": 240.5,
+    "end": 344.5,
+    "behaviour": "Arrest",
+    "best": 0.893,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson007_x264",
+    "start": 75.0,
+    "end": 190.0,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson009_x264",
+    "start": 7.3,
+    "end": 10.5,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson010_x264",
+    "start": 29.5,
+    "end": 41.0,
+    "behaviour": "Arson",
+    "best": 0.881,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson011_x264",
+    "start": 5.0,
+    "end": 14.0,
+    "behaviour": "Arson",
+    "best": 0.377,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson011_x264",
+    "start": 22.7,
+    "end": 42.2,
+    "behaviour": "Arson",
+    "best": 0.377,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson016_x264",
+    "start": 33.3,
+    "end": 59.9,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson018_x264",
+    "start": 9.0,
+    "end": 20.0,
+    "behaviour": "Arson",
+    "best": 0.825,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson022_x264",
+    "start": 116.7,
+    "end": 133.3,
+    "behaviour": "Arson",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson035_x264",
+    "start": 20.0,
+    "end": 30.0,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson041_x264",
+    "start": 71.0,
+    "end": 120.5,
+    "behaviour": "Arson",
+    "best": 0.595,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault006_x264",
+    "start": 39.5,
+    "end": 269.9,
+    "behaviour": "Assault",
+    "best": 0.995,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 377.7,
+    "end": 389.3,
+    "behaviour": "Assault",
+    "best": 0.503,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 408.7,
+    "end": 431.0,
+    "behaviour": "Assault",
+    "best": 0.703,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault011_x264",
+    "start": 12.5,
+    "end": 32.0,
+    "behaviour": "Assault",
+    "best": 0.979,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary005_x264",
+    "start": 157.0,
+    "end": 168.0,
+    "behaviour": "Burglary",
+    "best": 0.812,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary017_x264",
+    "start": 5.0,
+    "end": 20.0,
+    "behaviour": "Burglary",
+    "best": 0.027,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary018_x264",
+    "start": 24.0,
+    "end": 35.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary021_x264",
+    "start": 2.0,
+    "end": 6.7,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary021_x264",
+    "start": 28.0,
+    "end": 44.7,
+    "behaviour": "Burglary",
+    "best": 0.435,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary024_x264",
+    "start": 2.0,
+    "end": 41.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary032_x264",
+    "start": 43.0,
+    "end": 123.0,
+    "behaviour": "Burglary",
+    "best": 0.753,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary033_x264",
+    "start": 2.0,
+    "end": 11.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary035_x264",
+    "start": 0.0,
+    "end": 58.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary037_x264",
+    "start": 8.0,
+    "end": 60.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary061_x264",
+    "start": 140.0,
+    "end": 190.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary076_x264",
+    "start": 53.0,
+    "end": 143.3,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary079_x264",
+    "start": 258.3,
+    "end": 357.0,
+    "behaviour": "Burglary",
+    "best": 0.99,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary092_x264",
+    "start": 8.0,
+    "end": 14.0,
+    "behaviour": "Burglary",
+    "best": 0.47,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion002_x264",
+    "start": 50.0,
+    "end": 70.0,
+    "behaviour": "Explosion",
+    "best": 0.686,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion004_x264",
+    "start": 2.5,
+    "end": 7.5,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 53.0,
+    "end": 76.0,
+    "behaviour": "Explosion",
+    "best": 0.248,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion008_x264",
+    "start": 33.5,
+    "end": 41.5,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion010_x264",
+    "start": 9.5,
+    "end": 36.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion011_x264",
+    "start": 26.5,
+    "end": 31.5,
+    "behaviour": "Explosion",
+    "best": 0.044,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion013_x264",
+    "start": 84.0,
+    "end": 99.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion016_x264",
+    "start": 6.0,
+    "end": 15.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion017_x264",
+    "start": 33.0,
+    "end": 48.0,
+    "behaviour": "Explosion",
+    "best": 0.688,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion020_x264",
+    "start": 2.0,
+    "end": 9.0,
+    "behaviour": "Explosion",
+    "best": 0.937,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion021_x264",
+    "start": 4.5,
+    "end": 9.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion022_x264",
+    "start": 74.3,
+    "end": 80.7,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion025_x264",
+    "start": 8.7,
+    "end": 14.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion027_x264",
+    "start": 3.5,
+    "end": 6.0,
+    "behaviour": "Explosion",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion028_x264",
+    "start": 9.3,
+    "end": 23.3,
+    "behaviour": "Explosion",
+    "best": 0.761,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion029_x264",
+    "start": 61.0,
+    "end": 67.3,
+    "behaviour": "Explosion",
+    "best": 0.322,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion033_x264",
+    "start": 32.3,
+    "end": 45.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion033_x264",
+    "start": 51.7,
+    "end": 105.2,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion035_x264",
+    "start": 8.3,
+    "end": 11.7,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion036_x264",
+    "start": 65.0,
+    "end": 69.0,
+    "behaviour": "Explosion",
+    "best": 0.872,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion039_x264",
+    "start": 2.0,
+    "end": 5.0,
+    "behaviour": "Explosion",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion043_x264",
+    "start": 148.7,
+    "end": 153.3,
+    "behaviour": "Explosion",
+    "best": 0.804,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting003_x264",
+    "start": 60.7,
+    "end": 103.4,
+    "behaviour": "Fighting",
+    "best": 0.97,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting018_x264",
+    "start": 2.7,
+    "end": 14.0,
+    "behaviour": "Fighting",
+    "best": 0.83,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting033_x264",
+    "start": 19.0,
+    "end": 28.0,
+    "behaviour": "Fighting",
+    "best": 0.861,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting042_x264",
+    "start": 9.7,
+    "end": 40.0,
+    "behaviour": "Fighting",
+    "best": 0.984,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting047_x264",
+    "start": 6.7,
+    "end": 61.0,
+    "behaviour": "Fighting",
+    "best": 0.938,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents001_x264",
+    "start": 7.0,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents002_x264",
+    "start": 8.0,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.13,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents004_x264",
+    "start": 4.7,
+    "end": 6.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents009_x264",
+    "start": 7.0,
+    "end": 8.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.885,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents010_x264",
+    "start": 7.7,
+    "end": 9.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.403,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents011_x264",
+    "start": 8.7,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.432,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents012_x264",
+    "start": 8.3,
+    "end": 13.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents016_x264",
+    "start": 17.7,
+    "end": 24.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.669,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents017_x264",
+    "start": 2.0,
+    "end": 4.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.594,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents019_x264",
+    "start": 25.0,
+    "end": 30.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.766,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents020_x264",
+    "start": 20.3,
+    "end": 24.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.78,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents021_x264",
+    "start": 1.0,
+    "end": 3.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.936,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents022_x264",
+    "start": 4.0,
+    "end": 7.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.633,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents121_x264",
+    "start": 11.0,
+    "end": 13.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents122_x264",
+    "start": 10.0,
+    "end": 12.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents123_x264",
+    "start": 4.3,
+    "end": 7.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.254,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents124_x264",
+    "start": 8.3,
+    "end": 14.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.357,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents125_x264",
+    "start": 16.3,
+    "end": 20.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.124,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents127_x264",
+    "start": 72.0,
+    "end": 76.7,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents128_x264",
+    "start": 3.0,
+    "end": 6.7,
+    "behaviour": "RoadAccidents",
+    "best": 0.802,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents131_x264",
+    "start": 6.0,
+    "end": 8.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents132_x264",
+    "start": 7.3,
+    "end": 10.7,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents133_x264",
+    "start": 9.0,
+    "end": 15.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.754,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery048_x264",
+    "start": 15.0,
+    "end": 31.0,
+    "behaviour": "Robbery",
+    "best": 0.95,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery050_x264",
+    "start": 16.5,
+    "end": 47.0,
+    "behaviour": "Robbery",
+    "best": 0.945,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery102_x264",
+    "start": 36.0,
+    "end": 52.0,
+    "behaviour": "Robbery",
+    "best": 0.996,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery106_x264",
+    "start": 16.0,
+    "end": 20.0,
+    "behaviour": "Robbery",
+    "best": 0.816,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery137_x264",
+    "start": 4.5,
+    "end": 65.0,
+    "behaviour": "Robbery",
+    "best": 0.751,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting002_x264",
+    "start": 34.0,
+    "end": 36.7,
+    "behaviour": "Shooting",
+    "best": 0.814,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting004_x264",
+    "start": 16.7,
+    "end": 22.0,
+    "behaviour": "Shooting",
+    "best": 0.851,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting007_x264",
+    "start": 1.5,
+    "end": 5.5,
+    "behaviour": "Shooting",
+    "best": 0.662,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting008_x264",
+    "start": 2.5,
+    "end": 10.5,
+    "behaviour": "Shooting",
+    "best": 0.981,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting010_x264",
+    "start": 36.5,
+    "end": 42.0,
+    "behaviour": "Shooting",
+    "best": 0.995,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting011_x264",
+    "start": 49.3,
+    "end": 58.3,
+    "behaviour": "Shooting",
+    "best": 0.712,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting013_x264",
+    "start": 28.7,
+    "end": 31.5,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting015_x264",
+    "start": 28.5,
+    "end": 57.2,
+    "behaviour": "Shooting",
+    "best": 0.625,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting018_x264",
+    "start": 10.5,
+    "end": 16.0,
+    "behaviour": "Shooting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting019_x264",
+    "start": 34.0,
+    "end": 48.5,
+    "behaviour": "Shooting",
+    "best": 0.951,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting021_x264",
+    "start": 16.0,
+    "end": 21.0,
+    "behaviour": "Shooting",
+    "best": 0.918,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting022_x264",
+    "start": 95.0,
+    "end": 110.0,
+    "behaviour": "Shooting",
+    "best": 0.905,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting024_x264",
+    "start": 24.0,
+    "end": 43.5,
+    "behaviour": "Shooting",
+    "best": 0.569,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting026_x264",
+    "start": 6.5,
+    "end": 20.0,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting028_x264",
+    "start": 9.5,
+    "end": 18.5,
+    "behaviour": "Shooting",
+    "best": 0.682,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 266.5,
+    "end": 273.5,
+    "behaviour": "Shooting",
+    "best": 0.932,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting033_x264",
+    "start": 56.0,
+    "end": 66.7,
+    "behaviour": "Shooting",
+    "best": 0.993,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting034_x264",
+    "start": 32.0,
+    "end": 35.0,
+    "behaviour": "Shooting",
+    "best": 0.619,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting037_x264",
+    "start": 4.7,
+    "end": 8.7,
+    "behaviour": "Shooting",
+    "best": 0.128,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting043_x264",
+    "start": 31.5,
+    "end": 41.0,
+    "behaviour": "Shooting",
+    "best": 0.955,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 133.5,
+    "end": 141.0,
+    "behaviour": "Shooting",
+    "best": 0.808,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 158.7,
+    "end": 169.6,
+    "behaviour": "Shooting",
+    "best": 0.943,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting047_x264",
+    "start": 72.0,
+    "end": 130.0,
+    "behaviour": "Shooting",
+    "best": 0.941,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting047_x264",
+    "start": 162.0,
+    "end": 220.0,
+    "behaviour": "Shooting",
+    "best": 0.993,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting048_x264",
+    "start": 47.0,
+    "end": 57.7,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting001_x264",
+    "start": 51.7,
+    "end": 66.7,
+    "behaviour": "Shoplifting",
+    "best": 0.508,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting004_x264",
+    "start": 73.3,
+    "end": 163.3,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting005_x264",
+    "start": 24.0,
+    "end": 31.0,
+    "behaviour": "Shoplifting",
+    "best": 0.95,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting007_x264",
+    "start": 18.3,
+    "end": 25.3,
+    "behaviour": "Shoplifting",
+    "best": 0.607,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting007_x264",
+    "start": 154.3,
+    "end": 164.0,
+    "behaviour": "Shoplifting",
+    "best": 0.207,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting010_x264",
+    "start": 25.0,
+    "end": 30.7,
+    "behaviour": "Shoplifting",
+    "best": 0.502,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting010_x264",
+    "start": 51.7,
+    "end": 65.7,
+    "behaviour": "Shoplifting",
+    "best": 0.579,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting015_x264",
+    "start": 67.0,
+    "end": 72.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting016_x264",
+    "start": 21.0,
+    "end": 24.0,
+    "behaviour": "Shoplifting",
+    "best": 0.031,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting017_x264",
+    "start": 12.0,
+    "end": 14.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting020_x264",
+    "start": 78.0,
+    "end": 82.0,
+    "behaviour": "Shoplifting",
+    "best": 0.886,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting021_x264",
+    "start": 69.0,
+    "end": 74.0,
+    "behaviour": "Shoplifting",
+    "best": 0.654,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting022_x264",
+    "start": 9.0,
+    "end": 14.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting022_x264",
+    "start": 48.0,
+    "end": 52.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting027_x264",
+    "start": 36.0,
+    "end": 38.7,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting027_x264",
+    "start": 49.0,
+    "end": 57.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting028_x264",
+    "start": 19.0,
+    "end": 28.0,
+    "behaviour": "Shoplifting",
+    "best": 0.211,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting029_x264",
+    "start": 34.0,
+    "end": 49.0,
+    "behaviour": "Shoplifting",
+    "best": 0.754,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting031_x264",
+    "start": 4.0,
+    "end": 11.0,
+    "behaviour": "Shoplifting",
+    "best": 0.638,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting033_x264",
+    "start": 21.0,
+    "end": 25.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting034_x264",
+    "start": 245.0,
+    "end": 249.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting037_x264",
+    "start": 38.0,
+    "end": 40.0,
+    "behaviour": "Shoplifting",
+    "best": 0.315,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting039_x264",
+    "start": 73.0,
+    "end": 78.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting044_x264",
+    "start": 369.0,
+    "end": 375.0,
+    "behaviour": "Shoplifting",
+    "best": 0.431,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting049_x264",
+    "start": 34.0,
+    "end": 45.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing019_x264",
+    "start": 91.0,
+    "end": 93.0,
+    "behaviour": "Stealing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing019_x264",
+    "start": 139.0,
+    "end": 145.0,
+    "behaviour": "Stealing",
+    "best": 0.505,
+    "caught": true
+   },
+   {
+    "video": "uct_Stealing036_x264",
+    "start": 42.0,
+    "end": 53.0,
+    "behaviour": "Stealing",
+    "best": 0.665,
+    "caught": true
+   },
+   {
+    "video": "uct_Stealing058_x264",
+    "start": 19.0,
+    "end": 122.0,
+    "behaviour": "Stealing",
+    "best": 0.913,
+    "caught": true
+   },
+   {
+    "video": "uct_Stealing062_x264",
+    "start": 12.0,
+    "end": 35.0,
+    "behaviour": "Stealing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing079_x264",
+    "start": 85.0,
+    "end": 107.0,
+    "behaviour": "Stealing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing079_x264",
+    "start": 117.0,
+    "end": 150.0,
+    "behaviour": "Stealing",
+    "best": 0.9,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism007_x264",
+    "start": 8.0,
+    "end": 25.0,
+    "behaviour": "Vandalism",
+    "best": 0.813,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism015_x264",
+    "start": 67.0,
+    "end": 90.0,
+    "behaviour": "Vandalism",
+    "best": 0.234,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism017_x264",
+    "start": 9.0,
+    "end": 11.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism017_x264",
+    "start": 26.0,
+    "end": 28.0,
+    "behaviour": "Vandalism",
+    "best": 0.091,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism028_x264",
+    "start": 61.0,
+    "end": 66.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism028_x264",
+    "start": 80.0,
+    "end": 89.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism036_x264",
+    "start": 18.0,
+    "end": 26.0,
+    "behaviour": "Vandalism",
+    "best": 0.967,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism036_x264",
+    "start": 33.0,
+    "end": 36.0,
+    "behaviour": "Vandalism",
+    "best": 0.879,
+    "caught": true
+   }
+  ],
+  "false": [],
+  "unjudged": [
+   {
+    "video": "uct_Arrest007_x264",
+    "start": 0.0,
+    "end": 4.0,
+    "top": 0.927,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arrest007_x264",
+    "start": 90.0,
+    "end": 98.0,
+    "top": 0.607,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arrest024_x264",
+    "start": 10.0,
+    "end": 16.0,
+    "top": 0.629,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arrest030_x264",
+    "start": 46.0,
+    "end": 66.0,
+    "top": 0.629,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arrest030_x264",
+    "start": 282.0,
+    "end": 288.0,
+    "top": 0.725,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arrest039_x264",
+    "start": 380.0,
+    "end": 386.0,
+    "top": 0.561,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary017_x264",
+    "start": 62.0,
+    "end": 66.0,
+    "top": 0.562,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary032_x264",
+    "start": 190.0,
+    "end": 196.0,
+    "top": 0.796,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary079_x264",
+    "start": 444.0,
+    "end": 450.0,
+    "top": 0.918,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 0.0,
+    "end": 4.0,
+    "top": 0.634,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 178.0,
+    "end": 282.0,
+    "top": 0.663,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 320.0,
+    "end": 324.0,
+    "top": 0.531,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 436.0,
+    "end": 460.0,
+    "top": 0.509,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion035_x264",
+    "start": 42.0,
+    "end": 94.0,
+    "top": 0.657,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion043_x264",
+    "start": 50.0,
+    "end": 90.0,
+    "top": 0.626,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_RoadAccidents121_x264",
+    "start": 38.0,
+    "end": 56.0,
+    "top": 0.648,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting010_x264",
+    "start": 76.0,
+    "end": 88.0,
+    "top": 0.929,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting019_x264",
+    "start": 80.0,
+    "end": 90.0,
+    "top": 0.783,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting024_x264",
+    "start": 58.0,
+    "end": 64.0,
+    "top": 0.954,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 640.0,
+    "end": 672.0,
+    "top": 0.77,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 4.0,
+    "end": 10.0,
+    "top": 0.632,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting015_x264",
+    "start": 12.0,
+    "end": 18.0,
+    "top": 0.757,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting028_x264",
+    "start": 4.0,
+    "end": 10.0,
+    "top": 0.86,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting034_x264",
+    "start": 76.0,
+    "end": 84.0,
+    "top": 0.81,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting049_x264",
+    "start": 0.0,
+    "end": 26.0,
+    "top": 0.939,
+    "why": "in an incident video, away from its labelled incident"
+   }
+  ],
+  "hours": 0.0,
+  "lookalikes": {}
+ },
+ {
+  "label": "also (look_notord_g8)",
+  "pipeline": "look_notord_g8",
+  "fold": "A",
+  "line": 0.7310585677623749,
+  "videos": 140,
+  "hours_all": 4.246666666666667,
+  "events": [
+   {
+    "video": "uct_Abuse028_x264",
+    "start": 5.5,
+    "end": 8.0,
+    "behaviour": "Abuse",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Abuse030_x264",
+    "start": 42.5,
+    "end": 45.3,
+    "behaviour": "Abuse",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arrest001_x264",
+    "start": 39.5,
+    "end": 49.5,
+    "behaviour": "Arrest",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest007_x264",
+    "start": 51.0,
+    "end": 72.0,
+    "behaviour": "Arrest",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest024_x264",
+    "start": 33.5,
+    "end": 103.5,
+    "behaviour": "Arrest",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest030_x264",
+    "start": 184.5,
+    "end": 240.0,
+    "behaviour": "Arrest",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest039_x264",
+    "start": 240.5,
+    "end": 344.5,
+    "behaviour": "Arrest",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson007_x264",
+    "start": 75.0,
+    "end": 190.0,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson009_x264",
+    "start": 7.3,
+    "end": 10.5,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson010_x264",
+    "start": 29.5,
+    "end": 41.0,
+    "behaviour": "Arson",
+    "best": 0.98,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson011_x264",
+    "start": 5.0,
+    "end": 14.0,
+    "behaviour": "Arson",
+    "best": 0.991,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson011_x264",
+    "start": 22.7,
+    "end": 42.2,
+    "behaviour": "Arson",
+    "best": 0.991,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson016_x264",
+    "start": 33.3,
+    "end": 59.9,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson018_x264",
+    "start": 9.0,
+    "end": 20.0,
+    "behaviour": "Arson",
+    "best": 0.963,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson022_x264",
+    "start": 116.7,
+    "end": 133.3,
+    "behaviour": "Arson",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson035_x264",
+    "start": 20.0,
+    "end": 30.0,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson041_x264",
+    "start": 71.0,
+    "end": 120.5,
+    "behaviour": "Arson",
+    "best": 0.993,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault006_x264",
+    "start": 39.5,
+    "end": 269.9,
+    "behaviour": "Assault",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 377.7,
+    "end": 389.3,
+    "behaviour": "Assault",
+    "best": 0.996,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 408.7,
+    "end": 431.0,
+    "behaviour": "Assault",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault011_x264",
+    "start": 12.5,
+    "end": 32.0,
+    "behaviour": "Assault",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary005_x264",
+    "start": 157.0,
+    "end": 168.0,
+    "behaviour": "Burglary",
+    "best": 0.963,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary017_x264",
+    "start": 5.0,
+    "end": 20.0,
+    "behaviour": "Burglary",
+    "best": 0.622,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary018_x264",
+    "start": 24.0,
+    "end": 35.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary021_x264",
+    "start": 2.0,
+    "end": 6.7,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary021_x264",
+    "start": 28.0,
+    "end": 44.7,
+    "behaviour": "Burglary",
+    "best": 0.993,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary024_x264",
+    "start": 2.0,
+    "end": 41.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary032_x264",
+    "start": 43.0,
+    "end": 123.0,
+    "behaviour": "Burglary",
+    "best": 0.967,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary033_x264",
+    "start": 2.0,
+    "end": 11.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary035_x264",
+    "start": 0.0,
+    "end": 58.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary037_x264",
+    "start": 8.0,
+    "end": 60.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary061_x264",
+    "start": 140.0,
+    "end": 190.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary076_x264",
+    "start": 53.0,
+    "end": 143.3,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary079_x264",
+    "start": 258.3,
+    "end": 357.0,
+    "behaviour": "Burglary",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary092_x264",
+    "start": 8.0,
+    "end": 14.0,
+    "behaviour": "Burglary",
+    "best": 0.905,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion002_x264",
+    "start": 50.0,
+    "end": 70.0,
+    "behaviour": "Explosion",
+    "best": 0.958,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion004_x264",
+    "start": 2.5,
+    "end": 7.5,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 53.0,
+    "end": 76.0,
+    "behaviour": "Explosion",
+    "best": 0.881,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion008_x264",
+    "start": 33.5,
+    "end": 41.5,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion010_x264",
+    "start": 9.5,
+    "end": 36.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion011_x264",
+    "start": 26.5,
+    "end": 31.5,
+    "behaviour": "Explosion",
+    "best": 0.223,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion013_x264",
+    "start": 84.0,
+    "end": 99.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion016_x264",
+    "start": 6.0,
+    "end": 15.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion017_x264",
+    "start": 33.0,
+    "end": 48.0,
+    "behaviour": "Explosion",
+    "best": 0.989,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion020_x264",
+    "start": 2.0,
+    "end": 9.0,
+    "behaviour": "Explosion",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion021_x264",
+    "start": 4.5,
+    "end": 9.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion022_x264",
+    "start": 74.3,
+    "end": 80.7,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion025_x264",
+    "start": 8.7,
+    "end": 14.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion027_x264",
+    "start": 3.5,
+    "end": 6.0,
+    "behaviour": "Explosion",
+    "best": 0.982,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion028_x264",
+    "start": 9.3,
+    "end": 23.3,
+    "behaviour": "Explosion",
+    "best": 0.905,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion029_x264",
+    "start": 61.0,
+    "end": 67.3,
+    "behaviour": "Explosion",
+    "best": 0.924,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion033_x264",
+    "start": 32.3,
+    "end": 45.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion033_x264",
+    "start": 51.7,
+    "end": 105.2,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion035_x264",
+    "start": 8.3,
+    "end": 11.7,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion036_x264",
+    "start": 65.0,
+    "end": 69.0,
+    "behaviour": "Explosion",
+    "best": 0.989,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion039_x264",
+    "start": 2.0,
+    "end": 5.0,
+    "behaviour": "Explosion",
+    "best": 0.988,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion043_x264",
+    "start": 148.7,
+    "end": 153.3,
+    "behaviour": "Explosion",
+    "best": 0.989,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting003_x264",
+    "start": 60.7,
+    "end": 103.4,
+    "behaviour": "Fighting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting018_x264",
+    "start": 2.7,
+    "end": 14.0,
+    "behaviour": "Fighting",
+    "best": 0.997,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting033_x264",
+    "start": 19.0,
+    "end": 28.0,
+    "behaviour": "Fighting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting042_x264",
+    "start": 9.7,
+    "end": 40.0,
+    "behaviour": "Fighting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting047_x264",
+    "start": 6.7,
+    "end": 61.0,
+    "behaviour": "Fighting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents001_x264",
+    "start": 7.0,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents002_x264",
+    "start": 8.0,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.438,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents004_x264",
+    "start": 4.7,
+    "end": 6.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents009_x264",
+    "start": 7.0,
+    "end": 8.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.98,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents010_x264",
+    "start": 7.7,
+    "end": 9.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.881,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents011_x264",
+    "start": 8.7,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.679,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents012_x264",
+    "start": 8.3,
+    "end": 13.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents016_x264",
+    "start": 17.7,
+    "end": 24.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.905,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents017_x264",
+    "start": 2.0,
+    "end": 4.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.893,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents019_x264",
+    "start": 25.0,
+    "end": 30.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.986,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents020_x264",
+    "start": 20.3,
+    "end": 24.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.947,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents021_x264",
+    "start": 1.0,
+    "end": 3.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents022_x264",
+    "start": 4.0,
+    "end": 7.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.963,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents121_x264",
+    "start": 11.0,
+    "end": 13.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents122_x264",
+    "start": 10.0,
+    "end": 12.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents123_x264",
+    "start": 4.3,
+    "end": 7.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.469,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents124_x264",
+    "start": 8.3,
+    "end": 14.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.947,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents125_x264",
+    "start": 16.3,
+    "end": 20.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.651,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents127_x264",
+    "start": 72.0,
+    "end": 76.7,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents128_x264",
+    "start": 3.0,
+    "end": 6.7,
+    "behaviour": "RoadAccidents",
+    "best": 0.991,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents131_x264",
+    "start": 6.0,
+    "end": 8.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents132_x264",
+    "start": 7.3,
+    "end": 10.7,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents133_x264",
+    "start": 9.0,
+    "end": 15.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.984,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery048_x264",
+    "start": 15.0,
+    "end": 31.0,
+    "behaviour": "Robbery",
+    "best": 0.996,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery050_x264",
+    "start": 16.5,
+    "end": 47.0,
+    "behaviour": "Robbery",
+    "best": 0.974,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery102_x264",
+    "start": 36.0,
+    "end": 52.0,
+    "behaviour": "Robbery",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery106_x264",
+    "start": 16.0,
+    "end": 20.0,
+    "behaviour": "Robbery",
+    "best": 0.924,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery137_x264",
+    "start": 4.5,
+    "end": 65.0,
+    "behaviour": "Robbery",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting002_x264",
+    "start": 34.0,
+    "end": 36.7,
+    "behaviour": "Shooting",
+    "best": 0.995,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting004_x264",
+    "start": 16.7,
+    "end": 22.0,
+    "behaviour": "Shooting",
+    "best": 0.997,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting007_x264",
+    "start": 1.5,
+    "end": 5.5,
+    "behaviour": "Shooting",
+    "best": 0.953,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting008_x264",
+    "start": 2.5,
+    "end": 10.5,
+    "behaviour": "Shooting",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting010_x264",
+    "start": 36.5,
+    "end": 42.0,
+    "behaviour": "Shooting",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting011_x264",
+    "start": 49.3,
+    "end": 58.3,
+    "behaviour": "Shooting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting013_x264",
+    "start": 28.7,
+    "end": 31.5,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting015_x264",
+    "start": 28.5,
+    "end": 57.2,
+    "behaviour": "Shooting",
+    "best": 0.982,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting018_x264",
+    "start": 10.5,
+    "end": 16.0,
+    "behaviour": "Shooting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting019_x264",
+    "start": 34.0,
+    "end": 48.5,
+    "behaviour": "Shooting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting021_x264",
+    "start": 16.0,
+    "end": 21.0,
+    "behaviour": "Shooting",
+    "best": 0.996,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting022_x264",
+    "start": 95.0,
+    "end": 110.0,
+    "behaviour": "Shooting",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting024_x264",
+    "start": 24.0,
+    "end": 43.5,
+    "behaviour": "Shooting",
+    "best": 0.977,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting026_x264",
+    "start": 6.5,
+    "end": 20.0,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting028_x264",
+    "start": 9.5,
+    "end": 18.5,
+    "behaviour": "Shooting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 266.5,
+    "end": 273.5,
+    "behaviour": "Shooting",
+    "best": 0.998,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting033_x264",
+    "start": 56.0,
+    "end": 66.7,
+    "behaviour": "Shooting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting034_x264",
+    "start": 32.0,
+    "end": 35.0,
+    "behaviour": "Shooting",
+    "best": 0.977,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting037_x264",
+    "start": 4.7,
+    "end": 8.7,
+    "behaviour": "Shooting",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting043_x264",
+    "start": 31.5,
+    "end": 41.0,
+    "behaviour": "Shooting",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 133.5,
+    "end": 141.0,
+    "behaviour": "Shooting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 158.7,
+    "end": 169.6,
+    "behaviour": "Shooting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting047_x264",
+    "start": 72.0,
+    "end": 130.0,
+    "behaviour": "Shooting",
+    "best": 0.98,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting047_x264",
+    "start": 162.0,
+    "end": 220.0,
+    "behaviour": "Shooting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting048_x264",
+    "start": 47.0,
+    "end": 57.7,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting001_x264",
+    "start": 51.7,
+    "end": 66.7,
+    "behaviour": "Shoplifting",
+    "best": 0.881,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting004_x264",
+    "start": 73.3,
+    "end": 163.3,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting005_x264",
+    "start": 24.0,
+    "end": 31.0,
+    "behaviour": "Shoplifting",
+    "best": 0.905,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting007_x264",
+    "start": 18.3,
+    "end": 25.3,
+    "behaviour": "Shoplifting",
+    "best": 0.679,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting007_x264",
+    "start": 154.3,
+    "end": 164.0,
+    "behaviour": "Shoplifting",
+    "best": 0.321,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting010_x264",
+    "start": 25.0,
+    "end": 30.7,
+    "behaviour": "Shoplifting",
+    "best": 0.953,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting010_x264",
+    "start": 51.7,
+    "end": 65.7,
+    "behaviour": "Shoplifting",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting015_x264",
+    "start": 67.0,
+    "end": 72.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting016_x264",
+    "start": 21.0,
+    "end": 24.0,
+    "behaviour": "Shoplifting",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting017_x264",
+    "start": 12.0,
+    "end": 14.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting020_x264",
+    "start": 78.0,
+    "end": 82.0,
+    "behaviour": "Shoplifting",
+    "best": 0.947,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting021_x264",
+    "start": 69.0,
+    "end": 74.0,
+    "behaviour": "Shoplifting",
+    "best": 0.986,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting022_x264",
+    "start": 9.0,
+    "end": 14.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting022_x264",
+    "start": 48.0,
+    "end": 52.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting027_x264",
+    "start": 36.0,
+    "end": 38.7,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting027_x264",
+    "start": 49.0,
+    "end": 57.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting028_x264",
+    "start": 19.0,
+    "end": 28.0,
+    "behaviour": "Shoplifting",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting029_x264",
+    "start": 34.0,
+    "end": 49.0,
+    "behaviour": "Shoplifting",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting031_x264",
+    "start": 4.0,
+    "end": 11.0,
+    "behaviour": "Shoplifting",
+    "best": 0.947,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting033_x264",
+    "start": 21.0,
+    "end": 25.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting034_x264",
+    "start": 245.0,
+    "end": 249.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting037_x264",
+    "start": 38.0,
+    "end": 40.0,
+    "behaviour": "Shoplifting",
+    "best": 0.893,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting039_x264",
+    "start": 73.0,
+    "end": 78.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting044_x264",
+    "start": 369.0,
+    "end": 375.0,
+    "behaviour": "Shoplifting",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting049_x264",
+    "start": 34.0,
+    "end": 45.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing019_x264",
+    "start": 91.0,
+    "end": 93.0,
+    "behaviour": "Stealing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing019_x264",
+    "start": 139.0,
+    "end": 145.0,
+    "behaviour": "Stealing",
+    "best": 0.988,
+    "caught": true
+   },
+   {
+    "video": "uct_Stealing036_x264",
+    "start": 42.0,
+    "end": 53.0,
+    "behaviour": "Stealing",
+    "best": 0.755,
+    "caught": true
+   },
+   {
+    "video": "uct_Stealing058_x264",
+    "start": 19.0,
+    "end": 122.0,
+    "behaviour": "Stealing",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Stealing062_x264",
+    "start": 12.0,
+    "end": 35.0,
+    "behaviour": "Stealing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing079_x264",
+    "start": 85.0,
+    "end": 107.0,
+    "behaviour": "Stealing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing079_x264",
+    "start": 117.0,
+    "end": 150.0,
+    "behaviour": "Stealing",
+    "best": 0.995,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism007_x264",
+    "start": 8.0,
+    "end": 25.0,
+    "behaviour": "Vandalism",
+    "best": 0.974,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism015_x264",
+    "start": 67.0,
+    "end": 90.0,
+    "behaviour": "Vandalism",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism017_x264",
+    "start": 9.0,
+    "end": 11.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism017_x264",
+    "start": 26.0,
+    "end": 28.0,
+    "behaviour": "Vandalism",
+    "best": 0.932,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism028_x264",
+    "start": 61.0,
+    "end": 66.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism028_x264",
+    "start": 80.0,
+    "end": 89.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism036_x264",
+    "start": 18.0,
+    "end": 26.0,
+    "behaviour": "Vandalism",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism036_x264",
+    "start": 33.0,
+    "end": 36.0,
+    "behaviour": "Vandalism",
+    "best": 0.881,
+    "caught": true
+   }
+  ],
+  "false": [],
+  "unjudged": [
+   {
+    "video": "uct_Arrest007_x264",
+    "start": 0.0,
+    "end": 10.0,
+    "top": 0.867,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arrest030_x264",
+    "start": 22.0,
+    "end": 72.0,
+    "top": 1.0,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 26.0,
+    "end": 30.0,
+    "top": 0.731,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 76.0,
+    "end": 80.0,
+    "top": 0.798,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary005_x264",
+    "start": 220.0,
+    "end": 224.0,
+    "top": 0.924,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary017_x264",
+    "start": 42.0,
+    "end": 68.0,
+    "top": 0.995,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary032_x264",
+    "start": 190.0,
+    "end": 196.0,
+    "top": 0.971,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary032_x264",
+    "start": 312.0,
+    "end": 316.0,
+    "top": 0.835,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary076_x264",
+    "start": 280.0,
+    "end": 284.0,
+    "top": 0.755,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary079_x264",
+    "start": 444.0,
+    "end": 450.0,
+    "top": 0.996,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 94.0,
+    "end": 542.0,
+    "top": 0.98,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion029_x264",
+    "start": 6.0,
+    "end": 12.0,
+    "top": 0.835,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion035_x264",
+    "start": 34.0,
+    "end": 94.0,
+    "top": 0.991,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_RoadAccidents001_x264",
+    "start": 28.0,
+    "end": 32.0,
+    "top": 0.893,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_RoadAccidents121_x264",
+    "start": 30.0,
+    "end": 60.0,
+    "top": 0.991,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 374.0,
+    "end": 378.0,
+    "top": 0.867,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 554.0,
+    "end": 560.0,
+    "top": 0.852,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 640.0,
+    "end": 674.0,
+    "top": 0.947,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 4.0,
+    "end": 14.0,
+    "top": 0.995,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting004_x264",
+    "start": 48.0,
+    "end": 52.0,
+    "top": 0.731,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting004_x264",
+    "start": 192.0,
+    "end": 210.0,
+    "top": 0.953,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting007_x264",
+    "start": 36.0,
+    "end": 40.0,
+    "top": 0.852,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting020_x264",
+    "start": 180.0,
+    "end": 184.0,
+    "top": 0.731,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting034_x264",
+    "start": 76.0,
+    "end": 84.0,
+    "top": 0.893,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting044_x264",
+    "start": 36.0,
+    "end": 50.0,
+    "top": 0.818,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting044_x264",
+    "start": 118.0,
+    "end": 126.0,
+    "top": 0.777,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting044_x264",
+    "start": 186.0,
+    "end": 190.0,
+    "top": 0.798,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting049_x264",
+    "start": 0.0,
+    "end": 26.0,
+    "top": 0.99,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Stealing058_x264",
+    "start": 134.0,
+    "end": 138.0,
+    "top": 0.932,
+    "why": "in an incident video, away from its labelled incident"
+   }
+  ],
+  "hours": 0.0,
+  "lookalikes": {}
+ },
+ {
+  "label": "also (look_mean2_g8)",
+  "pipeline": "look_mean2_g8",
+  "fold": "A",
+  "line": 0.607663163808859,
+  "videos": 140,
+  "hours_all": 4.246666666666667,
+  "events": [
+   {
+    "video": "uct_Abuse028_x264",
+    "start": 5.5,
+    "end": 8.0,
+    "behaviour": "Abuse",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Abuse030_x264",
+    "start": 42.5,
+    "end": 45.3,
+    "behaviour": "Abuse",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arrest001_x264",
+    "start": 39.5,
+    "end": 49.5,
+    "behaviour": "Arrest",
+    "best": 0.977,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest007_x264",
+    "start": 51.0,
+    "end": 72.0,
+    "behaviour": "Arrest",
+    "best": 0.407,
+    "caught": false
+   },
+   {
+    "video": "uct_Arrest024_x264",
+    "start": 33.5,
+    "end": 103.5,
+    "behaviour": "Arrest",
+    "best": 0.874,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest030_x264",
+    "start": 184.5,
+    "end": 240.0,
+    "behaviour": "Arrest",
+    "best": 0.967,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest039_x264",
+    "start": 240.5,
+    "end": 344.5,
+    "behaviour": "Arrest",
+    "best": 0.95,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson007_x264",
+    "start": 75.0,
+    "end": 190.0,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson009_x264",
+    "start": 7.3,
+    "end": 10.5,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson010_x264",
+    "start": 29.5,
+    "end": 41.0,
+    "behaviour": "Arson",
+    "best": 0.915,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson011_x264",
+    "start": 5.0,
+    "end": 14.0,
+    "behaviour": "Arson",
+    "best": 0.808,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson011_x264",
+    "start": 22.7,
+    "end": 42.2,
+    "behaviour": "Arson",
+    "best": 0.808,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson016_x264",
+    "start": 33.3,
+    "end": 59.9,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson018_x264",
+    "start": 9.0,
+    "end": 20.0,
+    "behaviour": "Arson",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson022_x264",
+    "start": 116.7,
+    "end": 133.3,
+    "behaviour": "Arson",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson035_x264",
+    "start": 20.0,
+    "end": 30.0,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson041_x264",
+    "start": 71.0,
+    "end": 120.5,
+    "behaviour": "Arson",
+    "best": 0.893,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault006_x264",
+    "start": 39.5,
+    "end": 269.9,
+    "behaviour": "Assault",
+    "best": 0.988,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 377.7,
+    "end": 389.3,
+    "behaviour": "Assault",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 408.7,
+    "end": 431.0,
+    "behaviour": "Assault",
+    "best": 0.901,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault011_x264",
+    "start": 12.5,
+    "end": 32.0,
+    "behaviour": "Assault",
+    "best": 0.973,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary005_x264",
+    "start": 157.0,
+    "end": 168.0,
+    "behaviour": "Burglary",
+    "best": 0.731,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary017_x264",
+    "start": 5.0,
+    "end": 20.0,
+    "behaviour": "Burglary",
+    "best": 0.148,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary018_x264",
+    "start": 24.0,
+    "end": 35.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary021_x264",
+    "start": 2.0,
+    "end": 6.7,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary021_x264",
+    "start": 28.0,
+    "end": 44.7,
+    "behaviour": "Burglary",
+    "best": 0.719,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary024_x264",
+    "start": 2.0,
+    "end": 41.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary032_x264",
+    "start": 43.0,
+    "end": 123.0,
+    "behaviour": "Burglary",
+    "best": 0.788,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary033_x264",
+    "start": 2.0,
+    "end": 11.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary035_x264",
+    "start": 0.0,
+    "end": 58.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary037_x264",
+    "start": 8.0,
+    "end": 60.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary061_x264",
+    "start": 140.0,
+    "end": 190.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary076_x264",
+    "start": 53.0,
+    "end": 143.3,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary079_x264",
+    "start": 258.3,
+    "end": 357.0,
+    "behaviour": "Burglary",
+    "best": 0.982,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary092_x264",
+    "start": 8.0,
+    "end": 14.0,
+    "behaviour": "Burglary",
+    "best": 0.577,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion002_x264",
+    "start": 50.0,
+    "end": 70.0,
+    "behaviour": "Explosion",
+    "best": 0.719,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion004_x264",
+    "start": 2.5,
+    "end": 7.5,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 53.0,
+    "end": 76.0,
+    "behaviour": "Explosion",
+    "best": 0.547,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion008_x264",
+    "start": 33.5,
+    "end": 41.5,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion010_x264",
+    "start": 9.5,
+    "end": 36.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion011_x264",
+    "start": 26.5,
+    "end": 31.5,
+    "behaviour": "Explosion",
+    "best": 0.085,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion013_x264",
+    "start": 84.0,
+    "end": 99.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion016_x264",
+    "start": 6.0,
+    "end": 15.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion017_x264",
+    "start": 33.0,
+    "end": 48.0,
+    "behaviour": "Explosion",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion020_x264",
+    "start": 2.0,
+    "end": 9.0,
+    "behaviour": "Explosion",
+    "best": 0.983,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion021_x264",
+    "start": 4.5,
+    "end": 9.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion022_x264",
+    "start": 74.3,
+    "end": 80.7,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion025_x264",
+    "start": 8.7,
+    "end": 14.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion027_x264",
+    "start": 3.5,
+    "end": 6.0,
+    "behaviour": "Explosion",
+    "best": 0.844,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion028_x264",
+    "start": 9.3,
+    "end": 23.3,
+    "behaviour": "Explosion",
+    "best": 0.706,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion029_x264",
+    "start": 61.0,
+    "end": 67.3,
+    "behaviour": "Explosion",
+    "best": 0.637,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion033_x264",
+    "start": 32.3,
+    "end": 45.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion033_x264",
+    "start": 51.7,
+    "end": 105.2,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion035_x264",
+    "start": 8.3,
+    "end": 11.7,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion036_x264",
+    "start": 65.0,
+    "end": 69.0,
+    "behaviour": "Explosion",
+    "best": 0.881,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion039_x264",
+    "start": 2.0,
+    "end": 5.0,
+    "behaviour": "Explosion",
+    "best": 0.844,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion043_x264",
+    "start": 148.7,
+    "end": 153.3,
+    "behaviour": "Explosion",
+    "best": 0.893,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting003_x264",
+    "start": 60.7,
+    "end": 103.4,
+    "behaviour": "Fighting",
+    "best": 0.982,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting018_x264",
+    "start": 2.7,
+    "end": 14.0,
+    "behaviour": "Fighting",
+    "best": 0.955,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting033_x264",
+    "start": 19.0,
+    "end": 28.0,
+    "behaviour": "Fighting",
+    "best": 0.974,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting042_x264",
+    "start": 9.7,
+    "end": 40.0,
+    "behaviour": "Fighting",
+    "best": 0.983,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting047_x264",
+    "start": 6.7,
+    "end": 61.0,
+    "behaviour": "Fighting",
+    "best": 0.974,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents001_x264",
+    "start": 7.0,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents002_x264",
+    "start": 8.0,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.281,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents004_x264",
+    "start": 4.7,
+    "end": 6.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents009_x264",
+    "start": 7.0,
+    "end": 8.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.91,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents010_x264",
+    "start": 7.7,
+    "end": 9.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.453,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents011_x264",
+    "start": 8.7,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.363,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents012_x264",
+    "start": 8.3,
+    "end": 13.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents016_x264",
+    "start": 17.7,
+    "end": 24.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.637,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents017_x264",
+    "start": 2.0,
+    "end": 4.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.407,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents019_x264",
+    "start": 25.0,
+    "end": 30.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.827,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents020_x264",
+    "start": 20.3,
+    "end": 24.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.608,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents021_x264",
+    "start": 1.0,
+    "end": 3.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.777,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents022_x264",
+    "start": 4.0,
+    "end": 7.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.665,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents121_x264",
+    "start": 11.0,
+    "end": 13.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents122_x264",
+    "start": 10.0,
+    "end": 12.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents123_x264",
+    "start": 4.3,
+    "end": 7.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.392,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents124_x264",
+    "start": 8.3,
+    "end": 14.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.577,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents125_x264",
+    "start": 16.3,
+    "end": 20.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.349,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents127_x264",
+    "start": 72.0,
+    "end": 76.7,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents128_x264",
+    "start": 3.0,
+    "end": 6.7,
+    "behaviour": "RoadAccidents",
+    "best": 0.844,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents131_x264",
+    "start": 6.0,
+    "end": 8.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents132_x264",
+    "start": 7.3,
+    "end": 10.7,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents133_x264",
+    "start": 9.0,
+    "end": 15.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.766,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery048_x264",
+    "start": 15.0,
+    "end": 31.0,
+    "behaviour": "Robbery",
+    "best": 0.955,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery050_x264",
+    "start": 16.5,
+    "end": 47.0,
+    "behaviour": "Robbery",
+    "best": 0.899,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery102_x264",
+    "start": 36.0,
+    "end": 52.0,
+    "behaviour": "Robbery",
+    "best": 0.995,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery106_x264",
+    "start": 16.0,
+    "end": 20.0,
+    "behaviour": "Robbery",
+    "best": 0.731,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery137_x264",
+    "start": 4.5,
+    "end": 65.0,
+    "behaviour": "Robbery",
+    "best": 0.924,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting002_x264",
+    "start": 34.0,
+    "end": 36.7,
+    "behaviour": "Shooting",
+    "best": 0.936,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting004_x264",
+    "start": 16.7,
+    "end": 22.0,
+    "behaviour": "Shooting",
+    "best": 0.899,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting007_x264",
+    "start": 1.5,
+    "end": 5.5,
+    "behaviour": "Shooting",
+    "best": 0.719,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting008_x264",
+    "start": 2.5,
+    "end": 10.5,
+    "behaviour": "Shooting",
+    "best": 0.976,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting010_x264",
+    "start": 36.5,
+    "end": 42.0,
+    "behaviour": "Shooting",
+    "best": 0.982,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting011_x264",
+    "start": 49.3,
+    "end": 58.3,
+    "behaviour": "Shooting",
+    "best": 0.933,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting013_x264",
+    "start": 28.7,
+    "end": 31.5,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting015_x264",
+    "start": 28.5,
+    "end": 57.2,
+    "behaviour": "Shooting",
+    "best": 0.798,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting018_x264",
+    "start": 10.5,
+    "end": 16.0,
+    "behaviour": "Shooting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting019_x264",
+    "start": 34.0,
+    "end": 48.5,
+    "behaviour": "Shooting",
+    "best": 0.972,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting021_x264",
+    "start": 16.0,
+    "end": 21.0,
+    "behaviour": "Shooting",
+    "best": 0.915,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting022_x264",
+    "start": 95.0,
+    "end": 110.0,
+    "behaviour": "Shooting",
+    "best": 0.977,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting024_x264",
+    "start": 24.0,
+    "end": 43.5,
+    "behaviour": "Shooting",
+    "best": 0.679,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting026_x264",
+    "start": 6.5,
+    "end": 20.0,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting028_x264",
+    "start": 9.5,
+    "end": 18.5,
+    "behaviour": "Shooting",
+    "best": 0.943,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 266.5,
+    "end": 273.5,
+    "behaviour": "Shooting",
+    "best": 0.928,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting033_x264",
+    "start": 56.0,
+    "end": 66.7,
+    "behaviour": "Shooting",
+    "best": 0.988,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting034_x264",
+    "start": 32.0,
+    "end": 35.0,
+    "behaviour": "Shooting",
+    "best": 0.719,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting037_x264",
+    "start": 4.7,
+    "end": 8.7,
+    "behaviour": "Shooting",
+    "best": 0.593,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting043_x264",
+    "start": 31.5,
+    "end": 41.0,
+    "behaviour": "Shooting",
+    "best": 0.971,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 133.5,
+    "end": 141.0,
+    "behaviour": "Shooting",
+    "best": 0.973,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 158.7,
+    "end": 169.6,
+    "behaviour": "Shooting",
+    "best": 0.985,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting047_x264",
+    "start": 72.0,
+    "end": 130.0,
+    "behaviour": "Shooting",
+    "best": 0.905,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting047_x264",
+    "start": 162.0,
+    "end": 220.0,
+    "behaviour": "Shooting",
+    "best": 0.982,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting048_x264",
+    "start": 47.0,
+    "end": 57.7,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting001_x264",
+    "start": 51.7,
+    "end": 66.7,
+    "behaviour": "Shoplifting",
+    "best": 0.679,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting004_x264",
+    "start": 73.3,
+    "end": 163.3,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting005_x264",
+    "start": 24.0,
+    "end": 31.0,
+    "behaviour": "Shoplifting",
+    "best": 0.899,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting007_x264",
+    "start": 18.3,
+    "end": 25.3,
+    "behaviour": "Shoplifting",
+    "best": 0.484,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting007_x264",
+    "start": 154.3,
+    "end": 164.0,
+    "behaviour": "Shoplifting",
+    "best": 0.202,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting010_x264",
+    "start": 25.0,
+    "end": 30.7,
+    "behaviour": "Shoplifting",
+    "best": 0.706,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting010_x264",
+    "start": 51.7,
+    "end": 65.7,
+    "behaviour": "Shoplifting",
+    "best": 0.453,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting015_x264",
+    "start": 67.0,
+    "end": 72.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting016_x264",
+    "start": 21.0,
+    "end": 24.0,
+    "behaviour": "Shoplifting",
+    "best": 0.321,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting017_x264",
+    "start": 12.0,
+    "end": 14.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting020_x264",
+    "start": 78.0,
+    "end": 82.0,
+    "behaviour": "Shoplifting",
+    "best": 0.827,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting021_x264",
+    "start": 69.0,
+    "end": 74.0,
+    "behaviour": "Shoplifting",
+    "best": 0.743,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting022_x264",
+    "start": 9.0,
+    "end": 14.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting022_x264",
+    "start": 48.0,
+    "end": 52.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting027_x264",
+    "start": 36.0,
+    "end": 38.7,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting027_x264",
+    "start": 49.0,
+    "end": 57.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting028_x264",
+    "start": 19.0,
+    "end": 28.0,
+    "behaviour": "Shoplifting",
+    "best": 0.516,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting029_x264",
+    "start": 34.0,
+    "end": 49.0,
+    "behaviour": "Shoplifting",
+    "best": 0.777,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting031_x264",
+    "start": 4.0,
+    "end": 11.0,
+    "behaviour": "Shoplifting",
+    "best": 0.818,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting033_x264",
+    "start": 21.0,
+    "end": 25.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting034_x264",
+    "start": 245.0,
+    "end": 249.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting037_x264",
+    "start": 38.0,
+    "end": 40.0,
+    "behaviour": "Shoplifting",
+    "best": 0.637,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting039_x264",
+    "start": 73.0,
+    "end": 78.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting044_x264",
+    "start": 369.0,
+    "end": 375.0,
+    "behaviour": "Shoplifting",
+    "best": 0.706,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting049_x264",
+    "start": 34.0,
+    "end": 45.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing019_x264",
+    "start": 91.0,
+    "end": 93.0,
+    "behaviour": "Stealing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing019_x264",
+    "start": 139.0,
+    "end": 145.0,
+    "behaviour": "Stealing",
+    "best": 0.766,
+    "caught": true
+   },
+   {
+    "video": "uct_Stealing036_x264",
+    "start": 42.0,
+    "end": 53.0,
+    "behaviour": "Stealing",
+    "best": 0.5,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing058_x264",
+    "start": 19.0,
+    "end": 122.0,
+    "behaviour": "Stealing",
+    "best": 0.982,
+    "caught": true
+   },
+   {
+    "video": "uct_Stealing062_x264",
+    "start": 12.0,
+    "end": 35.0,
+    "behaviour": "Stealing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing079_x264",
+    "start": 85.0,
+    "end": 107.0,
+    "behaviour": "Stealing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing079_x264",
+    "start": 117.0,
+    "end": 150.0,
+    "behaviour": "Stealing",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism007_x264",
+    "start": 8.0,
+    "end": 25.0,
+    "behaviour": "Vandalism",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism015_x264",
+    "start": 67.0,
+    "end": 90.0,
+    "behaviour": "Vandalism",
+    "best": 0.378,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism017_x264",
+    "start": 9.0,
+    "end": 11.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism017_x264",
+    "start": 26.0,
+    "end": 28.0,
+    "behaviour": "Vandalism",
+    "best": 0.281,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism028_x264",
+    "start": 61.0,
+    "end": 66.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism028_x264",
+    "start": 80.0,
+    "end": 89.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism036_x264",
+    "start": 18.0,
+    "end": 26.0,
+    "behaviour": "Vandalism",
+    "best": 0.936,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism036_x264",
+    "start": 33.0,
+    "end": 36.0,
+    "behaviour": "Vandalism",
+    "best": 0.622,
+    "caught": true
+   }
+  ],
+  "false": [],
+  "unjudged": [
+   {
+    "video": "uct_Arrest007_x264",
+    "start": 0.0,
+    "end": 8.0,
+    "top": 0.867,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arrest007_x264",
+    "start": 90.0,
+    "end": 98.0,
+    "top": 0.844,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arrest024_x264",
+    "start": 10.0,
+    "end": 18.0,
+    "top": 0.835,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arrest030_x264",
+    "start": 24.0,
+    "end": 66.0,
+    "top": 0.941,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary017_x264",
+    "start": 42.0,
+    "end": 68.0,
+    "top": 0.844,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary032_x264",
+    "start": 190.0,
+    "end": 196.0,
+    "top": 0.798,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary079_x264",
+    "start": 444.0,
+    "end": 450.0,
+    "top": 0.905,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 0.0,
+    "end": 16.0,
+    "top": 0.788,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 156.0,
+    "end": 354.0,
+    "top": 0.86,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 386.0,
+    "end": 542.0,
+    "top": 0.788,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion035_x264",
+    "start": 40.0,
+    "end": 94.0,
+    "top": 0.881,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion043_x264",
+    "start": 50.0,
+    "end": 54.0,
+    "top": 0.637,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_RoadAccidents121_x264",
+    "start": 30.0,
+    "end": 56.0,
+    "top": 0.766,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting010_x264",
+    "start": 78.0,
+    "end": 88.0,
+    "top": 0.788,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting018_x264",
+    "start": 36.0,
+    "end": 42.0,
+    "top": 0.906,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 556.0,
+    "end": 560.0,
+    "top": 0.622,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 640.0,
+    "end": 672.0,
+    "top": 0.808,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 4.0,
+    "end": 12.0,
+    "top": 0.905,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting047_x264",
+    "start": 234.0,
+    "end": 268.0,
+    "top": 0.852,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting004_x264",
+    "start": 192.0,
+    "end": 196.0,
+    "top": 0.693,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting007_x264",
+    "start": 36.0,
+    "end": 40.0,
+    "top": 0.637,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting028_x264",
+    "start": 4.0,
+    "end": 10.0,
+    "top": 0.835,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting034_x264",
+    "start": 76.0,
+    "end": 84.0,
+    "top": 0.798,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting044_x264",
+    "start": 118.0,
+    "end": 122.0,
+    "top": 0.608,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting049_x264",
+    "start": 0.0,
+    "end": 12.0,
+    "top": 0.928,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Stealing036_x264",
+    "start": 34.0,
+    "end": 38.0,
+    "top": 0.608,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Stealing058_x264",
+    "start": 134.0,
+    "end": 138.0,
+    "top": 0.622,
+    "why": "in an incident video, away from its labelled incident"
+   }
+  ],
+  "hours": 0.0,
+  "lookalikes": {}
+ },
+ {
+  "label": "chosen on validation (look_mean2_g8)",
+  "pipeline": "look_mean2_g8",
+  "fold": "B",
+  "line": 0.3345894316495461,
+  "videos": 140,
+  "hours_all": 4.246666666666667,
+  "events": [
+   {
+    "video": "uct_Abuse028_x264",
+    "start": 5.5,
+    "end": 8.0,
+    "behaviour": "Abuse",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Abuse030_x264",
+    "start": 42.5,
+    "end": 45.3,
+    "behaviour": "Abuse",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arrest001_x264",
+    "start": 39.5,
+    "end": 49.5,
+    "behaviour": "Arrest",
+    "best": 0.977,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest007_x264",
+    "start": 51.0,
+    "end": 72.0,
+    "behaviour": "Arrest",
+    "best": 0.407,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest024_x264",
+    "start": 33.5,
+    "end": 103.5,
+    "behaviour": "Arrest",
+    "best": 0.874,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest030_x264",
+    "start": 184.5,
+    "end": 240.0,
+    "behaviour": "Arrest",
+    "best": 0.967,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest039_x264",
+    "start": 240.5,
+    "end": 344.5,
+    "behaviour": "Arrest",
+    "best": 0.95,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson007_x264",
+    "start": 75.0,
+    "end": 190.0,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson009_x264",
+    "start": 7.3,
+    "end": 10.5,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson010_x264",
+    "start": 29.5,
+    "end": 41.0,
+    "behaviour": "Arson",
+    "best": 0.915,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson011_x264",
+    "start": 5.0,
+    "end": 14.0,
+    "behaviour": "Arson",
+    "best": 0.808,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson011_x264",
+    "start": 22.7,
+    "end": 42.2,
+    "behaviour": "Arson",
+    "best": 0.808,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson016_x264",
+    "start": 33.3,
+    "end": 59.9,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson018_x264",
+    "start": 9.0,
+    "end": 20.0,
+    "behaviour": "Arson",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson022_x264",
+    "start": 116.7,
+    "end": 133.3,
+    "behaviour": "Arson",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson035_x264",
+    "start": 20.0,
+    "end": 30.0,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson041_x264",
+    "start": 71.0,
+    "end": 120.5,
+    "behaviour": "Arson",
+    "best": 0.893,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault006_x264",
+    "start": 39.5,
+    "end": 269.9,
+    "behaviour": "Assault",
+    "best": 0.988,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 377.7,
+    "end": 389.3,
+    "behaviour": "Assault",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 408.7,
+    "end": 431.0,
+    "behaviour": "Assault",
+    "best": 0.901,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault011_x264",
+    "start": 12.5,
+    "end": 32.0,
+    "behaviour": "Assault",
+    "best": 0.973,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary005_x264",
+    "start": 157.0,
+    "end": 168.0,
+    "behaviour": "Burglary",
+    "best": 0.731,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary017_x264",
+    "start": 5.0,
+    "end": 20.0,
+    "behaviour": "Burglary",
+    "best": 0.148,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary018_x264",
+    "start": 24.0,
+    "end": 35.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary021_x264",
+    "start": 2.0,
+    "end": 6.7,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary021_x264",
+    "start": 28.0,
+    "end": 44.7,
+    "behaviour": "Burglary",
+    "best": 0.719,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary024_x264",
+    "start": 2.0,
+    "end": 41.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary032_x264",
+    "start": 43.0,
+    "end": 123.0,
+    "behaviour": "Burglary",
+    "best": 0.788,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary033_x264",
+    "start": 2.0,
+    "end": 11.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary035_x264",
+    "start": 0.0,
+    "end": 58.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary037_x264",
+    "start": 8.0,
+    "end": 60.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary061_x264",
+    "start": 140.0,
+    "end": 190.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary076_x264",
+    "start": 53.0,
+    "end": 143.3,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary079_x264",
+    "start": 258.3,
+    "end": 357.0,
+    "behaviour": "Burglary",
+    "best": 0.982,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary092_x264",
+    "start": 8.0,
+    "end": 14.0,
+    "behaviour": "Burglary",
+    "best": 0.577,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion002_x264",
+    "start": 50.0,
+    "end": 70.0,
+    "behaviour": "Explosion",
+    "best": 0.719,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion004_x264",
+    "start": 2.5,
+    "end": 7.5,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 53.0,
+    "end": 76.0,
+    "behaviour": "Explosion",
+    "best": 0.547,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion008_x264",
+    "start": 33.5,
+    "end": 41.5,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion010_x264",
+    "start": 9.5,
+    "end": 36.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion011_x264",
+    "start": 26.5,
+    "end": 31.5,
+    "behaviour": "Explosion",
+    "best": 0.085,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion013_x264",
+    "start": 84.0,
+    "end": 99.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion016_x264",
+    "start": 6.0,
+    "end": 15.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion017_x264",
+    "start": 33.0,
+    "end": 48.0,
+    "behaviour": "Explosion",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion020_x264",
+    "start": 2.0,
+    "end": 9.0,
+    "behaviour": "Explosion",
+    "best": 0.983,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion021_x264",
+    "start": 4.5,
+    "end": 9.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion022_x264",
+    "start": 74.3,
+    "end": 80.7,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion025_x264",
+    "start": 8.7,
+    "end": 14.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion027_x264",
+    "start": 3.5,
+    "end": 6.0,
+    "behaviour": "Explosion",
+    "best": 0.844,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion028_x264",
+    "start": 9.3,
+    "end": 23.3,
+    "behaviour": "Explosion",
+    "best": 0.706,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion029_x264",
+    "start": 61.0,
+    "end": 67.3,
+    "behaviour": "Explosion",
+    "best": 0.637,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion033_x264",
+    "start": 32.3,
+    "end": 45.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion033_x264",
+    "start": 51.7,
+    "end": 105.2,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion035_x264",
+    "start": 8.3,
+    "end": 11.7,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion036_x264",
+    "start": 65.0,
+    "end": 69.0,
+    "behaviour": "Explosion",
+    "best": 0.881,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion039_x264",
+    "start": 2.0,
+    "end": 5.0,
+    "behaviour": "Explosion",
+    "best": 0.844,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion043_x264",
+    "start": 148.7,
+    "end": 153.3,
+    "behaviour": "Explosion",
+    "best": 0.893,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting003_x264",
+    "start": 60.7,
+    "end": 103.4,
+    "behaviour": "Fighting",
+    "best": 0.982,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting018_x264",
+    "start": 2.7,
+    "end": 14.0,
+    "behaviour": "Fighting",
+    "best": 0.955,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting033_x264",
+    "start": 19.0,
+    "end": 28.0,
+    "behaviour": "Fighting",
+    "best": 0.974,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting042_x264",
+    "start": 9.7,
+    "end": 40.0,
+    "behaviour": "Fighting",
+    "best": 0.983,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting047_x264",
+    "start": 6.7,
+    "end": 61.0,
+    "behaviour": "Fighting",
+    "best": 0.974,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents001_x264",
+    "start": 7.0,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents002_x264",
+    "start": 8.0,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.281,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents004_x264",
+    "start": 4.7,
+    "end": 6.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents009_x264",
+    "start": 7.0,
+    "end": 8.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.91,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents010_x264",
+    "start": 7.7,
+    "end": 9.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.453,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents011_x264",
+    "start": 8.7,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.363,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents012_x264",
+    "start": 8.3,
+    "end": 13.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents016_x264",
+    "start": 17.7,
+    "end": 24.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.637,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents017_x264",
+    "start": 2.0,
+    "end": 4.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.407,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents019_x264",
+    "start": 25.0,
+    "end": 30.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.827,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents020_x264",
+    "start": 20.3,
+    "end": 24.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.608,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents021_x264",
+    "start": 1.0,
+    "end": 3.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.777,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents022_x264",
+    "start": 4.0,
+    "end": 7.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.665,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents121_x264",
+    "start": 11.0,
+    "end": 13.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents122_x264",
+    "start": 10.0,
+    "end": 12.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents123_x264",
+    "start": 4.3,
+    "end": 7.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.392,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents124_x264",
+    "start": 8.3,
+    "end": 14.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.577,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents125_x264",
+    "start": 16.3,
+    "end": 20.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.349,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents127_x264",
+    "start": 72.0,
+    "end": 76.7,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents128_x264",
+    "start": 3.0,
+    "end": 6.7,
+    "behaviour": "RoadAccidents",
+    "best": 0.844,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents131_x264",
+    "start": 6.0,
+    "end": 8.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents132_x264",
+    "start": 7.3,
+    "end": 10.7,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents133_x264",
+    "start": 9.0,
+    "end": 15.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.766,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery048_x264",
+    "start": 15.0,
+    "end": 31.0,
+    "behaviour": "Robbery",
+    "best": 0.955,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery050_x264",
+    "start": 16.5,
+    "end": 47.0,
+    "behaviour": "Robbery",
+    "best": 0.899,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery102_x264",
+    "start": 36.0,
+    "end": 52.0,
+    "behaviour": "Robbery",
+    "best": 0.995,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery106_x264",
+    "start": 16.0,
+    "end": 20.0,
+    "behaviour": "Robbery",
+    "best": 0.731,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery137_x264",
+    "start": 4.5,
+    "end": 65.0,
+    "behaviour": "Robbery",
+    "best": 0.924,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting002_x264",
+    "start": 34.0,
+    "end": 36.7,
+    "behaviour": "Shooting",
+    "best": 0.936,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting004_x264",
+    "start": 16.7,
+    "end": 22.0,
+    "behaviour": "Shooting",
+    "best": 0.899,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting007_x264",
+    "start": 1.5,
+    "end": 5.5,
+    "behaviour": "Shooting",
+    "best": 0.719,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting008_x264",
+    "start": 2.5,
+    "end": 10.5,
+    "behaviour": "Shooting",
+    "best": 0.976,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting010_x264",
+    "start": 36.5,
+    "end": 42.0,
+    "behaviour": "Shooting",
+    "best": 0.982,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting011_x264",
+    "start": 49.3,
+    "end": 58.3,
+    "behaviour": "Shooting",
+    "best": 0.933,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting013_x264",
+    "start": 28.7,
+    "end": 31.5,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting015_x264",
+    "start": 28.5,
+    "end": 57.2,
+    "behaviour": "Shooting",
+    "best": 0.798,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting018_x264",
+    "start": 10.5,
+    "end": 16.0,
+    "behaviour": "Shooting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting019_x264",
+    "start": 34.0,
+    "end": 48.5,
+    "behaviour": "Shooting",
+    "best": 0.972,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting021_x264",
+    "start": 16.0,
+    "end": 21.0,
+    "behaviour": "Shooting",
+    "best": 0.915,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting022_x264",
+    "start": 95.0,
+    "end": 110.0,
+    "behaviour": "Shooting",
+    "best": 0.977,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting024_x264",
+    "start": 24.0,
+    "end": 43.5,
+    "behaviour": "Shooting",
+    "best": 0.679,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting026_x264",
+    "start": 6.5,
+    "end": 20.0,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting028_x264",
+    "start": 9.5,
+    "end": 18.5,
+    "behaviour": "Shooting",
+    "best": 0.943,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 266.5,
+    "end": 273.5,
+    "behaviour": "Shooting",
+    "best": 0.928,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting033_x264",
+    "start": 56.0,
+    "end": 66.7,
+    "behaviour": "Shooting",
+    "best": 0.988,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting034_x264",
+    "start": 32.0,
+    "end": 35.0,
+    "behaviour": "Shooting",
+    "best": 0.719,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting037_x264",
+    "start": 4.7,
+    "end": 8.7,
+    "behaviour": "Shooting",
+    "best": 0.593,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting043_x264",
+    "start": 31.5,
+    "end": 41.0,
+    "behaviour": "Shooting",
+    "best": 0.971,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 133.5,
+    "end": 141.0,
+    "behaviour": "Shooting",
+    "best": 0.973,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 158.7,
+    "end": 169.6,
+    "behaviour": "Shooting",
+    "best": 0.985,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting047_x264",
+    "start": 72.0,
+    "end": 130.0,
+    "behaviour": "Shooting",
+    "best": 0.905,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting047_x264",
+    "start": 162.0,
+    "end": 220.0,
+    "behaviour": "Shooting",
+    "best": 0.982,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting048_x264",
+    "start": 47.0,
+    "end": 57.7,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting001_x264",
+    "start": 51.7,
+    "end": 66.7,
+    "behaviour": "Shoplifting",
+    "best": 0.679,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting004_x264",
+    "start": 73.3,
+    "end": 163.3,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting005_x264",
+    "start": 24.0,
+    "end": 31.0,
+    "behaviour": "Shoplifting",
+    "best": 0.899,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting007_x264",
+    "start": 18.3,
+    "end": 25.3,
+    "behaviour": "Shoplifting",
+    "best": 0.484,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting007_x264",
+    "start": 154.3,
+    "end": 164.0,
+    "behaviour": "Shoplifting",
+    "best": 0.202,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting010_x264",
+    "start": 25.0,
+    "end": 30.7,
+    "behaviour": "Shoplifting",
+    "best": 0.706,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting010_x264",
+    "start": 51.7,
+    "end": 65.7,
+    "behaviour": "Shoplifting",
+    "best": 0.453,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting015_x264",
+    "start": 67.0,
+    "end": 72.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting016_x264",
+    "start": 21.0,
+    "end": 24.0,
+    "behaviour": "Shoplifting",
+    "best": 0.321,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting017_x264",
+    "start": 12.0,
+    "end": 14.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting020_x264",
+    "start": 78.0,
+    "end": 82.0,
+    "behaviour": "Shoplifting",
+    "best": 0.827,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting021_x264",
+    "start": 69.0,
+    "end": 74.0,
+    "behaviour": "Shoplifting",
+    "best": 0.743,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting022_x264",
+    "start": 9.0,
+    "end": 14.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting022_x264",
+    "start": 48.0,
+    "end": 52.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting027_x264",
+    "start": 36.0,
+    "end": 38.7,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting027_x264",
+    "start": 49.0,
+    "end": 57.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting028_x264",
+    "start": 19.0,
+    "end": 28.0,
+    "behaviour": "Shoplifting",
+    "best": 0.516,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting029_x264",
+    "start": 34.0,
+    "end": 49.0,
+    "behaviour": "Shoplifting",
+    "best": 0.777,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting031_x264",
+    "start": 4.0,
+    "end": 11.0,
+    "behaviour": "Shoplifting",
+    "best": 0.818,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting033_x264",
+    "start": 21.0,
+    "end": 25.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting034_x264",
+    "start": 245.0,
+    "end": 249.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting037_x264",
+    "start": 38.0,
+    "end": 40.0,
+    "behaviour": "Shoplifting",
+    "best": 0.637,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting039_x264",
+    "start": 73.0,
+    "end": 78.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting044_x264",
+    "start": 369.0,
+    "end": 375.0,
+    "behaviour": "Shoplifting",
+    "best": 0.706,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting049_x264",
+    "start": 34.0,
+    "end": 45.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing019_x264",
+    "start": 91.0,
+    "end": 93.0,
+    "behaviour": "Stealing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing019_x264",
+    "start": 139.0,
+    "end": 145.0,
+    "behaviour": "Stealing",
+    "best": 0.766,
+    "caught": true
+   },
+   {
+    "video": "uct_Stealing036_x264",
+    "start": 42.0,
+    "end": 53.0,
+    "behaviour": "Stealing",
+    "best": 0.5,
+    "caught": true
+   },
+   {
+    "video": "uct_Stealing058_x264",
+    "start": 19.0,
+    "end": 122.0,
+    "behaviour": "Stealing",
+    "best": 0.982,
+    "caught": true
+   },
+   {
+    "video": "uct_Stealing062_x264",
+    "start": 12.0,
+    "end": 35.0,
+    "behaviour": "Stealing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing079_x264",
+    "start": 85.0,
+    "end": 107.0,
+    "behaviour": "Stealing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing079_x264",
+    "start": 117.0,
+    "end": 150.0,
+    "behaviour": "Stealing",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism007_x264",
+    "start": 8.0,
+    "end": 25.0,
+    "behaviour": "Vandalism",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism015_x264",
+    "start": 67.0,
+    "end": 90.0,
+    "behaviour": "Vandalism",
+    "best": 0.378,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism017_x264",
+    "start": 9.0,
+    "end": 11.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism017_x264",
+    "start": 26.0,
+    "end": 28.0,
+    "behaviour": "Vandalism",
+    "best": 0.281,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism028_x264",
+    "start": 61.0,
+    "end": 66.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism028_x264",
+    "start": 80.0,
+    "end": 89.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism036_x264",
+    "start": 18.0,
+    "end": 26.0,
+    "behaviour": "Vandalism",
+    "best": 0.936,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism036_x264",
+    "start": 33.0,
+    "end": 36.0,
+    "behaviour": "Vandalism",
+    "best": 0.622,
+    "caught": true
+   }
+  ],
+  "false": [],
+  "unjudged": [
+   {
+    "video": "uct_Arrest007_x264",
+    "start": 0.0,
+    "end": 10.0,
+    "top": 0.867,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arrest030_x264",
+    "start": 22.0,
+    "end": 72.0,
+    "top": 0.941,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arson007_x264",
+    "start": 26.0,
+    "end": 30.0,
+    "top": 0.349,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 26.0,
+    "end": 30.0,
+    "top": 0.469,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 76.0,
+    "end": 80.0,
+    "top": 0.577,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary005_x264",
+    "start": 220.0,
+    "end": 224.0,
+    "top": 0.363,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary017_x264",
+    "start": 42.0,
+    "end": 68.0,
+    "top": 0.844,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary032_x264",
+    "start": 190.0,
+    "end": 196.0,
+    "top": 0.798,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary076_x264",
+    "start": 280.0,
+    "end": 284.0,
+    "top": 0.423,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary079_x264",
+    "start": 444.0,
+    "end": 450.0,
+    "top": 0.905,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 94.0,
+    "end": 542.0,
+    "top": 0.86,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion029_x264",
+    "start": 6.0,
+    "end": 12.0,
+    "top": 0.423,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion035_x264",
+    "start": 34.0,
+    "end": 94.0,
+    "top": 0.881,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_RoadAccidents001_x264",
+    "start": 28.0,
+    "end": 32.0,
+    "top": 0.453,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_RoadAccidents121_x264",
+    "start": 30.0,
+    "end": 60.0,
+    "top": 0.766,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 150.0,
+    "end": 156.0,
+    "top": 0.562,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 374.0,
+    "end": 378.0,
+    "top": 0.407,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 554.0,
+    "end": 674.0,
+    "top": 0.808,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 706.0,
+    "end": 714.0,
+    "top": 0.378,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 4.0,
+    "end": 14.0,
+    "top": 0.905,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting001_x264",
+    "start": 120.0,
+    "end": 136.0,
+    "top": 0.363,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting004_x264",
+    "start": 192.0,
+    "end": 210.0,
+    "top": 0.693,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting015_x264",
+    "start": 14.0,
+    "end": 18.0,
+    "top": 0.363,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting017_x264",
+    "start": 6.0,
+    "end": 10.0,
+    "top": 0.423,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting020_x264",
+    "start": 178.0,
+    "end": 184.0,
+    "top": 0.484,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting034_x264",
+    "start": 72.0,
+    "end": 102.0,
+    "top": 0.798,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting034_x264",
+    "start": 218.0,
+    "end": 238.0,
+    "top": 0.547,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting034_x264",
+    "start": 270.0,
+    "end": 286.0,
+    "top": 0.547,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting044_x264",
+    "start": 96.0,
+    "end": 136.0,
+    "top": 0.608,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting044_x264",
+    "start": 186.0,
+    "end": 190.0,
+    "top": 0.469,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting049_x264",
+    "start": 0.0,
+    "end": 26.0,
+    "top": 0.928,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Stealing058_x264",
+    "start": 134.0,
+    "end": 138.0,
+    "top": 0.622,
+    "why": "in an incident video, away from its labelled incident"
+   }
+  ],
+  "hours": 0.0,
+  "lookalikes": {}
+ },
+ {
+  "label": "also (read2_g8)",
+  "pipeline": "read2_g8",
+  "fold": "B",
+  "line": 0.5130776640027128,
+  "videos": 140,
+  "hours_all": 4.246666666666667,
+  "events": [
+   {
+    "video": "uct_Abuse028_x264",
+    "start": 5.5,
+    "end": 8.0,
+    "behaviour": "Abuse",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Abuse030_x264",
+    "start": 42.5,
+    "end": 45.3,
+    "behaviour": "Abuse",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arrest001_x264",
+    "start": 39.5,
+    "end": 49.5,
+    "behaviour": "Arrest",
+    "best": 0.963,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest007_x264",
+    "start": 51.0,
+    "end": 72.0,
+    "behaviour": "Arrest",
+    "best": 0.042,
+    "caught": false
+   },
+   {
+    "video": "uct_Arrest024_x264",
+    "start": 33.5,
+    "end": 103.5,
+    "behaviour": "Arrest",
+    "best": 0.327,
+    "caught": false
+   },
+   {
+    "video": "uct_Arrest030_x264",
+    "start": 184.5,
+    "end": 240.0,
+    "behaviour": "Arrest",
+    "best": 0.899,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest039_x264",
+    "start": 240.5,
+    "end": 344.5,
+    "behaviour": "Arrest",
+    "best": 0.863,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson007_x264",
+    "start": 75.0,
+    "end": 190.0,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson009_x264",
+    "start": 7.3,
+    "end": 10.5,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson010_x264",
+    "start": 29.5,
+    "end": 41.0,
+    "behaviour": "Arson",
+    "best": 0.881,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson011_x264",
+    "start": 5.0,
+    "end": 14.0,
+    "behaviour": "Arson",
+    "best": 0.391,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson011_x264",
+    "start": 22.7,
+    "end": 42.2,
+    "behaviour": "Arson",
+    "best": 0.391,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson016_x264",
+    "start": 33.3,
+    "end": 59.9,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson018_x264",
+    "start": 9.0,
+    "end": 20.0,
+    "behaviour": "Arson",
+    "best": 0.78,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson022_x264",
+    "start": 116.7,
+    "end": 133.3,
+    "behaviour": "Arson",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson035_x264",
+    "start": 20.0,
+    "end": 30.0,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson041_x264",
+    "start": 71.0,
+    "end": 120.5,
+    "behaviour": "Arson",
+    "best": 0.653,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault006_x264",
+    "start": 39.5,
+    "end": 269.9,
+    "behaviour": "Assault",
+    "best": 0.995,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 377.7,
+    "end": 389.3,
+    "behaviour": "Assault",
+    "best": 0.502,
+    "caught": false
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 408.7,
+    "end": 431.0,
+    "behaviour": "Assault",
+    "best": 0.646,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault011_x264",
+    "start": 12.5,
+    "end": 32.0,
+    "behaviour": "Assault",
+    "best": 0.976,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary005_x264",
+    "start": 157.0,
+    "end": 168.0,
+    "behaviour": "Burglary",
+    "best": 0.821,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary017_x264",
+    "start": 5.0,
+    "end": 20.0,
+    "behaviour": "Burglary",
+    "best": 0.024,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary018_x264",
+    "start": 24.0,
+    "end": 35.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary021_x264",
+    "start": 2.0,
+    "end": 6.7,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary021_x264",
+    "start": 28.0,
+    "end": 44.7,
+    "behaviour": "Burglary",
+    "best": 0.355,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary024_x264",
+    "start": 2.0,
+    "end": 41.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary032_x264",
+    "start": 43.0,
+    "end": 123.0,
+    "behaviour": "Burglary",
+    "best": 0.747,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary033_x264",
+    "start": 2.0,
+    "end": 11.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary035_x264",
+    "start": 0.0,
+    "end": 58.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary037_x264",
+    "start": 8.0,
+    "end": 60.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary061_x264",
+    "start": 140.0,
+    "end": 190.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary076_x264",
+    "start": 53.0,
+    "end": 143.3,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary079_x264",
+    "start": 258.3,
+    "end": 357.0,
+    "behaviour": "Burglary",
+    "best": 0.986,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary092_x264",
+    "start": 8.0,
+    "end": 14.0,
+    "behaviour": "Burglary",
+    "best": 0.459,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion002_x264",
+    "start": 50.0,
+    "end": 70.0,
+    "behaviour": "Explosion",
+    "best": 0.638,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion004_x264",
+    "start": 2.5,
+    "end": 7.5,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 53.0,
+    "end": 76.0,
+    "behaviour": "Explosion",
+    "best": 0.23,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion008_x264",
+    "start": 33.5,
+    "end": 41.5,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion010_x264",
+    "start": 9.5,
+    "end": 36.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion011_x264",
+    "start": 26.5,
+    "end": 31.5,
+    "behaviour": "Explosion",
+    "best": 0.038,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion013_x264",
+    "start": 84.0,
+    "end": 99.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion016_x264",
+    "start": 6.0,
+    "end": 15.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion017_x264",
+    "start": 33.0,
+    "end": 48.0,
+    "behaviour": "Explosion",
+    "best": 0.65,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion020_x264",
+    "start": 2.0,
+    "end": 9.0,
+    "behaviour": "Explosion",
+    "best": 0.916,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion021_x264",
+    "start": 4.5,
+    "end": 9.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion022_x264",
+    "start": 74.3,
+    "end": 80.7,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion025_x264",
+    "start": 8.7,
+    "end": 14.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion027_x264",
+    "start": 3.5,
+    "end": 6.0,
+    "behaviour": "Explosion",
+    "best": 0.845,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion028_x264",
+    "start": 9.3,
+    "end": 23.3,
+    "behaviour": "Explosion",
+    "best": 0.782,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion029_x264",
+    "start": 61.0,
+    "end": 67.3,
+    "behaviour": "Explosion",
+    "best": 0.404,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion033_x264",
+    "start": 32.3,
+    "end": 45.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion033_x264",
+    "start": 51.7,
+    "end": 105.2,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion035_x264",
+    "start": 8.3,
+    "end": 11.7,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion036_x264",
+    "start": 65.0,
+    "end": 69.0,
+    "behaviour": "Explosion",
+    "best": 0.857,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion039_x264",
+    "start": 2.0,
+    "end": 5.0,
+    "behaviour": "Explosion",
+    "best": 0.797,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion043_x264",
+    "start": 148.7,
+    "end": 153.3,
+    "behaviour": "Explosion",
+    "best": 0.787,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting003_x264",
+    "start": 60.7,
+    "end": 103.4,
+    "behaviour": "Fighting",
+    "best": 0.969,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting018_x264",
+    "start": 2.7,
+    "end": 14.0,
+    "behaviour": "Fighting",
+    "best": 0.837,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting033_x264",
+    "start": 19.0,
+    "end": 28.0,
+    "behaviour": "Fighting",
+    "best": 0.837,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting042_x264",
+    "start": 9.7,
+    "end": 40.0,
+    "behaviour": "Fighting",
+    "best": 0.983,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting047_x264",
+    "start": 6.7,
+    "end": 61.0,
+    "behaviour": "Fighting",
+    "best": 0.9,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents001_x264",
+    "start": 7.0,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents002_x264",
+    "start": 8.0,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.114,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents004_x264",
+    "start": 4.7,
+    "end": 6.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents009_x264",
+    "start": 7.0,
+    "end": 8.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents010_x264",
+    "start": 7.7,
+    "end": 9.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.351,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents011_x264",
+    "start": 8.7,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.423,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents012_x264",
+    "start": 8.3,
+    "end": 13.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents016_x264",
+    "start": 17.7,
+    "end": 24.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.673,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents017_x264",
+    "start": 2.0,
+    "end": 4.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.542,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents019_x264",
+    "start": 25.0,
+    "end": 30.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.784,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents020_x264",
+    "start": 20.3,
+    "end": 24.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.794,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents021_x264",
+    "start": 1.0,
+    "end": 3.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.929,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents022_x264",
+    "start": 4.0,
+    "end": 7.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.632,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents121_x264",
+    "start": 11.0,
+    "end": 13.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents122_x264",
+    "start": 10.0,
+    "end": 12.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents123_x264",
+    "start": 4.3,
+    "end": 7.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.334,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents124_x264",
+    "start": 8.3,
+    "end": 14.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.349,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents125_x264",
+    "start": 16.3,
+    "end": 20.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.108,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents127_x264",
+    "start": 72.0,
+    "end": 76.7,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents128_x264",
+    "start": 3.0,
+    "end": 6.7,
+    "behaviour": "RoadAccidents",
+    "best": 0.748,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents131_x264",
+    "start": 6.0,
+    "end": 8.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents132_x264",
+    "start": 7.3,
+    "end": 10.7,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents133_x264",
+    "start": 9.0,
+    "end": 15.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.813,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery048_x264",
+    "start": 15.0,
+    "end": 31.0,
+    "behaviour": "Robbery",
+    "best": 0.961,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery050_x264",
+    "start": 16.5,
+    "end": 47.0,
+    "behaviour": "Robbery",
+    "best": 0.939,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery102_x264",
+    "start": 36.0,
+    "end": 52.0,
+    "behaviour": "Robbery",
+    "best": 0.996,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery106_x264",
+    "start": 16.0,
+    "end": 20.0,
+    "behaviour": "Robbery",
+    "best": 0.838,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery137_x264",
+    "start": 4.5,
+    "end": 65.0,
+    "behaviour": "Robbery",
+    "best": 0.747,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting002_x264",
+    "start": 34.0,
+    "end": 36.7,
+    "behaviour": "Shooting",
+    "best": 0.707,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting004_x264",
+    "start": 16.7,
+    "end": 22.0,
+    "behaviour": "Shooting",
+    "best": 0.825,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting007_x264",
+    "start": 1.5,
+    "end": 5.5,
+    "behaviour": "Shooting",
+    "best": 0.627,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting008_x264",
+    "start": 2.5,
+    "end": 10.5,
+    "behaviour": "Shooting",
+    "best": 0.983,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting010_x264",
+    "start": 36.5,
+    "end": 42.0,
+    "behaviour": "Shooting",
+    "best": 0.996,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting011_x264",
+    "start": 49.3,
+    "end": 58.3,
+    "behaviour": "Shooting",
+    "best": 0.704,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting013_x264",
+    "start": 28.7,
+    "end": 31.5,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting015_x264",
+    "start": 28.5,
+    "end": 57.2,
+    "behaviour": "Shooting",
+    "best": 0.597,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting018_x264",
+    "start": 10.5,
+    "end": 16.0,
+    "behaviour": "Shooting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting019_x264",
+    "start": 34.0,
+    "end": 48.5,
+    "behaviour": "Shooting",
+    "best": 0.946,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting021_x264",
+    "start": 16.0,
+    "end": 21.0,
+    "behaviour": "Shooting",
+    "best": 0.901,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting022_x264",
+    "start": 95.0,
+    "end": 110.0,
+    "behaviour": "Shooting",
+    "best": 0.872,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting024_x264",
+    "start": 24.0,
+    "end": 43.5,
+    "behaviour": "Shooting",
+    "best": 0.653,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting026_x264",
+    "start": 6.5,
+    "end": 20.0,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting028_x264",
+    "start": 9.5,
+    "end": 18.5,
+    "behaviour": "Shooting",
+    "best": 0.662,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 266.5,
+    "end": 273.5,
+    "behaviour": "Shooting",
+    "best": 0.916,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting033_x264",
+    "start": 56.0,
+    "end": 66.7,
+    "behaviour": "Shooting",
+    "best": 0.99,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting034_x264",
+    "start": 32.0,
+    "end": 35.0,
+    "behaviour": "Shooting",
+    "best": 0.567,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting037_x264",
+    "start": 4.7,
+    "end": 8.7,
+    "behaviour": "Shooting",
+    "best": 0.148,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting043_x264",
+    "start": 31.5,
+    "end": 41.0,
+    "behaviour": "Shooting",
+    "best": 0.96,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 133.5,
+    "end": 141.0,
+    "behaviour": "Shooting",
+    "best": 0.847,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 158.7,
+    "end": 169.6,
+    "behaviour": "Shooting",
+    "best": 0.938,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting047_x264",
+    "start": 72.0,
+    "end": 130.0,
+    "behaviour": "Shooting",
+    "best": 0.924,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting047_x264",
+    "start": 162.0,
+    "end": 220.0,
+    "behaviour": "Shooting",
+    "best": 0.992,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting048_x264",
+    "start": 47.0,
+    "end": 57.7,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting001_x264",
+    "start": 51.7,
+    "end": 66.7,
+    "behaviour": "Shoplifting",
+    "best": 0.501,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting004_x264",
+    "start": 73.3,
+    "end": 163.3,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting005_x264",
+    "start": 24.0,
+    "end": 31.0,
+    "behaviour": "Shoplifting",
+    "best": 0.944,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting007_x264",
+    "start": 18.3,
+    "end": 25.3,
+    "behaviour": "Shoplifting",
+    "best": 0.606,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting007_x264",
+    "start": 154.3,
+    "end": 164.0,
+    "behaviour": "Shoplifting",
+    "best": 0.151,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting010_x264",
+    "start": 25.0,
+    "end": 30.7,
+    "behaviour": "Shoplifting",
+    "best": 0.491,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting010_x264",
+    "start": 51.7,
+    "end": 65.7,
+    "behaviour": "Shoplifting",
+    "best": 0.532,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting015_x264",
+    "start": 67.0,
+    "end": 72.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting016_x264",
+    "start": 21.0,
+    "end": 24.0,
+    "behaviour": "Shoplifting",
+    "best": 0.029,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting017_x264",
+    "start": 12.0,
+    "end": 14.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting020_x264",
+    "start": 78.0,
+    "end": 82.0,
+    "behaviour": "Shoplifting",
+    "best": 0.863,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting021_x264",
+    "start": 69.0,
+    "end": 74.0,
+    "behaviour": "Shoplifting",
+    "best": 0.716,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting022_x264",
+    "start": 9.0,
+    "end": 14.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting022_x264",
+    "start": 48.0,
+    "end": 52.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting027_x264",
+    "start": 36.0,
+    "end": 38.7,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting027_x264",
+    "start": 49.0,
+    "end": 57.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting028_x264",
+    "start": 19.0,
+    "end": 28.0,
+    "behaviour": "Shoplifting",
+    "best": 0.252,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting029_x264",
+    "start": 34.0,
+    "end": 49.0,
+    "behaviour": "Shoplifting",
+    "best": 0.739,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting031_x264",
+    "start": 4.0,
+    "end": 11.0,
+    "behaviour": "Shoplifting",
+    "best": 0.668,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting033_x264",
+    "start": 21.0,
+    "end": 25.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting034_x264",
+    "start": 245.0,
+    "end": 249.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting037_x264",
+    "start": 38.0,
+    "end": 40.0,
+    "behaviour": "Shoplifting",
+    "best": 0.325,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting039_x264",
+    "start": 73.0,
+    "end": 78.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting044_x264",
+    "start": 369.0,
+    "end": 375.0,
+    "behaviour": "Shoplifting",
+    "best": 0.486,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting049_x264",
+    "start": 34.0,
+    "end": 45.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing019_x264",
+    "start": 91.0,
+    "end": 93.0,
+    "behaviour": "Stealing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing019_x264",
+    "start": 139.0,
+    "end": 145.0,
+    "behaviour": "Stealing",
+    "best": 0.447,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing036_x264",
+    "start": 42.0,
+    "end": 53.0,
+    "behaviour": "Stealing",
+    "best": 0.638,
+    "caught": true
+   },
+   {
+    "video": "uct_Stealing058_x264",
+    "start": 19.0,
+    "end": 122.0,
+    "behaviour": "Stealing",
+    "best": 0.884,
+    "caught": true
+   },
+   {
+    "video": "uct_Stealing062_x264",
+    "start": 12.0,
+    "end": 35.0,
+    "behaviour": "Stealing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing079_x264",
+    "start": 85.0,
+    "end": 107.0,
+    "behaviour": "Stealing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing079_x264",
+    "start": 117.0,
+    "end": 150.0,
+    "behaviour": "Stealing",
+    "best": 0.874,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism007_x264",
+    "start": 8.0,
+    "end": 25.0,
+    "behaviour": "Vandalism",
+    "best": 0.752,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism015_x264",
+    "start": 67.0,
+    "end": 90.0,
+    "behaviour": "Vandalism",
+    "best": 0.209,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism017_x264",
+    "start": 9.0,
+    "end": 11.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism017_x264",
+    "start": 26.0,
+    "end": 28.0,
+    "behaviour": "Vandalism",
+    "best": 0.066,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism028_x264",
+    "start": 61.0,
+    "end": 66.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism028_x264",
+    "start": 80.0,
+    "end": 89.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism036_x264",
+    "start": 18.0,
+    "end": 26.0,
+    "behaviour": "Vandalism",
+    "best": 0.958,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism036_x264",
+    "start": 33.0,
+    "end": 36.0,
+    "behaviour": "Vandalism",
+    "best": 0.863,
+    "caught": true
+   }
+  ],
+  "false": [],
+  "unjudged": [
+   {
+    "video": "uct_Arrest007_x264",
+    "start": 0.0,
+    "end": 4.0,
+    "top": 0.936,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arrest007_x264",
+    "start": 92.0,
+    "end": 98.0,
+    "top": 0.601,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arrest024_x264",
+    "start": 10.0,
+    "end": 14.0,
+    "top": 0.571,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arrest030_x264",
+    "start": 46.0,
+    "end": 64.0,
+    "top": 0.64,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arrest030_x264",
+    "start": 284.0,
+    "end": 288.0,
+    "top": 0.719,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary017_x264",
+    "start": 62.0,
+    "end": 66.0,
+    "top": 0.544,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary032_x264",
+    "start": 190.0,
+    "end": 196.0,
+    "top": 0.768,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary079_x264",
+    "start": 444.0,
+    "end": 450.0,
+    "top": 0.893,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 0.0,
+    "end": 4.0,
+    "top": 0.559,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 264.0,
+    "end": 282.0,
+    "top": 0.591,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion035_x264",
+    "start": 42.0,
+    "end": 94.0,
+    "top": 0.625,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_RoadAccidents121_x264",
+    "start": 42.0,
+    "end": 46.0,
+    "top": 0.522,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting010_x264",
+    "start": 76.0,
+    "end": 88.0,
+    "top": 0.94,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting019_x264",
+    "start": 82.0,
+    "end": 90.0,
+    "top": 0.799,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting024_x264",
+    "start": 58.0,
+    "end": 64.0,
+    "top": 0.953,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 640.0,
+    "end": 670.0,
+    "top": 0.734,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 4.0,
+    "end": 8.0,
+    "top": 0.64,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting001_x264",
+    "start": 10.0,
+    "end": 48.0,
+    "top": 0.7,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting015_x264",
+    "start": 14.0,
+    "end": 18.0,
+    "top": 0.699,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting028_x264",
+    "start": 4.0,
+    "end": 10.0,
+    "top": 0.876,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting034_x264",
+    "start": 76.0,
+    "end": 84.0,
+    "top": 0.835,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting049_x264",
+    "start": 0.0,
+    "end": 24.0,
+    "top": 0.924,
+    "why": "in an incident video, away from its labelled incident"
+   }
+  ],
+  "hours": 0.0,
+  "lookalikes": {}
+ },
+ {
+  "label": "also (look_notord_g8)",
+  "pipeline": "look_notord_g8",
+  "fold": "B",
+  "line": 0.5,
+  "videos": 140,
+  "hours_all": 4.246666666666667,
+  "events": [
+   {
+    "video": "uct_Abuse028_x264",
+    "start": 5.5,
+    "end": 8.0,
+    "behaviour": "Abuse",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Abuse030_x264",
+    "start": 42.5,
+    "end": 45.3,
+    "behaviour": "Abuse",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arrest001_x264",
+    "start": 39.5,
+    "end": 49.5,
+    "behaviour": "Arrest",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest007_x264",
+    "start": 51.0,
+    "end": 72.0,
+    "behaviour": "Arrest",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest024_x264",
+    "start": 33.5,
+    "end": 103.5,
+    "behaviour": "Arrest",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest030_x264",
+    "start": 184.5,
+    "end": 240.0,
+    "behaviour": "Arrest",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Arrest039_x264",
+    "start": 240.5,
+    "end": 344.5,
+    "behaviour": "Arrest",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson007_x264",
+    "start": 75.0,
+    "end": 190.0,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson009_x264",
+    "start": 7.3,
+    "end": 10.5,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson010_x264",
+    "start": 29.5,
+    "end": 41.0,
+    "behaviour": "Arson",
+    "best": 0.98,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson011_x264",
+    "start": 5.0,
+    "end": 14.0,
+    "behaviour": "Arson",
+    "best": 0.991,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson011_x264",
+    "start": 22.7,
+    "end": 42.2,
+    "behaviour": "Arson",
+    "best": 0.991,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson016_x264",
+    "start": 33.3,
+    "end": 59.9,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson018_x264",
+    "start": 9.0,
+    "end": 20.0,
+    "behaviour": "Arson",
+    "best": 0.963,
+    "caught": true
+   },
+   {
+    "video": "uct_Arson022_x264",
+    "start": 116.7,
+    "end": 133.3,
+    "behaviour": "Arson",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson035_x264",
+    "start": 20.0,
+    "end": 30.0,
+    "behaviour": "Arson",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Arson041_x264",
+    "start": 71.0,
+    "end": 120.5,
+    "behaviour": "Arson",
+    "best": 0.993,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault006_x264",
+    "start": 39.5,
+    "end": 269.9,
+    "behaviour": "Assault",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 377.7,
+    "end": 389.3,
+    "behaviour": "Assault",
+    "best": 0.996,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 408.7,
+    "end": 431.0,
+    "behaviour": "Assault",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Assault011_x264",
+    "start": 12.5,
+    "end": 32.0,
+    "behaviour": "Assault",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary005_x264",
+    "start": 157.0,
+    "end": 168.0,
+    "behaviour": "Burglary",
+    "best": 0.963,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary017_x264",
+    "start": 5.0,
+    "end": 20.0,
+    "behaviour": "Burglary",
+    "best": 0.622,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary018_x264",
+    "start": 24.0,
+    "end": 35.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary021_x264",
+    "start": 2.0,
+    "end": 6.7,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary021_x264",
+    "start": 28.0,
+    "end": 44.7,
+    "behaviour": "Burglary",
+    "best": 0.993,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary024_x264",
+    "start": 2.0,
+    "end": 41.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary032_x264",
+    "start": 43.0,
+    "end": 123.0,
+    "behaviour": "Burglary",
+    "best": 0.967,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary033_x264",
+    "start": 2.0,
+    "end": 11.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary035_x264",
+    "start": 0.0,
+    "end": 58.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary037_x264",
+    "start": 8.0,
+    "end": 60.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary061_x264",
+    "start": 140.0,
+    "end": 190.0,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary076_x264",
+    "start": 53.0,
+    "end": 143.3,
+    "behaviour": "Burglary",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Burglary079_x264",
+    "start": 258.3,
+    "end": 357.0,
+    "behaviour": "Burglary",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Burglary092_x264",
+    "start": 8.0,
+    "end": 14.0,
+    "behaviour": "Burglary",
+    "best": 0.905,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion002_x264",
+    "start": 50.0,
+    "end": 70.0,
+    "behaviour": "Explosion",
+    "best": 0.958,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion004_x264",
+    "start": 2.5,
+    "end": 7.5,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 53.0,
+    "end": 76.0,
+    "behaviour": "Explosion",
+    "best": 0.881,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion008_x264",
+    "start": 33.5,
+    "end": 41.5,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion010_x264",
+    "start": 9.5,
+    "end": 36.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion011_x264",
+    "start": 26.5,
+    "end": 31.5,
+    "behaviour": "Explosion",
+    "best": 0.223,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion013_x264",
+    "start": 84.0,
+    "end": 99.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion016_x264",
+    "start": 6.0,
+    "end": 15.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion017_x264",
+    "start": 33.0,
+    "end": 48.0,
+    "behaviour": "Explosion",
+    "best": 0.989,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion020_x264",
+    "start": 2.0,
+    "end": 9.0,
+    "behaviour": "Explosion",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion021_x264",
+    "start": 4.5,
+    "end": 9.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion022_x264",
+    "start": 74.3,
+    "end": 80.7,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion025_x264",
+    "start": 8.7,
+    "end": 14.0,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion027_x264",
+    "start": 3.5,
+    "end": 6.0,
+    "behaviour": "Explosion",
+    "best": 0.982,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion028_x264",
+    "start": 9.3,
+    "end": 23.3,
+    "behaviour": "Explosion",
+    "best": 0.905,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion029_x264",
+    "start": 61.0,
+    "end": 67.3,
+    "behaviour": "Explosion",
+    "best": 0.924,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion033_x264",
+    "start": 32.3,
+    "end": 45.0,
+    "behaviour": "Explosion",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion033_x264",
+    "start": 51.7,
+    "end": 105.2,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion035_x264",
+    "start": 8.3,
+    "end": 11.7,
+    "behaviour": "Explosion",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Explosion036_x264",
+    "start": 65.0,
+    "end": 69.0,
+    "behaviour": "Explosion",
+    "best": 0.989,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion039_x264",
+    "start": 2.0,
+    "end": 5.0,
+    "behaviour": "Explosion",
+    "best": 0.988,
+    "caught": true
+   },
+   {
+    "video": "uct_Explosion043_x264",
+    "start": 148.7,
+    "end": 153.3,
+    "behaviour": "Explosion",
+    "best": 0.989,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting003_x264",
+    "start": 60.7,
+    "end": 103.4,
+    "behaviour": "Fighting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting018_x264",
+    "start": 2.7,
+    "end": 14.0,
+    "behaviour": "Fighting",
+    "best": 0.997,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting033_x264",
+    "start": 19.0,
+    "end": 28.0,
+    "behaviour": "Fighting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting042_x264",
+    "start": 9.7,
+    "end": 40.0,
+    "behaviour": "Fighting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Fighting047_x264",
+    "start": 6.7,
+    "end": 61.0,
+    "behaviour": "Fighting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents001_x264",
+    "start": 7.0,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents002_x264",
+    "start": 8.0,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.438,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents004_x264",
+    "start": 4.7,
+    "end": 6.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents009_x264",
+    "start": 7.0,
+    "end": 8.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.98,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents010_x264",
+    "start": 7.7,
+    "end": 9.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.881,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents011_x264",
+    "start": 8.7,
+    "end": 10.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.679,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents012_x264",
+    "start": 8.3,
+    "end": 13.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents016_x264",
+    "start": 17.7,
+    "end": 24.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.905,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents017_x264",
+    "start": 2.0,
+    "end": 4.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.893,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents019_x264",
+    "start": 25.0,
+    "end": 30.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.986,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents020_x264",
+    "start": 20.3,
+    "end": 24.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.947,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents021_x264",
+    "start": 1.0,
+    "end": 3.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents022_x264",
+    "start": 4.0,
+    "end": 7.3,
+    "behaviour": "RoadAccidents",
+    "best": 0.963,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents121_x264",
+    "start": 11.0,
+    "end": 13.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents122_x264",
+    "start": 10.0,
+    "end": 12.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents123_x264",
+    "start": 4.3,
+    "end": 7.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.469,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents124_x264",
+    "start": 8.3,
+    "end": 14.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.947,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents125_x264",
+    "start": 16.3,
+    "end": 20.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.651,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents127_x264",
+    "start": 72.0,
+    "end": 76.7,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents128_x264",
+    "start": 3.0,
+    "end": 6.7,
+    "behaviour": "RoadAccidents",
+    "best": 0.991,
+    "caught": true
+   },
+   {
+    "video": "uct_RoadAccidents131_x264",
+    "start": 6.0,
+    "end": 8.0,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents132_x264",
+    "start": 7.3,
+    "end": 10.7,
+    "behaviour": "RoadAccidents",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_RoadAccidents133_x264",
+    "start": 9.0,
+    "end": 15.0,
+    "behaviour": "RoadAccidents",
+    "best": 0.984,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery048_x264",
+    "start": 15.0,
+    "end": 31.0,
+    "behaviour": "Robbery",
+    "best": 0.996,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery050_x264",
+    "start": 16.5,
+    "end": 47.0,
+    "behaviour": "Robbery",
+    "best": 0.974,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery102_x264",
+    "start": 36.0,
+    "end": 52.0,
+    "behaviour": "Robbery",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery106_x264",
+    "start": 16.0,
+    "end": 20.0,
+    "behaviour": "Robbery",
+    "best": 0.924,
+    "caught": true
+   },
+   {
+    "video": "uct_Robbery137_x264",
+    "start": 4.5,
+    "end": 65.0,
+    "behaviour": "Robbery",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting002_x264",
+    "start": 34.0,
+    "end": 36.7,
+    "behaviour": "Shooting",
+    "best": 0.995,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting004_x264",
+    "start": 16.7,
+    "end": 22.0,
+    "behaviour": "Shooting",
+    "best": 0.997,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting007_x264",
+    "start": 1.5,
+    "end": 5.5,
+    "behaviour": "Shooting",
+    "best": 0.953,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting008_x264",
+    "start": 2.5,
+    "end": 10.5,
+    "behaviour": "Shooting",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting010_x264",
+    "start": 36.5,
+    "end": 42.0,
+    "behaviour": "Shooting",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting011_x264",
+    "start": 49.3,
+    "end": 58.3,
+    "behaviour": "Shooting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting013_x264",
+    "start": 28.7,
+    "end": 31.5,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting015_x264",
+    "start": 28.5,
+    "end": 57.2,
+    "behaviour": "Shooting",
+    "best": 0.982,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting018_x264",
+    "start": 10.5,
+    "end": 16.0,
+    "behaviour": "Shooting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting019_x264",
+    "start": 34.0,
+    "end": 48.5,
+    "behaviour": "Shooting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting021_x264",
+    "start": 16.0,
+    "end": 21.0,
+    "behaviour": "Shooting",
+    "best": 0.996,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting022_x264",
+    "start": 95.0,
+    "end": 110.0,
+    "behaviour": "Shooting",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting024_x264",
+    "start": 24.0,
+    "end": 43.5,
+    "behaviour": "Shooting",
+    "best": 0.977,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting026_x264",
+    "start": 6.5,
+    "end": 20.0,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shooting028_x264",
+    "start": 9.5,
+    "end": 18.5,
+    "behaviour": "Shooting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 266.5,
+    "end": 273.5,
+    "behaviour": "Shooting",
+    "best": 0.998,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting033_x264",
+    "start": 56.0,
+    "end": 66.7,
+    "behaviour": "Shooting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting034_x264",
+    "start": 32.0,
+    "end": 35.0,
+    "behaviour": "Shooting",
+    "best": 0.977,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting037_x264",
+    "start": 4.7,
+    "end": 8.7,
+    "behaviour": "Shooting",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting043_x264",
+    "start": 31.5,
+    "end": 41.0,
+    "behaviour": "Shooting",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 133.5,
+    "end": 141.0,
+    "behaviour": "Shooting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 158.7,
+    "end": 169.6,
+    "behaviour": "Shooting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting047_x264",
+    "start": 72.0,
+    "end": 130.0,
+    "behaviour": "Shooting",
+    "best": 0.98,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting047_x264",
+    "start": 162.0,
+    "end": 220.0,
+    "behaviour": "Shooting",
+    "best": 1.0,
+    "caught": true
+   },
+   {
+    "video": "uct_Shooting048_x264",
+    "start": 47.0,
+    "end": 57.7,
+    "behaviour": "Shooting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting001_x264",
+    "start": 51.7,
+    "end": 66.7,
+    "behaviour": "Shoplifting",
+    "best": 0.881,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting004_x264",
+    "start": 73.3,
+    "end": 163.3,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting005_x264",
+    "start": 24.0,
+    "end": 31.0,
+    "behaviour": "Shoplifting",
+    "best": 0.905,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting007_x264",
+    "start": 18.3,
+    "end": 25.3,
+    "behaviour": "Shoplifting",
+    "best": 0.679,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting007_x264",
+    "start": 154.3,
+    "end": 164.0,
+    "behaviour": "Shoplifting",
+    "best": 0.321,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting010_x264",
+    "start": 25.0,
+    "end": 30.7,
+    "behaviour": "Shoplifting",
+    "best": 0.953,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting010_x264",
+    "start": 51.7,
+    "end": 65.7,
+    "behaviour": "Shoplifting",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting015_x264",
+    "start": 67.0,
+    "end": 72.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting016_x264",
+    "start": 21.0,
+    "end": 24.0,
+    "behaviour": "Shoplifting",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting017_x264",
+    "start": 12.0,
+    "end": 14.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting020_x264",
+    "start": 78.0,
+    "end": 82.0,
+    "behaviour": "Shoplifting",
+    "best": 0.947,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting021_x264",
+    "start": 69.0,
+    "end": 74.0,
+    "behaviour": "Shoplifting",
+    "best": 0.986,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting022_x264",
+    "start": 9.0,
+    "end": 14.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting022_x264",
+    "start": 48.0,
+    "end": 52.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting027_x264",
+    "start": 36.0,
+    "end": 38.7,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting027_x264",
+    "start": 49.0,
+    "end": 57.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting028_x264",
+    "start": 19.0,
+    "end": 28.0,
+    "behaviour": "Shoplifting",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting029_x264",
+    "start": 34.0,
+    "end": 49.0,
+    "behaviour": "Shoplifting",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting031_x264",
+    "start": 4.0,
+    "end": 11.0,
+    "behaviour": "Shoplifting",
+    "best": 0.947,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting033_x264",
+    "start": 21.0,
+    "end": 25.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting034_x264",
+    "start": 245.0,
+    "end": 249.0,
+    "behaviour": "Shoplifting",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting037_x264",
+    "start": 38.0,
+    "end": 40.0,
+    "behaviour": "Shoplifting",
+    "best": 0.893,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting039_x264",
+    "start": 73.0,
+    "end": 78.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Shoplifting044_x264",
+    "start": 369.0,
+    "end": 375.0,
+    "behaviour": "Shoplifting",
+    "best": 0.867,
+    "caught": true
+   },
+   {
+    "video": "uct_Shoplifting049_x264",
+    "start": 34.0,
+    "end": 45.0,
+    "behaviour": "Shoplifting",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing019_x264",
+    "start": 91.0,
+    "end": 93.0,
+    "behaviour": "Stealing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing019_x264",
+    "start": 139.0,
+    "end": 145.0,
+    "behaviour": "Stealing",
+    "best": 0.988,
+    "caught": true
+   },
+   {
+    "video": "uct_Stealing036_x264",
+    "start": 42.0,
+    "end": 53.0,
+    "behaviour": "Stealing",
+    "best": 0.755,
+    "caught": true
+   },
+   {
+    "video": "uct_Stealing058_x264",
+    "start": 19.0,
+    "end": 122.0,
+    "behaviour": "Stealing",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Stealing062_x264",
+    "start": 12.0,
+    "end": 35.0,
+    "behaviour": "Stealing",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing079_x264",
+    "start": 85.0,
+    "end": 107.0,
+    "behaviour": "Stealing",
+    "best": -1.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Stealing079_x264",
+    "start": 117.0,
+    "end": 150.0,
+    "behaviour": "Stealing",
+    "best": 0.995,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism007_x264",
+    "start": 8.0,
+    "end": 25.0,
+    "behaviour": "Vandalism",
+    "best": 0.974,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism015_x264",
+    "start": 67.0,
+    "end": 90.0,
+    "behaviour": "Vandalism",
+    "best": 0.835,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism017_x264",
+    "start": 9.0,
+    "end": 11.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism017_x264",
+    "start": 26.0,
+    "end": 28.0,
+    "behaviour": "Vandalism",
+    "best": 0.932,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism028_x264",
+    "start": 61.0,
+    "end": 66.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism028_x264",
+    "start": 80.0,
+    "end": 89.0,
+    "behaviour": "Vandalism",
+    "best": 0.0,
+    "caught": false
+   },
+   {
+    "video": "uct_Vandalism036_x264",
+    "start": 18.0,
+    "end": 26.0,
+    "behaviour": "Vandalism",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "uct_Vandalism036_x264",
+    "start": 33.0,
+    "end": 36.0,
+    "behaviour": "Vandalism",
+    "best": 0.881,
+    "caught": true
+   }
+  ],
+  "false": [],
+  "unjudged": [
+   {
+    "video": "uct_Arrest007_x264",
+    "start": 0.0,
+    "end": 10.0,
+    "top": 0.867,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arrest030_x264",
+    "start": 22.0,
+    "end": 72.0,
+    "top": 1.0,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Arson007_x264",
+    "start": 26.0,
+    "end": 30.0,
+    "top": 0.651,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 14.0,
+    "end": 30.0,
+    "top": 0.731,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Assault010_x264",
+    "start": 76.0,
+    "end": 80.0,
+    "top": 0.798,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary005_x264",
+    "start": 220.0,
+    "end": 224.0,
+    "top": 0.924,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary032_x264",
+    "start": 190.0,
+    "end": 196.0,
+    "top": 0.971,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary032_x264",
+    "start": 312.0,
+    "end": 316.0,
+    "top": 0.835,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary076_x264",
+    "start": 280.0,
+    "end": 284.0,
+    "top": 0.755,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Burglary079_x264",
+    "start": 444.0,
+    "end": 450.0,
+    "top": 0.996,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion007_x264",
+    "start": 94.0,
+    "end": 542.0,
+    "top": 0.98,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion029_x264",
+    "start": 6.0,
+    "end": 12.0,
+    "top": 0.835,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Explosion035_x264",
+    "start": 34.0,
+    "end": 94.0,
+    "top": 0.991,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_RoadAccidents001_x264",
+    "start": 28.0,
+    "end": 32.0,
+    "top": 0.893,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_RoadAccidents002_x264",
+    "start": 0.0,
+    "end": 4.0,
+    "top": 0.5,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_RoadAccidents019_x264",
+    "start": 0.0,
+    "end": 4.0,
+    "top": 0.531,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_RoadAccidents121_x264",
+    "start": 30.0,
+    "end": 60.0,
+    "top": 0.991,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 70.0,
+    "end": 74.0,
+    "top": 0.531,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 150.0,
+    "end": 166.0,
+    "top": 0.593,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 374.0,
+    "end": 378.0,
+    "top": 0.867,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 438.0,
+    "end": 442.0,
+    "top": 0.679,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 552.0,
+    "end": 674.0,
+    "top": 0.947,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting032_x264",
+    "start": 706.0,
+    "end": 714.0,
+    "top": 0.622,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shooting046_x264",
+    "start": 4.0,
+    "end": 14.0,
+    "top": 0.995,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting004_x264",
+    "start": 48.0,
+    "end": 52.0,
+    "top": 0.731,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting004_x264",
+    "start": 188.0,
+    "end": 210.0,
+    "top": 0.953,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting017_x264",
+    "start": 4.0,
+    "end": 10.0,
+    "top": 0.593,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting020_x264",
+    "start": 178.0,
+    "end": 184.0,
+    "top": 0.731,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting034_x264",
+    "start": 72.0,
+    "end": 84.0,
+    "top": 0.893,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting034_x264",
+    "start": 218.0,
+    "end": 238.0,
+    "top": 0.531,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting034_x264",
+    "start": 272.0,
+    "end": 286.0,
+    "top": 0.679,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting044_x264",
+    "start": 36.0,
+    "end": 64.0,
+    "top": 0.818,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting044_x264",
+    "start": 96.0,
+    "end": 146.0,
+    "top": 0.777,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting044_x264",
+    "start": 182.0,
+    "end": 190.0,
+    "top": 0.798,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting044_x264",
+    "start": 416.0,
+    "end": 420.0,
+    "top": 0.531,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Shoplifting049_x264",
+    "start": 0.0,
+    "end": 26.0,
+    "top": 0.99,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Stealing058_x264",
+    "start": 134.0,
+    "end": 138.0,
+    "top": 0.932,
+    "why": "in an incident video, away from its labelled incident"
+   },
+   {
+    "video": "uct_Stealing079_x264",
+    "start": 56.0,
+    "end": 60.0,
+    "top": 0.622,
+    "why": "in an incident video, away from its labelled incident"
+   }
+  ],
+  "hours": 0.0,
+  "lookalikes": {}
+ }
+]

@@ -1,0 +1,28 @@
+[project]
+name = "warning-signs"
+version = "0.4.0"
+description = "Privacy-preserving detection of harassment precursors in public CCTV, evaluated as recall at a false-alarm budget (AI3001 course project)"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Hunnar Khurana" }, { name = "Karthik Kaushik" }, { name = "Aayush" }]
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+# Graph network, ST-GCN, MIL baseline
+models = ["torch>=2.3"]
+# Detection, pose and video reading (versions used on the cluster: see env/requirements.txt)
+pose = ["ultralytics==8.4.174", "opencv-python-headless", "lap", "torchvision"]
+# Tracker comparison and CPU tracking (installed with --no-deps on the cluster)
+track = ["boxmot==26.0.0", "scipy", "motmetrics==1.4.0"]
+# Video-language check
+vlm = ["transformers==5.20.1", "accelerate==1.15.0", "pillow", "opencv-python-headless"]
+# Plots and tables
+viz = ["matplotlib", "pandas"]
+all = ["warning-signs[models,pose,vlm,viz]"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

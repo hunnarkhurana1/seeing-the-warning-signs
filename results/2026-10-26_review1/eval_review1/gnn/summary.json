@@ -1,0 +1,117 @@
+{
+ "videos": 162,
+ "hours": 4.032777777777778,
+ "camera_days": 0.1680324074074074,
+ "incidents": 74,
+ "window_auc": 0.7893060313207269,
+ "window_ap": 0.478840037702845,
+ "threshold_source": "validation",
+ "budgets": [
+  {
+   "threshold": 4.038633522987355,
+   "recall": 0.22972972972972974,
+   "caught": 17,
+   "incidents": 74,
+   "false_alarms": 2,
+   "alerts": 19,
+   "hours": 4.032777777777782,
+   "fa_per_day": 11.902465904394532,
+   "alerts_per_hour": 4.711392753822835,
+   "budget": 0.1,
+   "recall_ci": [
+    0.14285714285714285,
+    0.3396320754716981
+   ],
+   "fa_per_day_ci": [
+    0.0,
+    30.615352090867383
+   ],
+   "fa_per_day_upper95": 37.467734462718,
+   "lookalikes_flagged": {}
+  },
+  {
+   "threshold": 4.038633522987355,
+   "recall": 0.22972972972972974,
+   "caught": 17,
+   "incidents": 74,
+   "false_alarms": 2,
+   "alerts": 19,
+   "hours": 4.032777777777782,
+   "fa_per_day": 11.902465904394532,
+   "alerts_per_hour": 4.711392753822835,
+   "budget": 1.0,
+   "recall_ci": [
+    0.14285714285714285,
+    0.3396320754716981
+   ],
+   "fa_per_day_ci": [
+    0.0,
+    30.615352090867383
+   ],
+   "fa_per_day_upper95": 37.467734462718,
+   "lookalikes_flagged": {}
+  },
+  {
+   "threshold": 4.038633522987355,
+   "recall": 0.22972972972972974,
+   "caught": 17,
+   "incidents": 74,
+   "false_alarms": 2,
+   "alerts": 19,
+   "hours": 4.032777777777782,
+   "fa_per_day": 11.902465904394532,
+   "alerts_per_hour": 4.711392753822835,
+   "budget": 5.0,
+   "recall_ci": [
+    0.14285714285714285,
+    0.3396320754716981
+   ],
+   "fa_per_day_ci": [
+    0.0,
+    30.615352090867383
+   ],
+   "fa_per_day_upper95": 37.467734462718,
+   "lookalikes_flagged": {}
+  },
+  {
+   "threshold": 4.038633522987355,
+   "recall": 0.22972972972972974,
+   "caught": 17,
+   "incidents": 74,
+   "false_alarms": 2,
+   "alerts": 19,
+   "hours": 4.032777777777782,
+   "fa_per_day": 11.902465904394532,
+   "alerts_per_hour": 4.711392753822835,
+   "budget": 14.4,
+   "recall_ci": [
+    0.14285714285714285,
+    0.3396320754716981
+   ],
+   "fa_per_day_ci": [
+    0.0,
+    30.615352090867383
+   ],
+   "fa_per_day_upper95": 37.467734462718,
+   "lookalikes_flagged": {}
+  }
+ ],
+ "name": "gnn",
+ "settings": {
+  "alarm": {
+   "merge_gap_s": 30.0,
+   "min_duration_s": 1.0,
+   "warmup_s": 0.0
+  },
+  "match": {
+   "pre_s": 2.0,
+   "post_s": 10.0
+  },
+  "scores": [
+   "/scratch/$USER/warning-signs-data/runs/gnn_chad/test_scores.pkl"
+  ],
+  "labels": [
+   "/scratch/$USER/warning-signs-data/labels/chad_incidents.csv"
+  ]
+ }
+}

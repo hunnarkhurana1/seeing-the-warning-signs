@@ -1,0 +1,354 @@
+[
+ {
+  "label": "before (agree_gate_g9_s)",
+  "pipeline": "agree_gate_g9_s",
+  "fold": "A",
+  "line": 0.4073334336280823,
+  "caught": {
+   "Abuse": [
+    10,
+    25
+   ],
+   "Assault": [
+    23,
+    25
+   ],
+   "Fighting": [
+    22,
+    25
+   ],
+   "Robbery": [
+    15,
+    25
+   ]
+  },
+  "caught_all": [
+   70,
+   100
+  ],
+  "reach": [
+   96,
+   100
+  ],
+  "normal_flagged": [
+   1,
+   60
+  ],
+  "normal_reach": [
+   39,
+   60
+  ],
+  "fa": 1,
+  "hours": 1.1305555555555555,
+  "fa_day": 21.22850122850123,
+  "no_windows": 0
+ },
+ {
+  "label": "new, chosen on validation (read2_g8)",
+  "pipeline": "read2_g8",
+  "fold": "A",
+  "line": 0.47661466200659763,
+  "caught": {
+   "Abuse": [
+    13,
+    25
+   ],
+   "Assault": [
+    25,
+    25
+   ],
+   "Fighting": [
+    23,
+    25
+   ],
+   "Robbery": [
+    22,
+    25
+   ]
+  },
+  "caught_all": [
+   83,
+   100
+  ],
+  "reach": [
+   98,
+   100
+  ],
+  "normal_flagged": [
+   2,
+   60
+  ],
+  "normal_reach": [
+   48,
+   60
+  ],
+  "fa": 2,
+  "hours": 1.1305555555555555,
+  "fa_day": 42.45700245700246,
+  "no_windows": 0
+ },
+ {
+  "label": "also (look_notord_g8)",
+  "pipeline": "look_notord_g8",
+  "fold": "A",
+  "line": 0.7310585677623749,
+  "caught": {
+   "Abuse": [
+    20,
+    25
+   ],
+   "Assault": [
+    25,
+    25
+   ],
+   "Fighting": [
+    25,
+    25
+   ],
+   "Robbery": [
+    22,
+    25
+   ]
+  },
+  "caught_all": [
+   92,
+   100
+  ],
+  "reach": [
+   98,
+   100
+  ],
+  "normal_flagged": [
+   4,
+   60
+  ],
+  "normal_reach": [
+   48,
+   60
+  ],
+  "fa": 5,
+  "hours": 1.1305555555555555,
+  "fa_day": 106.14250614250614,
+  "no_windows": 0
+ },
+ {
+  "label": "also (look_mean2_g8)",
+  "pipeline": "look_mean2_g8",
+  "fold": "A",
+  "line": 0.607663163808859,
+  "caught": {
+   "Abuse": [
+    19,
+    25
+   ],
+   "Assault": [
+    25,
+    25
+   ],
+   "Fighting": [
+    25,
+    25
+   ],
+   "Robbery": [
+    22,
+    25
+   ]
+  },
+  "caught_all": [
+   91,
+   100
+  ],
+  "reach": [
+   98,
+   100
+  ],
+  "normal_flagged": [
+   2,
+   60
+  ],
+  "normal_reach": [
+   48,
+   60
+  ],
+  "fa": 2,
+  "hours": 1.1305555555555555,
+  "fa_day": 42.45700245700246,
+  "no_windows": 0
+ },
+ {
+  "label": "before (agree_gate_g9_s)",
+  "pipeline": "agree_gate_g9_s",
+  "fold": "B",
+  "line": 0.43782350420951843,
+  "caught": {
+   "Abuse": [
+    10,
+    25
+   ],
+   "Assault": [
+    23,
+    25
+   ],
+   "Fighting": [
+    22,
+    25
+   ],
+   "Robbery": [
+    13,
+    25
+   ]
+  },
+  "caught_all": [
+   68,
+   100
+  ],
+  "reach": [
+   96,
+   100
+  ],
+  "normal_flagged": [
+   1,
+   60
+  ],
+  "normal_reach": [
+   39,
+   60
+  ],
+  "fa": 1,
+  "hours": 1.1305555555555555,
+  "fa_day": 21.22850122850123,
+  "no_windows": 0
+ },
+ {
+  "label": "new, chosen on validation (look_mean2_g8)",
+  "pipeline": "look_mean2_g8",
+  "fold": "B",
+  "line": 0.3345894316495461,
+  "caught": {
+   "Abuse": [
+    20,
+    25
+   ],
+   "Assault": [
+    25,
+    25
+   ],
+   "Fighting": [
+    25,
+    25
+   ],
+   "Robbery": [
+    22,
+    25
+   ]
+  },
+  "caught_all": [
+   92,
+   100
+  ],
+  "reach": [
+   98,
+   100
+  ],
+  "normal_flagged": [
+   6,
+   60
+  ],
+  "normal_reach": [
+   48,
+   60
+  ],
+  "fa": 8,
+  "hours": 1.1305555555555555,
+  "fa_day": 169.82800982800984,
+  "no_windows": 0
+ },
+ {
+  "label": "also (read2_g8)",
+  "pipeline": "read2_g8",
+  "fold": "B",
+  "line": 0.5130776640027128,
+  "caught": {
+   "Abuse": [
+    13,
+    25
+   ],
+   "Assault": [
+    25,
+    25
+   ],
+   "Fighting": [
+    23,
+    25
+   ],
+   "Robbery": [
+    22,
+    25
+   ]
+  },
+  "caught_all": [
+   83,
+   100
+  ],
+  "reach": [
+   98,
+   100
+  ],
+  "normal_flagged": [
+   2,
+   60
+  ],
+  "normal_reach": [
+   48,
+   60
+  ],
+  "fa": 2,
+  "hours": 1.1305555555555555,
+  "fa_day": 42.45700245700246,
+  "no_windows": 0
+ },
+ {
+  "label": "also (look_notord_g8)",
+  "pipeline": "look_notord_g8",
+  "fold": "B",
+  "line": 0.5,
+  "caught": {
+   "Abuse": [
+    21,
+    25
+   ],
+   "Assault": [
+    25,
+    25
+   ],
+   "Fighting": [
+    25,
+    25
+   ],
+   "Robbery": [
+    23,
+    25
+   ]
+  },
+  "caught_all": [
+   94,
+   100
+  ],
+  "reach": [
+   98,
+   100
+  ],
+  "normal_flagged": [
+   6,
+   60
+  ],
+  "normal_reach": [
+   48,
+   60
+  ],
+  "fa": 9,
+  "hours": 1.1305555555555555,
+  "fa_day": 191.05651105651106,
+  "no_windows": 0
+ }
+]

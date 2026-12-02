@@ -1,0 +1,11 @@
+job 5749 on cn03, started Monday 26 October 2026 11:04:05 AM IST
+name, memory.total [MiB]
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB
+video | setting | frames | seconds | frames/s | GPU-h per 1M frames | people/frame
+1-11200.avi | decode only (640x480) | 600 | 0.1 | 7025 | - | -
+1-11200.avi | yolo11m-pose @ 640 | 580 | 3.5 | 164.9 | 1.68 | 0.5
+1-11200.avi | yolo11m-pose @ 960 | 580 | 7.1 | 81.7 | 3.40 | 2.0
+1-11200.avi | yolo26m-pose @ 640 | 580 | 3.3 | 174.4 | 1.59 | 0.2
+1-11200.avi | yolo26m-pose @ 960 | 580 | 7.4 | 78.5 | 3.54 | 1.9
+peak GPU memory: 0.5 GB
+finished Monday 26 October 2026 11:04:36 AM IST

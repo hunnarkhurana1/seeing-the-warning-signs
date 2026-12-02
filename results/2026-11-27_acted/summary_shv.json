@@ -1,0 +1,194 @@
+[
+ {
+  "label": "chosen on validation (read2_g8)",
+  "pipeline": "read2_g8",
+  "fold": "A",
+  "line": 0.47661466200659763,
+  "caught": {
+   "harassment": [
+    3,
+    282
+   ]
+  },
+  "caught_all": [
+   3,
+   282
+  ],
+  "reach": [
+   76,
+   282
+  ],
+  "normal_flagged": [
+   1,
+   318
+  ],
+  "normal_reach": [
+   79,
+   318
+  ],
+  "fa": 1,
+  "hours": 0.39125046226417914,
+  "fa_day": 61.34178055946878,
+  "no_windows": 0
+ },
+ {
+  "label": "also (look_notord_g8)",
+  "pipeline": "look_notord_g8",
+  "fold": "A",
+  "line": 0.7310585677623749,
+  "caught": {
+   "harassment": [
+    7,
+    282
+   ]
+  },
+  "caught_all": [
+   7,
+   282
+  ],
+  "reach": [
+   76,
+   282
+  ],
+  "normal_flagged": [
+   5,
+   318
+  ],
+  "normal_reach": [
+   79,
+   318
+  ],
+  "fa": 5,
+  "hours": 0.39125046226417914,
+  "fa_day": 306.7089027973439,
+  "no_windows": 0
+ },
+ {
+  "label": "also (look_mean2_g8)",
+  "pipeline": "look_mean2_g8",
+  "fold": "A",
+  "line": 0.607663163808859,
+  "caught": {
+   "harassment": [
+    3,
+    282
+   ]
+  },
+  "caught_all": [
+   3,
+   282
+  ],
+  "reach": [
+   76,
+   282
+  ],
+  "normal_flagged": [
+   2,
+   318
+  ],
+  "normal_reach": [
+   79,
+   318
+  ],
+  "fa": 2,
+  "hours": 0.39125046226417914,
+  "fa_day": 122.68356111893756,
+  "no_windows": 0
+ },
+ {
+  "label": "chosen on validation (look_mean2_g8)",
+  "pipeline": "look_mean2_g8",
+  "fold": "B",
+  "line": 0.3345894316495461,
+  "caught": {
+   "harassment": [
+    8,
+    282
+   ]
+  },
+  "caught_all": [
+   8,
+   282
+  ],
+  "reach": [
+   76,
+   282
+  ],
+  "normal_flagged": [
+   6,
+   318
+  ],
+  "normal_reach": [
+   79,
+   318
+  ],
+  "fa": 6,
+  "hours": 0.39125046226417914,
+  "fa_day": 368.0506833568127,
+  "no_windows": 0
+ },
+ {
+  "label": "also (read2_g8)",
+  "pipeline": "read2_g8",
+  "fold": "B",
+  "line": 0.5130776640027128,
+  "caught": {
+   "harassment": [
+    3,
+    282
+   ]
+  },
+  "caught_all": [
+   3,
+   282
+  ],
+  "reach": [
+   76,
+   282
+  ],
+  "normal_flagged": [
+   1,
+   318
+  ],
+  "normal_reach": [
+   79,
+   318
+  ],
+  "fa": 1,
+  "hours": 0.39125046226417914,
+  "fa_day": 61.34178055946878,
+  "no_windows": 0
+ },
+ {
+  "label": "also (look_notord_g8)",
+  "pipeline": "look_notord_g8",
+  "fold": "B",
+  "line": 0.5,
+  "caught": {
+   "harassment": [
+    10,
+    282
+   ]
+  },
+  "caught_all": [
+   10,
+   282
+  ],
+  "reach": [
+   76,
+   282
+  ],
+  "normal_flagged": [
+   9,
+   318
+  ],
+  "normal_reach": [
+   79,
+   318
+  ],
+  "fa": 9,
+  "hours": 0.39125046226417914,
+  "fa_day": 552.0760250352191,
+  "no_windows": 0
+ }
+]

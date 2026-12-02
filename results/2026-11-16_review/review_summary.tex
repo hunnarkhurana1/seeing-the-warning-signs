@@ -1,0 +1,103 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=1.6cm]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=1.2em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\pagestyle{empty}
+\begin{document}
+
+{\large\textbf{Seeing the Warning Signs: progress report}}\\
+AI3001 Deep Learning, Hunnar Khurana and team. Review, 16 November 2026. Everything below is on public data; all thresholds and choices are made on validation data, and test numbers are reported once.
+
+\section*{1. Problem and method}
+Goal: flag the public precursors of harassment (following, grabbing, surrounding, snatching, chasing) in Indian CCTV while keeping false alarms low enough for an operator. Pipeline: video $\rightarrow$ YOLO11-pose (1280 px) + OC-SORT tracking + track stitching $\rightarrow$ 17-joint skeletons only (no faces or pixels) $\rightarrow$ graph per 4 s window (people = nodes, nearby pairs = edges) $\rightarrow$ graph network with an ST-GCN person encoder pre-trained on NTU RGB+D 120 $\rightarrow$ a video-language model (Qwen2.5-VL-7B) re-checks windows that pass a skeleton gate. Scores:
+\[
+s(w)=\max_{(i,j)\in\text{pairs}(w)} f_\theta(i,j), \qquad
+s_{\text{sum}}(w)=\frac{s(w)-\mu}{\sigma}+\log\frac{p_{\text{yes}}(w)}{1-p_{\text{yes}}(w)} \ \text{ if } s(w)\ge g .
+\]
+Headline metric: recall at a fixed false-alarm budget. With $F$ false alarms in $H$ hours of normal footage,
+\[
+\text{FA per camera-day}=\frac{24F}{H},\qquad \text{95\% upper bound with } F=0:\ \frac{3.0\times 24}{H}.
+\]
+
+\textbf{Data.} ExtrAnom (793 Indian clips, our 70/10/20 split; test = 100 incidents + 59 normal clips), CHAD, BEHAVE, NTU-120 (pre-training), MEVA 12 Mar (21 h, validation normal footage), MEVA 13 Mar (21.7 h) and Snatch 1.0 (6.8 h, 36 thefts) as test normal footage, IITB-Corridor (5.3 h, new validation footage).
+
+\section*{2. Iterations so far}
+\begin{tabular}{@{}p{2.3cm}p{6.6cm}p{7.9cm}@{}}
+\toprule
+Stage & What we did & Result \\
+\midrule
+Review 1 (26 Oct) & Rules vs graph network on CHAD (162 test videos) & Rules AUC 0.626, recall 0; network AUC 0.789, recall 0.23 (17/74) at 11.9 FA/day \\
+Late Oct & Better skeletons: detector at 1280 px, OC-SORT, stitching; damage tests & People found 61$\to$76\% (BEHAVE); ID switches $-$30--40\%; position noise is the danger (FA 12$\to$250/day) \\
+Late Oct & ST-GCN pre-trained on NTU-120; VLM tried alone & NTU top-1 0.779, ``follow'' 0.944; VLM AUC 0.96 BEHAVE, 0.87 Snatch \\
+Review 2 asks & ST-GCN encoder; crowded vs isolated; human baseline & CHAD AUC 0.790$\to$0.810, AP 0.472$\to$0.595; isolated scenes hard for every model (0.63 vs 0.81--0.86); no public human-detection baseline exists \\
+12 Nov & Transfer to ExtrAnom; thresholds on new footage & Zero-shot clip AUC 0.675; trained on ExtrAnom 0.724; a CHAD threshold gives 94--236 FA/day on MEVA + Snatch \\
+13--14 Nov & 9 improvements, 3 seeds each, kept if validation AUC beats the base & Kept: relaxed pairing, vehicles as actors, re-detection, 2/4/8/16 s windows, top-k + ranking loss. ExtrAnom test AUC 0.735$\to$0.852; + VLM 0.880 \\
+14 Nov & False-alarm filters; then recall at a budget & Filters did not help; the VLM is what makes lines hold on new footage \\
+15 Nov & VLM v2 (section 4) & Stage A1 ran; chain stopped at a cost check \\
+\bottomrule
+\end{tabular}
+
+\textbf{Ablation (ExtrAnom clip AUC, mean of 3 seeds, validation / test).} Base 0.815 / 0.731; top-k + ranking 0.907 / 0.862; relaxed pairing 0.889 / 0.818; vehicles 0.892 / 0.780; re-detection 0.851 / 0.758; NTU action prior 0.813 / 0.715; NTU pair pre-training 0.807 / 0.719; ST-GCN++ 0.807 / 0.725; MEVA hard negatives 0.791 / 0.713 (worse).
+
+\section*{3. Main result: recall at a false-alarm budget}
+One alarm line for all cameras, set on MEVA 12 Mar; the pipeline per budget is chosen on ExtrAnom validation (the summed score won every budget); test is reported once.
+
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Budget (FA per camera-day) & 1 & 5 & 10 & 20 \\
+\midrule
+ExtrAnom test incidents caught (of 100) & 29 & 53 & 60 & 71 \\
+Snatch thefts caught (of 36) & 8 & 17 & 20 & 24 \\
+Measured FA per day on test footage (MEVA 13 Mar + Snatch) & 1.7 & 14.3 & 25.3 & 58.9 \\
+\bottomrule
+\end{tabular}
+
+\begin{itemize}
+\item Skeleton alone: lines set on MEVA 12 Mar hold on MEVA 13 Mar (0--1.1/day) but explode on the busy Snatch street (245--504/day). The VLM check is what makes a line hold on new footage.
+\item Context: the best ActEV 2022 system had 37\% recall at 144 FA/day; Lucknow's AI cameras give about 13--15 FA per camera-day with unknown recall. We catch 53\% at a 5/day target (14.3 measured).
+\item Two limits: lines overshoot 2--3$\times$ on Snatch, and 19 of 100 test incidents never reach the VLM (6 have no pair of people at all, 13 have a pair below the gate).
+\end{itemize}
+
+\section*{4. Latest iteration: VLM check v2 (15 Nov)}
+Changes, each to be chosen on validation: (1) IITB-Corridor (busy Indian campus corridor) joins MEVA as validation footage, and a line must keep both within budget; (2) lower gates (90th, 80th, 70th percentile) and a branch for lone, fast-moving people; (3) a better VLM: crops around the flagged pair, five behaviour questions, 4 frames/s and 16 s clips, Qwen3.5-9B and Qwen3.6-27B.
+
+\textbf{First result (stage A1, Qwen2.5-VL-7B).} 70 validation incidents (49 ExtrAnom validation + 21 training clips with nobody paired). Line = the point where 2\% of sampled normal windows (MEVA 12 Mar + IITB, 259 windows checked before the time cap) pass.
+
+\begin{tabular}{@{}lccc@{}}
+\toprule
+VLM setting & Caught at 2\% line & AUC & Validation normals flagged \\
+\midrule
+Whole frame, one combined question (Review 4 setting) & 43/70 & 0.805 & 2/29 \\
+Crop around the flagged pair, combined question & 33/70 & 0.794 & 1/29 \\
+Whole frame, highest of the five specific questions & 19/70 & 0.669 & 2/29 \\
+Whole frame, ``snatching'' question only (exploratory) & 53/70 & 0.838 & 5/29 \\
+\bottomrule
+\end{tabular}
+
+Findings: crops lose context and hurt; taking the highest of several questions raises false ``yes'' answers on normal windows; one targeted question can beat the combined one (exploratory: it was not in the candidate list fixed beforehand). Why the chain stopped: the shortcut that asks six questions with one image pass differed by up to 0.031 in bfloat16 against our 0.03 tolerance, so every question got a full pass (8.9 s per window instead of about 1) and the cost rule we fixed in advance stopped the run. GPU used this month: 12.9 of 30 h.
+
+\section*{5. Crowded against isolated places (Review 2 request)}
+Crowd level of a video = people in view per frame (over frames with anyone in view). Videos at or below the training median are \emph{isolated}, above it \emph{crowded}; \emph{mixed} is half of each. The three training sets have the same size (CHAD 96 videos each; ExtrAnom 263 clips each), so only the crowd level differs. Each cell is the mean $\pm$ spread over 3 seeds (rows: trained on; columns: tested on).
+
+{\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc@{\hspace{0.6cm}}lccc@{}}
+\toprule
+\multicolumn{4}{@{}l}{CHAD, ST-GCN encoder, window AUC} & \multicolumn{4}{l}{ExtrAnom, trained on ExtrAnom, clip AUC} \\
+trained on & test iso & test crowd & test mixed & trained on & test iso & test crowd & test mixed \\
+\midrule
+isolated & 0.626$\pm$0.001 & 0.814$\pm$0.018 & 0.780$\pm$0.009 & isolated & 0.593$\pm$0.004 & 0.920$\pm$0.039 & 0.676$\pm$0.027 \\
+crowded & 0.628$\pm$0.002 & \textbf{0.862}$\pm$0.008 & \textbf{0.803}$\pm$0.003 & crowded & 0.593$\pm$0.008 & 0.937$\pm$0.008 & 0.687$\pm$0.002 \\
+mixed & 0.629$\pm$0.002 & 0.843$\pm$0.004 & 0.794$\pm$0.002 & mixed & 0.604$\pm$0.007 & \textbf{0.939}$\pm$0.009 & \textbf{0.697}$\pm$0.005 \\
+\bottomrule
+\end{tabular}}
+
+People per frame: CHAD isolated 1.28 vs crowded 2.55; ExtrAnom isolated 1.25 vs crowded 3.70. Findings: (1) harassment is detected well in crowded places (AUC 0.86 on CHAD, 0.94 on ExtrAnom) whatever the training mix; (2) isolated places stay hard for every training choice (0.59--0.63), because a lone victim and offender often give no pair to score (one person not detected or in view too briefly); (3) training on crowded or mixed scenes is as good or better everywhere, so isolated-only training is not needed. After the Review 4 improvements (re-detection, relaxed pairing, vehicles) isolated ExtrAnom test clips rose from AUC 0.606 to 0.726, and to 0.813 with the VLM check.
+
+\section*{6. Next}
+Rerun stage A with a tolerance suited to bfloat16; then gates, lone-person branch and larger models on full validation, and one test; IITB-Corridor lines; our own human-rating baseline on skeleton-only clips; paper draft.
+
+\end{document}

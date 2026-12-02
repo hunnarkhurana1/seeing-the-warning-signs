@@ -1,0 +1,325 @@
+% Seeing the Warning Signs -- course paper draft (AI3001 Deep Learning, Plaksha University).
+% Plain style on purpose: black text, simple tables, no colour. Compile with
+%   pdflatex main && bibtex main && pdflatex main && pdflatex main     (or upload to Overleaf)
+% Everything marked TBD is filled in after the experiments (docs/plan_to_december.md).
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\TBD}[1]{\textbf{[TBD: #1]}}
+
+\title{Seeing the Warning Signs: Privacy-Preserving Detection of Harassment Precursors\\
+Evaluated at a Fixed False-Alarm Budget}
+\author{Hunnar Khurana \and Karthik Kaushik\\[2pt]
+\small Plaksha University, AI3001 Deep Learning (supervisor: Prof.\ Anupam Sobti)}
+\date{Draft, \today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Indian cities are adding AI analytics to public CCTV to protect women, yet no deployment we could
+find publishes how often its alerts are false; the only figures, given by staff of one city's
+system integrator, put the share of false alerts at about nine in ten. We ask whether the
+harassment precursors that a camera can see---following, chasing, grabbing, snatching, encircling
+and blocking---can be detected from body skeletons alone, without storing faces or pixels, and we
+evaluate every method the way a control room experiences it: recall at a fixed budget of false
+alarms per camera per day. Our system tracks people, builds an interaction graph with one node per
+person and one edge per nearby pair, scores pairs with a graph network trained by multiple-instance
+learning, and can pass candidate alarms to a video-language verifier. We compare it with a
+pixel-based weakly supervised detector, a skeleton model without pair features, a zero-shot
+video-language model and hand-written rules; count false alarms on \TBD{X} camera-days of
+continuous normal footage; test transfer on Indian footage; and report how often couples, friends
+and other look-alike interactions are flagged. \TBD{one sentence of results}.
+\end{abstract}
+
+\section{Introduction}
+
+Harassment in public space is common in Indian cities. In a 2026 survey of 4,137 women recruited at
+bus stops, metro stations and markets, 64.5\% in Delhi and 29\% in Bengaluru had been harassed in
+public in the past year \citep{beaman2026city}. In a randomised trial at 350 Hyderabad hotspots,
+trained observers recorded 0.447 incidents per 15-minute visit, and visible uniformed patrols reduced
+severe harassment by 27\% while undercover patrols had no effect \citep{amaral2023harassment}. A
+timely, visible response matters, and cities are turning to their camera networks to provide it.
+
+Most of what observers recorded is invisible to a camera that sees only body posture: staring,
+gestures, comments and photographs made up about three quarters of the incidents in the Hyderabad
+trial, while touching or groping (16.5\%), stalking (3.0\%) and intimidation (2.9\%) are at least
+partly visible \citep{amaral2023harassment}. We therefore target \emph{precursors} that leave a
+trace in how people move relative to each other, and we state plainly that they are a small part of
+harassment.
+
+Deployed systems already claim to detect such events, but their accuracy is not public. In
+Lucknow, staff of the system integrator told two news outlets that about 90\% of AI alerts are
+false, with reported alert volumes that differ by more than two orders of magnitude and no official
+records \citep{thewire2025lucknow,plank2024lucknow}. Alarm volume matters because operators are
+few: Indian control rooms have tens of staff for tens of thousands of cameras \citep{bprd_cctv},
+and alarm-management practice treats about 150 alarms per operator position per day as acceptable
+\citep{exida_isa182} and at most one alarm every ten minutes as a target \citep{hse_alarms}.
+
+Academic video anomaly detection (VAD) mostly reports frame-level AUC, which says little about
+false alarms. Methods that score above 85 AUC on UCF-Crime lose much of their accuracy when tested
+on another dataset \citep{jain2024crossdomain}, raise their false-alarm rate sharply on same-scene
+normal videos \citep{liu2025rethinking}, and score 39--53 AUC zero-shot on a women-centric
+benchmark \citep{sangeeta2026extranom}. NIST's ActEV evaluations did score activity detectors by
+misses at a fixed rate of false alarms, but at operating points such as 0.1 false alarms per minute,
+which is 144 per camera-day \citep{awad2023trecvid,nist2021actev}.
+
+\paragraph{Contributions.} \TBD{state only what the experiments support}
+\begin{enumerate}
+  \item An alarm-budget evaluation protocol for harassment-precursor detection: ActEV-style alarm
+        events, recall at 0.1, 1, 5 and 14.4 false alarms per camera-day with thresholds chosen on
+        validation data, and false alarms counted on long continuous normal footage.
+  \item A skeleton-only interaction model (pose tracking, hand-crafted pair features, a graph
+        network trained with multiple-instance learning) and a video-language verifier gate,
+        compared with four baseline families under that protocol.
+  \item Controlled look-alike negatives (couples, friends walking together, strangers going the same
+        way, hugs, handshakes, group chats) and their flag rates, which measure a concrete harm.
+  \item Transfer tests on Indian footage.
+\end{enumerate}
+
+\paragraph{Research questions.}
+RQ1: does a skeleton and interaction model transfer to real Indian footage better than a pixel
+model? RQ2: does a verifier reduce false alarms per camera-day without losing recall? RQ3: do
+look-alike negatives help more than the same amount of extra positive examples?
+
+\section{Related work}
+
+\paragraph{Weakly supervised video anomaly detection.} Multiple-instance learning (MIL) on
+pre-extracted clip features \citep{sultani2018} led to a line of detectors that reach 84--88 AUC on
+UCF-Crime \citep{tian2021rtfm,chen2023mgfn,zhou2023urdmu,pu2023pel,wu2024vadclip}. Their weaknesses
+are well documented: poor cross-dataset transfer \citep{jain2024crossdomain}, false alarms on
+same-scene normal videos \citep{liu2025rethinking}, and frame-level AUC that is sensitive to how it
+is pooled and to video resolution \citep{abdulaziz2026auditing}. Violence classification on short
+clips is close to saturated, including with keypoint features alone
+\citep{hachiuma2023keypoint,mittal2024difem}, so it says little about long-footage false alarms.
+
+\paragraph{Vision-language models for anomaly detection.} Training-free scoring with captioning and
+a language model \citep{zanella2024lavad}, learned questions for a frozen model \citep{ye2025vera},
+instruction-tuned models \citep{zhang2024holmesvad}, fine-grained prompting \citep{zou2025finegrained},
+structured reasoning \citep{huang2025sparse}, and hybrids where a cheap detector escalates unclear
+segments to a VLM \citep{ding2025slowfastvad} all report AUC; none measures false alarms per camera-day.
+We use Qwen2.5-VL \citep{bai2025qwen25vl} as a zero-shot baseline and as a verifier.
+
+\paragraph{Pose-based anomaly detection and interaction recognition.} Skeleton models avoid storing
+appearance \citep{hirschorn2023stgnf,danesh2023chad,danesh2024huvad,rashvand2025poselift}; bounding-box
+trajectories alone are competitive and more robust to missed detections \citep{song2026trajectories}.
+Two-person interaction recognisers \citep{wen2023istanet} and graph networks for skeleton actions
+\citep{yan2018stgcn,liu2025protogcn} are trained mostly on lab data \citep{liu2020ntu120}. Pose
+quality drops sharply for small people in real surveillance views \citep{cormier2022pose}.
+
+\paragraph{Following detection.} Following was mined from trajectories by matching paths with a
+time lag \citep{li2013following}, and hidden-follower detection in fixed surveillance combines gaze
+and spacing \citep{li2024hfd}. Closest to our system architecture, a 2026 preprint pairs skeletons
+from tracked people and adds a VLM back end, reporting latency only \citep{sethupathy2026skeletons};
+a robbery detector uses similar pair features with a random forest \citep{cazares2026robbery}.
+
+\paragraph{Evaluation at a false-alarm rate.} ActEV and TRECVID scored misses at fixed rates of false
+alarms per minute on MEVA and VIRAT \citep{awad2023trecvid,nist2021actev,corona2021meva}; the UK
+i-LIDS scheme evaluated detectors for live alerting \citep{homeoffice_ilids}. Our budgets are one to
+two orders of magnitude stricter and target harassment precursors.
+
+\section{Task and evaluation protocol}
+
+\paragraph{Behaviours.} Following, chasing, grabbing (hand contact with another person's body or
+belongings), snatching, encircling (several people closing in on one) and blocking (stepping into a
+person's path repeatedly). Each incident is a time interval in a video; look-alike interactions get
+no incident label (Table~\ref{tab:lookalikes}).
+
+\paragraph{Alarm events.} A method scores overlapping windows (4\,s long, every 2\,s). Windows scoring
+at least a threshold $\theta$ form alarms; alarms less than 30\,s apart are merged. An alarm $a$
+matches an incident $g=[s,e]$ if
+\begin{equation}
+  |a \cap [s-2,\ e+10]| \;\ge\; \min\bigl(1\,\mathrm{s},\ 0.5\,(e-s)\bigr),
+\end{equation}
+and alarms are matched to incidents one-to-one, so a second alarm on an incident already caught is a
+false alarm. Unmatched alarms inside spans marked ``no score'' (ambiguous footage) are not counted.
+
+\paragraph{Headline metric.} With $C(\theta)$ incidents caught out of $I$, $F(\theta)$ false alarms and
+$H$ hours of footage, the false-alarm rate is $\mathrm{FA}(\theta) = 24\,F(\theta)/H$ per camera-day,
+and recall at budget $B$ is
+\begin{equation}
+  R(B) = \frac{C(\theta_B)}{I}, \qquad
+  \theta_B = \arg\max_{\theta:\ \mathrm{FA}_{\mathrm{val}}(\theta)\le B} C_{\mathrm{val}}(\theta),
+\end{equation}
+with $\theta_B$ chosen on validation data. We report $B \in \{0.1, 1, 5, 14.4\}$ (14.4 equals
+ActEV's 0.01 per minute), bootstrap 95\% intervals over videos, and window-level AUC and AP for
+comparison with the literature.
+
+\paragraph{How much normal footage is needed.} If no false alarm is seen in $T$ camera-days, the
+one-sided 95\% upper bound on the rate is about $3/T$ \citep{hanley1983zero}; with $k$ false alarms
+we use the exact Poisson bound. Claiming at most one false alarm per camera-day therefore needs at
+least three camera-days of normal footage, which is why we evaluate on long continuous recordings.
+
+\paragraph{Choosing a budget.} If one operator position can handle $C$ alerts a day, spends a share
+$f$ of its time on this detector, $P$ positions watch $N$ cameras, and true alerts add $T$ per camera
+per day, the affordable false-alarm rate is
+\begin{equation}
+  B = \frac{f\,C\,P}{N} - T .
+\end{equation}
+With $C=150$--$300$ and $f=0.5$--$1$, a position watching 20 hotspot cameras can afford roughly
+3.75--15 false alarms per camera-day before subtracting true alerts, while city-wide ratios of more
+than a thousand cameras per position allow only about 0.05--0.2 (our estimates). One false alarm
+per camera-day is therefore a hotspot target.
+
+\section{Method}
+
+\paragraph{Pose and tracking.} A single-stage pose model detects people and 17 COCO keypoints
+\citep{jocher2024yolo11}, and ByteTrack links detections over time \citep{zhang2022bytetrack}. Only
+keypoints, boxes and track identities are kept; no pixels are stored for the skeleton pipeline.
+
+\paragraph{Interaction graph.} In each window, people visible for at least 30\% of the time are
+nodes. Positions are the bottom centres of the boxes, measured in body heights so that features do
+not depend on distance from the camera. Ordered pairs $(a,b)$ that come within 4 body heights are
+edges, with features: mean, minimum and last distance; closing speed; heading agreement;
+\emph{following}, from the lag that best aligns $a$'s path with $b$'s earlier path,
+\begin{equation}
+  k^{*} = \arg\min_{k} \frac{1}{|\mathcal T_k|} \sum_{t\in\mathcal T_k}
+          \bigl\| p_a(t) - p_b(t-k) \bigr\|, \qquad
+  \text{gain} = \overline{d_{ab}} - \text{error}(k^{*});
+\end{equation}
+wrist-to-torso contact (the share of frames in which a wrist of $a$ is inside $b$'s slightly
+enlarged torso box); and speed changes. A node feature measures encirclement as the covered
+fraction of the circle around a person, $1 - g_{\max}/2\pi$, where $g_{\max}$ is the largest angular
+gap between neighbours within 2.5 body heights.
+
+\paragraph{Graph network and multiple-instance learning.} A person encoder (a per-frame layer and
+dilated temporal convolutions over normalised skeletons) gives node states $h_i$. Two rounds of
+attention-weighted message passing update them:
+\begin{equation}
+  m_{ij} = \phi\bigl([h_i, h_j, e_{ij}]\bigr), \quad
+  \alpha_{ij} = \operatorname{softmax}_{i}\bigl(w^{\top}[h_i, h_j, e_{ij}]\bigr), \quad
+  h_j \leftarrow \operatorname{GRU}\Bigl(\sum_i \alpha_{ij} m_{ij},\ h_j\Bigr).
+\end{equation}
+An edge head gives each pair a score $z_{ij}$, and the window score is the maximum over its pairs,
+$s_w = \max_{(i,j)} z_{ij}$: only the window label is needed (``some pair in this window is an
+incident''), which is multiple-instance learning. We train with class-weighted binary cross-entropy.
+
+\paragraph{Verifier.} Windows with skeleton score $s_w \ge \gamma$ are sent, as a few frames, to a
+video-language model with one fixed yes/no question about the precursor behaviours. Its score is the
+probability of the answer ``Yes'' against ``No''; no text is generated, so no description of people
+is produced. An alarm needs both $s_w\ge\gamma$ and $P(\text{yes})\ge\tau$; $\gamma$ is set loose to
+gain recall and $\tau$ is chosen on validation data to meet the budget.
+
+\section{Data}
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{p{3.1cm}p{3.4cm}p{3.4cm}p{3.8cm}}
+\toprule
+Dataset & Role & Size used & Labels \\
+\midrule
+CHAD \citep{danesh2023chad} & training, normal footage & 412 videos, about 10.6\,h & frame-level, skeletons released \\
+HuVAD \citep{danesh2024huvad} & normal footage, training & about 46\,h, 7 cameras & frame-level, skeletons only \\
+MEVA \citep{corona2021meva} & normal footage & \TBD{about 72\,h} & activities \\
+BEHAVE \citep{blunsden2010behave} & following and chase check & 8 sub-clips & frame ranges \\
+UCF-Crime \citep{sultani2018} & pixel baseline, RQ1 & 4 classes + 150 normal & frame-level (test) \\
+Snatch 1.0 \citep{roy2018snatch} & Indian test (RQ1) & 6.68\,h, 35 snatches & clip-level \\
+IITB-Corridor \citep{rodrigues2020iitb} & Indian test (RQ1) & 483,566 frames & frame-level \\
+ExtrAnom \citep{sangeeta2026extranom} & test only, if access & \TBD{} & video-level \\
+Synthetic look-alikes (ours) & training, RQ3 & \TBD{} scenes & scene-level \\
+\bottomrule
+\end{tabular}
+\caption{Data. Long normal footage (CHAD, HuVAD, MEVA) gives the false-alarm rate; Indian footage
+tests transfer. ExtrAnom is never used for training or tuning.}
+\label{tab:data}
+\end{table}
+
+\paragraph{Synthetic look-alikes.} Real look-alike interactions are rare in public datasets, so we
+generate controlled scenes in the skeleton format: six precursor types and nine look-alikes
+(Table~\ref{tab:lookalikes}), with random body sizes, keypoint noise, missed detections and
+occasional identity switches. They test cues that confuse a skeleton detector---for example, friends
+walking side by side overlap on screen and look like wrist-to-torso contact---and support RQ3.
+They are cartoons and are always reported separately from real footage.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{ll}
+\toprule
+Precursor (incident) & Look-alike (no incident) \\
+\midrule
+following & strangers walking the same way; overtaking; passing by \\
+chasing & running for a bus \\
+grabbing, snatching & couple walking hand in hand; handshake; hug \\
+encircling, blocking & group chatting in a circle; friends walking together \\
+\bottomrule
+\end{tabular}
+\caption{Precursors and the look-alike interactions used as hard negatives and for flag rates.}
+\label{tab:lookalikes}
+\end{table}
+
+\paragraph{Splits.} By scene, camera and actor, never by random window; thresholds are chosen on
+validation data only.
+
+\section{Experiments}
+
+\paragraph{Methods.} (a) Pixel MIL on I3D features \citep{sultani2018}; (b) our graph network without
+pair features; (c) zero-shot VLM scoring \citep{bai2025qwen25vl}; (d) hand-written rules on the pair
+features, tuned on validation data; ours; ours with the verifier.
+
+\paragraph{Compute.} One 24\,GB or 48\,GB slice of an NVIDIA RTX PRO 6000 at a time and 30 GPU-hours
+per person per month; skeleton training and evaluation run on CPUs. \TBD{measured pose speed and
+total GPU-hours used}.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lccccc}
+\toprule
+Method & $R(0.1)$ & $R(1)$ & $R(5)$ & $R(14.4)$ & window AUC \\
+\midrule
+(a) Pixel MIL & \TBD{} & & & & \\
+(b) No pair features & & & & & \\
+(c) Zero-shot VLM & & & & & \\
+(d) Rules & & & & & \\
+Ours & & & & & \\
+Ours + verifier & & & & & \\
+\bottomrule
+\end{tabular}
+\caption{Recall at a budget of false alarms per camera-day, with 95\% intervals. \TBD{test sets}.}
+\label{tab:main}
+\end{table}
+
+\paragraph{RQ1: transfer.} \TBD{UCF-Crime four classes: skeleton against pixel on the same videos;
+Snatch 1.0 and IITB-Corridor; ExtrAnom if available.}
+
+\paragraph{RQ2: verifier.} \TBD{false alarms removed against recall lost at each budget; verifier cost
+per window.}
+
+\paragraph{RQ3: look-alikes against extra positives.} \TBD{three models trained with the same amount of
+added data; false alarms per camera-day and flag rates per look-alike type.}
+
+\section{Ethics and limitations}
+
+Skeletons are not anonymous: gait models identify people from pose sequences alone, reaching
+52.16\% rank-1 accuracy among about 26,000 identities filmed outdoors
+\citep{catruna2024gaitpt,guo2022grew,teepe2021gaitgraph}. We therefore describe our design as data
+minimisation, not anonymisation. The system uses no face recognition, emotion recognition or gender
+classification, and encirclement is defined on interactions between people rather than on who they
+are. Flagging couples and friends is a real harm, so we report flag rates for look-alike
+interactions. Most harassment is invisible to this kind of system (Section 1), and CCTV in general has
+shown only modest effects on crime \citep{piza2019cctv}; we claim, at most, faster and better-targeted
+response at hotspots. Much of our normal footage is daytime and not Indian; staged and synthetic
+positives overstate performance, so results on real footage are reported separately. Any filming
+follows Plaksha ethics approval with consenting adults; raw footage stays on the university cluster.
+Under India's data protection law, police processing for crime prevention is exempt from most duties
+but not from security safeguards \citep{dpdp2023}; privacy by design is our choice, not a legal
+requirement.
+
+\section{Conclusion}
+
+\TBD{after the experiments.}
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\end{document}

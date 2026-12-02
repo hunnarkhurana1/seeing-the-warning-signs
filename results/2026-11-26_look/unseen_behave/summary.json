@@ -1,0 +1,1204 @@
+[
+ {
+  "label": "new, chosen on validation (read2_g8)",
+  "pipeline": "read2_g8",
+  "fold": "A",
+  "line": 0.47661466200659763,
+  "videos": 8,
+  "hours_all": 0.8166666666666667,
+  "events": [
+   {
+    "video": "behave_35450-47160",
+    "start": 291.3,
+    "end": 293.7,
+    "behaviour": "chasing",
+    "best": 0.983,
+    "caught": true
+   },
+   {
+    "video": "behave_35450-47160",
+    "start": 357.2,
+    "end": 365.0,
+    "behaviour": "chasing + fighting",
+    "best": 0.997,
+    "caught": true
+   },
+   {
+    "video": "behave_35450-47160",
+    "start": 434.9,
+    "end": 446.5,
+    "behaviour": "chasing + fighting",
+    "best": 0.995,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 137.1,
+    "end": 150.0,
+    "behaviour": "fighting",
+    "best": 0.994,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 198.7,
+    "end": 218.3,
+    "behaviour": "fighting",
+    "best": 0.952,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 296.6,
+    "end": 308.2,
+    "behaviour": "fighting",
+    "best": 0.99,
+    "caught": true
+   },
+   {
+    "video": "behave_59800-66750",
+    "start": 24.9,
+    "end": 35.6,
+    "behaviour": "fighting",
+    "best": 0.998,
+    "caught": true
+   }
+  ],
+  "false": [
+   {
+    "video": "behave_1-11200",
+    "start": 232.0,
+    "end": 238.0,
+    "top": 0.964,
+    "during": [
+     "ingroup",
+     "split",
+     "walktogether"
+    ]
+   },
+   {
+    "video": "behave_1-11200",
+    "start": 436.0,
+    "end": 440.0,
+    "top": 0.548,
+    "during": [
+     "split",
+     "walktogether"
+    ]
+   },
+   {
+    "video": "behave_11500-17450",
+    "start": 6.0,
+    "end": 10.0,
+    "top": 0.636,
+    "during": [
+     "walktogether"
+    ]
+   },
+   {
+    "video": "behave_11500-17450",
+    "start": 64.0,
+    "end": 70.0,
+    "top": 0.9,
+    "during": [
+     "ingroup",
+     "split",
+     "walktogether"
+    ]
+   },
+   {
+    "video": "behave_18000-23700",
+    "start": 4.0,
+    "end": 18.0,
+    "top": 0.839,
+    "during": [
+     "walktogether"
+    ]
+   },
+   {
+    "video": "behave_18000-23700",
+    "start": 52.0,
+    "end": 62.0,
+    "top": 0.892,
+    "during": [
+     "walktogether"
+    ]
+   }
+  ],
+  "unjudged": [
+   {
+    "video": "behave_18000-23700",
+    "start": 184.0,
+    "end": 226.0,
+    "top": 0.911,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_24300-35200",
+    "start": 12.0,
+    "end": 60.0,
+    "top": 0.924,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_24300-35200",
+    "start": 96.0,
+    "end": 106.0,
+    "top": 0.817,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_24300-35200",
+    "start": 228.0,
+    "end": 246.0,
+    "top": 0.904,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_24300-35200",
+    "start": 316.0,
+    "end": 324.0,
+    "top": 0.873,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_35450-47160",
+    "start": 6.0,
+    "end": 80.0,
+    "top": 0.971,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 0.0,
+    "end": 14.0,
+    "top": 0.702,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 88.0,
+    "end": 94.0,
+    "top": 0.663,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 370.0,
+    "end": 444.0,
+    "top": 0.981,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_59800-66750",
+    "start": 106.0,
+    "end": 156.0,
+    "top": 0.987,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_59800-66750",
+    "start": 256.0,
+    "end": 262.0,
+    "top": 0.779,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_67210-76800",
+    "start": 18.0,
+    "end": 96.0,
+    "top": 0.997,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_67210-76800",
+    "start": 156.0,
+    "end": 248.0,
+    "top": 0.998,
+    "why": "outside the labelled footage"
+   }
+  ],
+  "hours": 0.3268888888888889,
+  "lookalikes": {
+   "approach": [
+    0,
+    19
+   ],
+   "ignore": [
+    0,
+    2
+   ],
+   "ingroup": [
+    2,
+    13
+   ],
+   "meet": [
+    0,
+    1
+   ],
+   "runtogether": [
+    0,
+    4
+   ],
+   "split": [
+    3,
+    19
+   ],
+   "walktogether": [
+    6,
+    24
+   ]
+  }
+ },
+ {
+  "label": "also (look_notord_g8)",
+  "pipeline": "look_notord_g8",
+  "fold": "A",
+  "line": 0.7310585677623749,
+  "videos": 8,
+  "hours_all": 0.8166666666666667,
+  "events": [
+   {
+    "video": "behave_35450-47160",
+    "start": 291.3,
+    "end": 293.7,
+    "behaviour": "chasing",
+    "best": 0.893,
+    "caught": true
+   },
+   {
+    "video": "behave_35450-47160",
+    "start": 357.2,
+    "end": 365.0,
+    "behaviour": "chasing + fighting",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "behave_35450-47160",
+    "start": 434.9,
+    "end": 446.5,
+    "behaviour": "chasing + fighting",
+    "best": 0.998,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 137.1,
+    "end": 150.0,
+    "behaviour": "fighting",
+    "best": 0.998,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 198.7,
+    "end": 218.3,
+    "behaviour": "fighting",
+    "best": 0.986,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 296.6,
+    "end": 308.2,
+    "behaviour": "fighting",
+    "best": 0.998,
+    "caught": true
+   },
+   {
+    "video": "behave_59800-66750",
+    "start": 24.9,
+    "end": 35.6,
+    "behaviour": "fighting",
+    "best": 0.998,
+    "caught": true
+   }
+  ],
+  "false": [],
+  "unjudged": [
+   {
+    "video": "behave_35450-47160",
+    "start": 46.0,
+    "end": 76.0,
+    "top": 0.835,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 374.0,
+    "end": 412.0,
+    "top": 0.867,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_59800-66750",
+    "start": 140.0,
+    "end": 156.0,
+    "top": 0.997,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_67210-76800",
+    "start": 20.0,
+    "end": 46.0,
+    "top": 0.999,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_67210-76800",
+    "start": 156.0,
+    "end": 178.0,
+    "top": 1.0,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_67210-76800",
+    "start": 232.0,
+    "end": 236.0,
+    "top": 0.731,
+    "why": "outside the labelled footage"
+   }
+  ],
+  "hours": 0.3268888888888889,
+  "lookalikes": {
+   "approach": [
+    0,
+    19
+   ],
+   "ignore": [
+    0,
+    2
+   ],
+   "ingroup": [
+    0,
+    13
+   ],
+   "meet": [
+    0,
+    1
+   ],
+   "runtogether": [
+    0,
+    4
+   ],
+   "split": [
+    0,
+    19
+   ],
+   "walktogether": [
+    0,
+    24
+   ]
+  }
+ },
+ {
+  "label": "also (look_mean2_g8)",
+  "pipeline": "look_mean2_g8",
+  "fold": "A",
+  "line": 0.607663163808859,
+  "videos": 8,
+  "hours_all": 0.8166666666666667,
+  "events": [
+   {
+    "video": "behave_35450-47160",
+    "start": 291.3,
+    "end": 293.7,
+    "behaviour": "chasing",
+    "best": 0.731,
+    "caught": true
+   },
+   {
+    "video": "behave_35450-47160",
+    "start": 357.2,
+    "end": 365.0,
+    "behaviour": "chasing + fighting",
+    "best": 0.976,
+    "caught": true
+   },
+   {
+    "video": "behave_35450-47160",
+    "start": 434.9,
+    "end": 446.5,
+    "behaviour": "chasing + fighting",
+    "best": 0.971,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 137.1,
+    "end": 150.0,
+    "behaviour": "fighting",
+    "best": 0.965,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 198.7,
+    "end": 218.3,
+    "behaviour": "fighting",
+    "best": 0.893,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 296.6,
+    "end": 308.2,
+    "behaviour": "fighting",
+    "best": 0.971,
+    "caught": true
+   },
+   {
+    "video": "behave_59800-66750",
+    "start": 24.9,
+    "end": 35.6,
+    "behaviour": "fighting",
+    "best": 0.985,
+    "caught": true
+   }
+  ],
+  "false": [
+   {
+    "video": "behave_1-11200",
+    "start": 234.0,
+    "end": 238.0,
+    "top": 0.622,
+    "during": [
+     "split",
+     "walktogether"
+    ]
+   }
+  ],
+  "unjudged": [
+   {
+    "video": "behave_35450-47160",
+    "start": 46.0,
+    "end": 50.0,
+    "top": 0.719,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 408.0,
+    "end": 412.0,
+    "top": 0.788,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_59800-66750",
+    "start": 140.0,
+    "end": 152.0,
+    "top": 0.971,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_67210-76800",
+    "start": 20.0,
+    "end": 46.0,
+    "top": 0.976,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_67210-76800",
+    "start": 156.0,
+    "end": 178.0,
+    "top": 0.986,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_67210-76800",
+    "start": 232.0,
+    "end": 236.0,
+    "top": 0.608,
+    "why": "outside the labelled footage"
+   }
+  ],
+  "hours": 0.3268888888888889,
+  "lookalikes": {
+   "approach": [
+    0,
+    19
+   ],
+   "ignore": [
+    0,
+    2
+   ],
+   "ingroup": [
+    0,
+    13
+   ],
+   "meet": [
+    0,
+    1
+   ],
+   "runtogether": [
+    0,
+    4
+   ],
+   "split": [
+    1,
+    19
+   ],
+   "walktogether": [
+    1,
+    24
+   ]
+  }
+ },
+ {
+  "label": "new, chosen on validation (look_mean2_g8)",
+  "pipeline": "look_mean2_g8",
+  "fold": "B",
+  "line": 0.3345894316495461,
+  "videos": 8,
+  "hours_all": 0.8166666666666667,
+  "events": [
+   {
+    "video": "behave_35450-47160",
+    "start": 291.3,
+    "end": 293.7,
+    "behaviour": "chasing",
+    "best": 0.731,
+    "caught": true
+   },
+   {
+    "video": "behave_35450-47160",
+    "start": 357.2,
+    "end": 365.0,
+    "behaviour": "chasing + fighting",
+    "best": 0.976,
+    "caught": true
+   },
+   {
+    "video": "behave_35450-47160",
+    "start": 434.9,
+    "end": 446.5,
+    "behaviour": "chasing + fighting",
+    "best": 0.971,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 137.1,
+    "end": 150.0,
+    "behaviour": "fighting",
+    "best": 0.965,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 198.7,
+    "end": 218.3,
+    "behaviour": "fighting",
+    "best": 0.893,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 296.6,
+    "end": 308.2,
+    "behaviour": "fighting",
+    "best": 0.971,
+    "caught": true
+   },
+   {
+    "video": "behave_59800-66750",
+    "start": 24.9,
+    "end": 35.6,
+    "behaviour": "fighting",
+    "best": 0.985,
+    "caught": true
+   }
+  ],
+  "false": [
+   {
+    "video": "behave_1-11200",
+    "start": 234.0,
+    "end": 238.0,
+    "top": 0.622,
+    "during": [
+     "split",
+     "walktogether"
+    ]
+   },
+   {
+    "video": "behave_11500-17450",
+    "start": 66.0,
+    "end": 70.0,
+    "top": 0.349,
+    "during": [
+     "ingroup",
+     "split",
+     "walktogether"
+    ]
+   },
+   {
+    "video": "behave_18000-23700",
+    "start": 6.0,
+    "end": 10.0,
+    "top": 0.407,
+    "during": [
+     "walktogether"
+    ]
+   },
+   {
+    "video": "behave_18000-23700",
+    "start": 56.0,
+    "end": 60.0,
+    "top": 0.484,
+    "during": [
+     "walktogether"
+    ]
+   }
+  ],
+  "unjudged": [
+   {
+    "video": "behave_24300-35200",
+    "start": 12.0,
+    "end": 18.0,
+    "top": 0.349,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_24300-35200",
+    "start": 228.0,
+    "end": 238.0,
+    "top": 0.516,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_35450-47160",
+    "start": 6.0,
+    "end": 80.0,
+    "top": 0.719,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 10.0,
+    "end": 14.0,
+    "top": 0.335,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 372.0,
+    "end": 440.0,
+    "top": 0.788,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_59800-66750",
+    "start": 140.0,
+    "end": 156.0,
+    "top": 0.971,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_59800-66750",
+    "start": 256.0,
+    "end": 260.0,
+    "top": 0.335,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_67210-76800",
+    "start": 20.0,
+    "end": 88.0,
+    "top": 0.976,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_67210-76800",
+    "start": 156.0,
+    "end": 236.0,
+    "top": 0.986,
+    "why": "outside the labelled footage"
+   }
+  ],
+  "hours": 0.3268888888888889,
+  "lookalikes": {
+   "approach": [
+    0,
+    19
+   ],
+   "ignore": [
+    0,
+    2
+   ],
+   "ingroup": [
+    1,
+    13
+   ],
+   "meet": [
+    0,
+    1
+   ],
+   "runtogether": [
+    0,
+    4
+   ],
+   "split": [
+    2,
+    19
+   ],
+   "walktogether": [
+    4,
+    24
+   ]
+  }
+ },
+ {
+  "label": "also (read2_g8)",
+  "pipeline": "read2_g8",
+  "fold": "B",
+  "line": 0.5130776640027128,
+  "videos": 8,
+  "hours_all": 0.8166666666666667,
+  "events": [
+   {
+    "video": "behave_35450-47160",
+    "start": 291.3,
+    "end": 293.7,
+    "behaviour": "chasing",
+    "best": 0.979,
+    "caught": true
+   },
+   {
+    "video": "behave_35450-47160",
+    "start": 357.2,
+    "end": 365.0,
+    "behaviour": "chasing + fighting",
+    "best": 0.995,
+    "caught": true
+   },
+   {
+    "video": "behave_35450-47160",
+    "start": 434.9,
+    "end": 446.5,
+    "behaviour": "chasing + fighting",
+    "best": 0.994,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 137.1,
+    "end": 150.0,
+    "behaviour": "fighting",
+    "best": 0.991,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 198.7,
+    "end": 218.3,
+    "behaviour": "fighting",
+    "best": 0.948,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 296.6,
+    "end": 308.2,
+    "behaviour": "fighting",
+    "best": 0.989,
+    "caught": true
+   },
+   {
+    "video": "behave_59800-66750",
+    "start": 24.9,
+    "end": 35.6,
+    "behaviour": "fighting",
+    "best": 0.998,
+    "caught": true
+   }
+  ],
+  "false": [
+   {
+    "video": "behave_1-11200",
+    "start": 234.0,
+    "end": 238.0,
+    "top": 0.953,
+    "during": [
+     "split",
+     "walktogether"
+    ]
+   },
+   {
+    "video": "behave_1-11200",
+    "start": 436.0,
+    "end": 440.0,
+    "top": 0.522,
+    "during": [
+     "split",
+     "walktogether"
+    ]
+   },
+   {
+    "video": "behave_11500-17450",
+    "start": 6.0,
+    "end": 10.0,
+    "top": 0.604,
+    "during": [
+     "walktogether"
+    ]
+   },
+   {
+    "video": "behave_11500-17450",
+    "start": 66.0,
+    "end": 70.0,
+    "top": 0.896,
+    "during": [
+     "ingroup",
+     "split",
+     "walktogether"
+    ]
+   },
+   {
+    "video": "behave_18000-23700",
+    "start": 4.0,
+    "end": 18.0,
+    "top": 0.804,
+    "during": [
+     "walktogether"
+    ]
+   },
+   {
+    "video": "behave_18000-23700",
+    "start": 52.0,
+    "end": 62.0,
+    "top": 0.874,
+    "during": [
+     "walktogether"
+    ]
+   }
+  ],
+  "unjudged": [
+   {
+    "video": "behave_18000-23700",
+    "start": 184.0,
+    "end": 188.0,
+    "top": 0.743,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_18000-23700",
+    "start": 220.0,
+    "end": 226.0,
+    "top": 0.902,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_24300-35200",
+    "start": 12.0,
+    "end": 60.0,
+    "top": 0.909,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_24300-35200",
+    "start": 96.0,
+    "end": 104.0,
+    "top": 0.778,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_24300-35200",
+    "start": 228.0,
+    "end": 246.0,
+    "top": 0.881,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_24300-35200",
+    "start": 316.0,
+    "end": 324.0,
+    "top": 0.835,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_35450-47160",
+    "start": 6.0,
+    "end": 80.0,
+    "top": 0.962,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 0.0,
+    "end": 14.0,
+    "top": 0.711,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 90.0,
+    "end": 94.0,
+    "top": 0.592,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 370.0,
+    "end": 444.0,
+    "top": 0.977,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_59800-66750",
+    "start": 106.0,
+    "end": 156.0,
+    "top": 0.983,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_59800-66750",
+    "start": 256.0,
+    "end": 262.0,
+    "top": 0.722,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_67210-76800",
+    "start": 18.0,
+    "end": 94.0,
+    "top": 0.996,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_67210-76800",
+    "start": 156.0,
+    "end": 246.0,
+    "top": 0.998,
+    "why": "outside the labelled footage"
+   }
+  ],
+  "hours": 0.3268888888888889,
+  "lookalikes": {
+   "approach": [
+    0,
+    19
+   ],
+   "ignore": [
+    0,
+    2
+   ],
+   "ingroup": [
+    1,
+    13
+   ],
+   "meet": [
+    0,
+    1
+   ],
+   "runtogether": [
+    0,
+    4
+   ],
+   "split": [
+    3,
+    19
+   ],
+   "walktogether": [
+    6,
+    24
+   ]
+  }
+ },
+ {
+  "label": "also (look_notord_g8)",
+  "pipeline": "look_notord_g8",
+  "fold": "B",
+  "line": 0.5,
+  "videos": 8,
+  "hours_all": 0.8166666666666667,
+  "events": [
+   {
+    "video": "behave_35450-47160",
+    "start": 291.3,
+    "end": 293.7,
+    "behaviour": "chasing",
+    "best": 0.893,
+    "caught": true
+   },
+   {
+    "video": "behave_35450-47160",
+    "start": 357.2,
+    "end": 365.0,
+    "behaviour": "chasing + fighting",
+    "best": 0.999,
+    "caught": true
+   },
+   {
+    "video": "behave_35450-47160",
+    "start": 434.9,
+    "end": 446.5,
+    "behaviour": "chasing + fighting",
+    "best": 0.998,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 137.1,
+    "end": 150.0,
+    "behaviour": "fighting",
+    "best": 0.998,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 198.7,
+    "end": 218.3,
+    "behaviour": "fighting",
+    "best": 0.986,
+    "caught": true
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 296.6,
+    "end": 308.2,
+    "behaviour": "fighting",
+    "best": 0.998,
+    "caught": true
+   },
+   {
+    "video": "behave_59800-66750",
+    "start": 24.9,
+    "end": 35.6,
+    "behaviour": "fighting",
+    "best": 0.998,
+    "caught": true
+   }
+  ],
+  "false": [
+   {
+    "video": "behave_1-11200",
+    "start": 234.0,
+    "end": 238.0,
+    "top": 0.706,
+    "during": [
+     "split",
+     "walktogether"
+    ]
+   },
+   {
+    "video": "behave_11500-17450",
+    "start": 66.0,
+    "end": 70.0,
+    "top": 0.5,
+    "during": [
+     "ingroup",
+     "split",
+     "walktogether"
+    ]
+   },
+   {
+    "video": "behave_18000-23700",
+    "start": 6.0,
+    "end": 16.0,
+    "top": 0.593,
+    "during": [
+     "walktogether"
+    ]
+   },
+   {
+    "video": "behave_18000-23700",
+    "start": 56.0,
+    "end": 60.0,
+    "top": 0.622,
+    "during": [
+     "walktogether"
+    ]
+   }
+  ],
+  "unjudged": [
+   {
+    "video": "behave_24300-35200",
+    "start": 230.0,
+    "end": 234.0,
+    "top": 0.593,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_35450-47160",
+    "start": 6.0,
+    "end": 80.0,
+    "top": 0.835,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 66.0,
+    "end": 70.0,
+    "top": 0.5,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_47300-58400",
+    "start": 372.0,
+    "end": 440.0,
+    "top": 0.867,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_59800-66750",
+    "start": 140.0,
+    "end": 156.0,
+    "top": 0.997,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_67210-76800",
+    "start": 20.0,
+    "end": 88.0,
+    "top": 0.999,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_67210-76800",
+    "start": 156.0,
+    "end": 184.0,
+    "top": 1.0,
+    "why": "outside the labelled footage"
+   },
+   {
+    "video": "behave_67210-76800",
+    "start": 230.0,
+    "end": 236.0,
+    "top": 0.731,
+    "why": "outside the labelled footage"
+   }
+  ],
+  "hours": 0.3268888888888889,
+  "lookalikes": {
+   "approach": [
+    0,
+    19
+   ],
+   "ignore": [
+    0,
+    2
+   ],
+   "ingroup": [
+    1,
+    13
+   ],
+   "meet": [
+    0,
+    1
+   ],
+   "runtogether": [
+    0,
+    4
+   ],
+   "split": [
+    2,
+    19
+   ],
+   "walktogether": [
+    4,
+    24
+   ]
+  }
+ }
+]
